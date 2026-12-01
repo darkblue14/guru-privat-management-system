@@ -1,0 +1,497 @@
+﻿bayar_id,siswa_id,periode,nominal,tanggal_bayar,metode,dicatat_oleh,catatan,tahun_bulan,metode_kategori,channel_bayar
+B001,S001,Bulanan,150000,2026-09-27,OVO,T001,bayar bulan ini,2026-09,Transfer,OVO
+B002,S001,Bulanan,180000,2026-10-28,Dana,T001,dibayar ibu,2026-10,Transfer,Dana
+B003,S001,Bulanan,165000,2026-11-25,BCA,T001,,2026-11,Transfer,BCA
+B004,S002,Bulanan,120000,2026-09-20,transfer,T001,kurang 5rb,2026-09,Transfer,Transfer Bank
+B005,S002,Bulanan,145000,2026-10-25,OVO,T001,,2026-10,Transfer,OVO
+B006,S002,Bulanan,140000,2026-11-26,BCA,T001,,2026-11,Transfer,BCA
+B007,S003,Bulanan,320000,2026-09-22,Gopay,T001,kurang 5rb,2026-09,Transfer,Gopay
+B008,S003,Bulanan,320000,2026-10-26,transfer,T001,transfer langsung,2026-10,Transfer,Transfer Bank
+B009,S003,Harian,120000,2026-11-23,Cash,T001,belum full,2026-11,Cash,Cash
+B010,S003,Harian,120000,2026-11-09,Gopay,T001,,2026-11,Transfer,Gopay
+B011,S005,Bulanan,140000,2026-09-24,BCA,T001,bayar bulan ini,2026-09,Transfer,BCA
+B012,S005,Bulanan,160000,2026-10-22,Transfer,T001,,2026-10,Transfer,Transfer Bank
+B013,S005,Bulanan,160000,2026-11-28,OVO,T001,belum full,2026-11,Transfer,OVO
+B014,S006,Bulanan,60000,2026-09-23,Transfer,T001,,2026-09,Transfer,Transfer Bank
+B015,S006,Bulanan,60000,2026-10-28,Gopay,T001,cicilan,2026-10,Transfer,Gopay
+B016,S006,Bulanan,60000,2026-11-22,BRI,T001,,2026-11,Transfer,BRI
+B017,S007,Bulanan,255000,2026-09-20,Cash,T001,,2026-09,Cash,Cash
+B018,S007,Bulanan,210000,2026-10-22,BRI,T001,kurang 5rb,2026-10,Transfer,BRI
+B019,S007,Bulanan,210000,2026-11-22,transfer,T001,titip ke kak Nella,2026-11,Transfer,Transfer Bank
+B020,S009,Bulanan,60000,2026-09-26,OVO,T001,lunas,2026-09,Transfer,OVO
+B021,S009,Bulanan,60000,2026-10-28,Gopay,T001,bayar bulan ini,2026-10,Transfer,Gopay
+B022,S009,Bulanan,45000,2026-11-28,Dana,T001,bukti terlampir,2026-11,Transfer,Dana
+B023,S010,Bulanan,60000,2026-09-28,Cash,T001,,2026-09,Cash,Cash
+B024,S010,Bulanan,60000,2026-10-24,Dana,T001,,2026-10,Transfer,Dana
+B025,S010,Bulanan,45000,2026-11-27,transfer,T001,,2026-11,Transfer,Transfer Bank
+B026,S011,Bulanan,60000,2026-09-28,cash,T001,titip ke kak Nella,2026-09,Cash,Cash
+B027,S011,Bulanan,30000,2026-10-20,OVO,T001,,2026-10,Transfer,OVO
+B028,S011,Bulanan,45000,2026-11-25,cash,T001,cicilan,2026-11,Cash,Cash
+B029,S012,Bulanan,125000,2026-09-21,BRI,T001,,2026-09,Transfer,BRI
+B030,S012,Bulanan,120000,2026-10-26,BRI,T001,lunas,2026-10,Transfer,BRI
+B031,S012,Harian,45000,2026-11-28,OVO,T001,bukti terlampir,2026-11,Transfer,OVO
+B032,S012,Harian,45000,2026-11-03,BRI,T001,Lunas,2026-11,Transfer,BRI
+B033,S013,Bulanan,60000,2026-09-02,Gopay,T001,,2026-09,Transfer,Gopay
+B034,S013,Bulanan,55000,2026-10-07,OVO,T001,Lunas,2026-10,Transfer,OVO
+B035,S013,Bulanan,60000,2026-11-28,OVO,T001,,2026-11,Transfer,OVO
+B036,S014,Bulanan,105000,2026-09-28,Gopay,T001,titip ke kak Nella,2026-09,Transfer,Gopay
+B037,S014,Bulanan,105000,2026-10-26,OVO,T001,titip ke kak Nella,2026-10,Transfer,OVO
+B038,S014,Bulanan,90000,2026-11-23,BCA,T001,bayar bulan ini,2026-11,Transfer,BCA
+B039,S015,Harian,60000,2026-09-05,Dana,T001,,2026-09,Transfer,Dana
+B040,S015,Harian,60000,2026-09-19,Dana,T001,,2026-09,Transfer,Dana
+B041,S015,Bulanan,135000,2026-10-26,transfer,T001,lunas,2026-10,Transfer,Transfer Bank
+B043,S015,Harian,60000,2026-11-24,Transfer,T001,cicilan,2026-11,Transfer,Transfer Bank
+B044,S015,Harian,60000,2026-11-08,cash,T001,cicilan,2026-11,Cash,Cash
+B045,S016,Bulanan,120000,2026-09-21,BRI,T001,transfer langsung,2026-09,Transfer,BRI
+B046,S016,Bulanan,120000,2026-10-24,BRI,T001,belum full,2026-10,Transfer,BRI
+B047,S016,Bulanan,120000,2026-11-28,Gopay,T001,kurang 5rb,2026-11,Transfer,Gopay
+B048,S017,Bulanan,225000,2026-09-23,Dana,T001,,2026-09,Transfer,Dana
+B049,S017,Bulanan,240000,2026-10-27,Cash,T001,bayar bulan ini,2026-10,Cash,Cash
+B050,S017,Bulanan,240000,2026-11-21,transfer,T001,belum full,2026-11,Transfer,Transfer Bank
+B051,S018,Bulanan,195000,2026-09-27,Transfer,T001,,2026-09,Transfer,Transfer Bank
+B052,S018,Bulanan,180000,2026-10-26,BCA,T001,Lunas,2026-10,Transfer,BCA
+B053,S018,Bulanan,180000,2026-11-28,Cash,T001,Lunas,2026-11,Cash,Cash
+B054,S019,Bulanan,270000,2026-09-27,BRI,T001,Lunas,2026-09,Transfer,BRI
+B055,S019,Bulanan,225000,2026-10-27,transfer,T001,bayar bulan ini,2026-10,Transfer,Transfer Bank
+B056,S019,Bulanan,225000,2026-11-28,cash,T001,Lunas,2026-11,Cash,Cash
+B057,S020,Bulanan,255000,2026-09-21,Cash,T001,transfer langsung,2026-09,Cash,Cash
+B058,S020,Bulanan,270000,2026-10-28,Cash,T001,,2026-10,Cash,Cash
+B059,S020,Bulanan,215000,2026-11-25,BRI,T001,,2026-11,Transfer,BRI
+B060,S021,Bulanan,135000,2026-09-24,Transfer,T001,,2026-09,Transfer,Transfer Bank
+B061,S021,Bulanan,105000,2026-10-23,Dana,T001,,2026-10,Transfer,Dana
+B062,S021,Bulanan,105000,2026-11-24,Transfer,T001,belum full,2026-11,Transfer,Transfer Bank
+B063,S023,Harian,120000,2026-09-20,BCA,T001,bukti terlampir,2026-09,Transfer,BCA
+B064,S023,Harian,135000,2026-09-06,Gopay,T001,dibayar ibu,2026-09,Transfer,Gopay
+B065,S023,Bulanan,225000,2026-10-28,BRI,T001,bayar bulan ini,2026-10,Transfer,BRI
+B066,S023,Bulanan,225000,2026-11-25,BCA,T001,lunas,2026-11,Transfer,BCA
+B067,S024,Bulanan,460000,2026-09-23,BCA,T001,bukti terlampir,2026-09,Transfer,BCA
+B068,S024,Bulanan,520000,2026-10-28,Cash,T001,,2026-10,Cash,Cash
+B069,S024,Bulanan,400000,2026-11-27,Transfer,T001,titip ke kak Nella,2026-11,Transfer,Transfer Bank
+B070,S025,Bulanan,240000,2026-09-23,Dana,T001,bayar bulan ini,2026-09,Transfer,Dana
+B071,S025,Bulanan,260000,2026-10-28,transfer,T001,lunas,2026-10,Transfer,Transfer Bank
+B072,S025,Bulanan,240000,2026-11-26,Cash,T001,,2026-11,Cash,Cash
+B073,S026,Bulanan,75000,2026-09-22,Dana,T001,cicilan,2026-09,Transfer,Dana
+B074,S026,Bulanan,60000,2026-10-25,Dana,T001,titip ke kak Nella,2026-10,Transfer,Dana
+B075,S026,Bulanan,45000,2026-11-28,cash,T001,bukti terlampir,2026-11,Cash,Cash
+B076,S027,Bulanan,150000,2026-09-25,cash,T001,,2026-09,Cash,Cash
+B077,S027,Bulanan,105000,2026-10-23,Cash,T001,bayar bulan ini,2026-10,Cash,Cash
+B078,S027,Bulanan,120000,2026-11-28,Transfer,T001,,2026-11,Transfer,Transfer Bank
+B079,S028,Bulanan,120000,2026-09-23,Gopay,T001,dibayar ibu,2026-09,Transfer,Gopay
+B080,S028,Bulanan,105000,2026-10-28,transfer,T001,kurang 5rb,2026-10,Transfer,Transfer Bank
+B081,S028,Bulanan,120000,2026-11-27,Gopay,T001,kurang 5rb,2026-11,Transfer,Gopay
+B082,S029,Bulanan,200000,2026-09-24,Transfer,T001,bayar bulan ini,2026-09,Transfer,Transfer Bank
+B083,S029,Bulanan,120000,2026-10-28,BRI,T001,,2026-10,Transfer,BRI
+B084,S029,Bulanan,160000,2026-11-28,transfer,T001,bukti terlampir,2026-11,Transfer,Transfer Bank
+B085,S031,Bulanan,165000,2026-09-20,transfer,T001,,2026-09,Transfer,Transfer Bank
+B086,S031,Bulanan,210000,2026-10-02,BCA,T001,transfer langsung,2026-10,Transfer,BCA
+B087,S031,Bulanan,135000,2026-11-20,BCA,T001,titip ke kak Nella,2026-11,Transfer,BCA
+B088,S032,Bulanan,150000,2026-09-28,Gopay,T001,dibayar ibu,2026-09,Transfer,Gopay
+B089,S032,Bulanan,120000,2026-10-26,cash,T001,Lunas,2026-10,Cash,Cash
+B090,S032,Bulanan,120000,2026-11-21,OVO,T001,,2026-11,Transfer,OVO
+B092,S033,Bulanan,135000,2026-09-22,BCA,T001,dibayar ibu,2026-09,Transfer,BCA
+B093,S033,Bulanan,120000,2026-10-22,BCA,T001,transfer langsung,2026-10,Transfer,BCA
+B094,S033,Bulanan,120000,2026-11-21,Transfer,T001,,2026-11,Transfer,Transfer Bank
+B095,S008,Harian,30000,2026-09-25,BCA,T001,transfer langsung,2026-09,Transfer,BCA
+B096,S008,Harian,45000,2026-09-06,OVO,T001,,2026-09,Transfer,OVO
+B097,S008,Bulanan,60000,2026-10-28,OVO,T001,,2026-10,Transfer,OVO
+B098,S008,Bulanan,45000,2026-11-21,transfer,T001,bayar bulan ini,2026-11,Transfer,Transfer Bank
+B099,S034,Harian,90000,2026-09-20,Transfer,T001,transfer langsung,2026-09,Transfer,Transfer Bank
+B100,S034,Harian,105000,2026-09-03,cash,T001,,2026-09,Cash,Cash
+B101,S034,Bulanan,195000,2026-10-28,BRI,T001,cicilan,2026-10,Transfer,BRI
+B103,S034,Bulanan,180000,2026-11-28,transfer,T001,bayar bulan ini,2026-11,Transfer,Transfer Bank
+B104,S035,Bulanan,180000,2026-09-28,transfer,T001,,2026-09,Transfer,Transfer Bank
+B105,S035,Bulanan,160000,2026-10-28,BRI,T001,bayar bulan ini,2026-10,Transfer,BRI
+B106,S035,Harian,60000,2026-11-15,Cash,T001,,2026-11,Cash,Cash
+B107,S035,Harian,80000,2026-11-19,Cash,T001,Lunas,2026-11,Cash,Cash
+B108,S036,Bulanan,240000,2026-09-28,Cash,T001,titip ke kak Nella,2026-09,Cash,Cash
+B109,S036,Harian,120000,2026-10-27,Gopay,T001,,2026-10,Transfer,Gopay
+B110,S036,Harian,120000,2026-10-18,Transfer,T001,transfer langsung,2026-10,Transfer,Transfer Bank
+B111,S036,Bulanan,225000,2026-11-28,BRI,T001,titip ke kak Nella,2026-11,Transfer,BRI
+B112,S037,Bulanan,240000,2026-09-28,Gopay,T001,lunas,2026-09,Transfer,Gopay
+B113,S037,Bulanan,240000,2026-10-20,cash,T001,dibayar ibu,2026-10,Cash,Cash
+B114,S037,Bulanan,240000,2026-11-24,Transfer,T001,bayar bulan ini,2026-11,Transfer,Transfer Bank
+B115,S038,Bulanan,140000,2026-09-28,Cash,T001,,2026-09,Cash,Cash
+B116,S038,Bulanan,160000,2026-10-22,Transfer,T001,kurang 5rb,2026-10,Transfer,Transfer Bank
+B117,S038,Bulanan,160000,2026-11-25,cash,T001,,2026-11,Cash,Cash
+B118,S039,Harian,80000,2026-09-02,BCA,T001,lunas,2026-09,Transfer,BCA
+B119,S039,Harian,80000,2026-09-27,Gopay,T001,transfer langsung,2026-09,Transfer,Gopay
+B120,S039,Bulanan,160000,2026-10-21,Gopay,T001,belum full,2026-10,Transfer,Gopay
+B121,S039,Bulanan,120000,2026-11-26,BCA,T001,,2026-11,Transfer,BCA
+B122,S040,Bulanan,135000,2026-09-24,Transfer,T001,,2026-09,Transfer,Transfer Bank
+B123,S040,Harian,60000,2026-10-16,OVO,T001,,2026-10,Transfer,OVO
+B124,S040,Harian,60000,2026-10-26,Dana,T001,Lunas,2026-10,Transfer,Dana
+B125,S040,Bulanan,105000,2026-11-28,transfer,T001,,2026-11,Transfer,Transfer Bank
+B126,S041,Bulanan,120000,2026-09-28,Cash,T001,,2026-09,Cash,Cash
+B127,S041,Bulanan,135000,2026-10-28,Gopay,T001,bukti terlampir,2026-10,Transfer,Gopay
+B128,S041,Bulanan,90000,2026-11-24,transfer,T001,titip ke kak Nella,2026-11,Transfer,Transfer Bank
+B129,S042,Bulanan,210000,2026-09-28,Gopay,T001,,2026-09,Transfer,Gopay
+B130,S042,Bulanan,180000,2026-10-26,BCA,T001,lunas,2026-10,Transfer,BCA
+B131,S042,Bulanan,180000,2026-11-26,OVO,T001,kurang 5rb,2026-11,Transfer,OVO
+B133,S043,Bulanan,200000,2026-09-24,cash,T001,kurang 5rb,2026-09,Cash,Cash
+B134,S043,Bulanan,140000,2026-10-23,transfer,T001,,2026-10,Transfer,Transfer Bank
+B135,S043,Bulanan,100000,2026-11-28,BCA,T001,,2026-11,Transfer,BCA
+B136,S044,Bulanan,180000,2026-09-28,Cash,T001,titip ke kak Nella,2026-09,Cash,Cash
+B137,S044,Bulanan,120000,2026-10-22,Transfer,T001,transfer langsung,2026-10,Transfer,Transfer Bank
+B138,S044,Bulanan,120000,2026-11-28,OVO,T001,lunas,2026-11,Transfer,OVO
+B139,S045,Bulanan,80000,2026-09-26,transfer,T001,bukti terlampir,2026-09,Transfer,Transfer Bank
+B140,S045,Bulanan,80000,2026-10-08,Cash,T001,,2026-10,Cash,Cash
+B141,S045,Bulanan,80000,2026-11-28,Transfer,T001,bayar bulan ini,2026-11,Transfer,Transfer Bank
+B142,S046,Bulanan,120000,2026-09-26,Gopay,T001,cicilan,2026-09,Transfer,Gopay
+B143,S046,Bulanan,135000,2026-10-23,BCA,T001,titip ke kak Nella,2026-10,Transfer,BCA
+B144,S046,Bulanan,120000,2026-11-27,cash,T001,,2026-11,Cash,Cash
+B146,S047,Bulanan,120000,2026-09-28,cash,T001,,2026-09,Cash,Cash
+B147,S047,Bulanan,135000,2026-10-28,Gopay,T001,bukti terlampir,2026-10,Transfer,Gopay
+B148,S047,Harian,60000,2026-11-19,Transfer,T001,,2026-11,Transfer,Transfer Bank
+B149,S047,Harian,60000,2026-11-08,BCA,T001,,2026-11,Transfer,BCA
+B150,S048,Bulanan,195000,2026-09-28,Gopay,T001,bukti terlampir,2026-09,Transfer,Gopay
+B151,S048,Bulanan,180000,2026-10-20,BRI,T001,,2026-10,Transfer,BRI
+B152,S048,Bulanan,120000,2026-11-04,Transfer,T001,,2026-11,Transfer,Transfer Bank
+B153,S049,Bulanan,135000,2026-09-28,transfer,T001,kurang 5rb,2026-09,Transfer,Transfer Bank
+B154,S049,Bulanan,120000,2026-10-28,Dana,T001,,2026-10,Transfer,Dana
+B155,S049,Bulanan,105000,2026-11-20,OVO,T001,Lunas,2026-11,Transfer,OVO
+B156,S050,Bulanan,240000,2026-09-26,Transfer,T001,,2026-09,Transfer,Transfer Bank
+B157,S050,Bulanan,240000,2026-10-20,Gopay,T001,bayar bulan ini,2026-10,Transfer,Gopay
+B158,S050,Bulanan,235000,2026-11-23,BRI,T001,,2026-11,Transfer,BRI
+B159,S051,Bulanan,180000,2026-09-26,OVO,T001,lunas,2026-09,Transfer,OVO
+B160,S051,Bulanan,180000,2026-10-28,BCA,T001,transfer langsung,2026-10,Transfer,BCA
+B161,S051,Bulanan,120000,2026-11-05,cash,T001,belum full,2026-11,Cash,Cash
+B162,S052,Harian,90000,2026-09-27,transfer,T001,cicilan,2026-09,Transfer,Transfer Bank
+B163,S052,Harian,90000,2026-09-26,BRI,T001,bayar bulan ini,2026-09,Transfer,BRI
+B164,S052,Bulanan,195000,2026-10-23,Cash,T001,lunas,2026-10,Cash,Cash
+B165,S052,Bulanan,165000,2026-11-27,Cash,T001,,2026-11,Cash,Cash
+B166,S053,Bulanan,135000,2026-09-28,cash,T001,,2026-09,Cash,Cash
+B167,S053,Bulanan,130000,2026-10-23,OVO,T001,lunas,2026-10,Transfer,OVO
+B168,S053,Bulanan,75000,2026-11-20,transfer,T001,,2026-11,Transfer,Transfer Bank
+B169,S022,Bulanan,75000,2026-09-28,Transfer,T001,titip ke kak Nella,2026-09,Transfer,Transfer Bank
+B170,S022,Bulanan,60000,2026-10-22,cash,T001,belum full,2026-10,Cash,Cash
+B171,S022,Bulanan,60000,2026-11-22,Dana,T001,,2026-11,Transfer,Dana
+B172,S054,Bulanan,220000,2026-09-24,Gopay,T001,titip ke kak Nella,2026-09,Transfer,Gopay
+B173,S054,Bulanan,220000,2026-10-28,BRI,T001,,2026-10,Transfer,BRI
+B174,S054,Bulanan,220000,2026-11-28,OVO,T001,,2026-11,Transfer,OVO
+B175,S055,Bulanan,135000,2026-09-24,transfer,T001,kurang 5rb,2026-09,Transfer,Transfer Bank
+B176,S055,Bulanan,195000,2026-10-23,Gopay,T001,bayar bulan ini,2026-10,Transfer,Gopay
+B177,S055,Bulanan,150000,2026-11-28,transfer,T001,,2026-11,Transfer,Transfer Bank
+B178,S057,Bulanan,140000,2026-09-28,cash,T001,,2026-09,Cash,Cash
+B179,S057,Bulanan,200000,2026-10-22,Gopay,T001,,2026-10,Transfer,Gopay
+B180,S057,Harian,60000,2026-11-18,Transfer,T001,belum full,2026-11,Transfer,Transfer Bank
+B181,S057,Harian,60000,2026-11-11,Gopay,T001,belum full,2026-11,Transfer,Gopay
+B182,S058,Bulanan,60000,2026-09-28,Cash,T001,,2026-09,Cash,Cash
+B183,S058,Bulanan,100000,2026-10-23,Gopay,T001,,2026-10,Transfer,Gopay
+B184,S058,Bulanan,80000,2026-11-28,BRI,T001,titip ke kak Nella,2026-11,Transfer,BRI
+B185,S059,Bulanan,120000,2026-09-01,Cash,T001,transfer langsung,2026-09,Cash,Cash
+B186,S059,Bulanan,150000,2026-10-06,Transfer,T001,,2026-10,Transfer,Transfer Bank
+B187,S059,Bulanan,120000,2026-11-21,Gopay,T001,,2026-11,Transfer,Gopay
+B188,S060,Bulanan,85000,2026-09-25,Transfer,T001,dibayar ibu,2026-09,Transfer,Transfer Bank
+B189,S060,Bulanan,100000,2026-10-24,Gopay,T001,,2026-10,Transfer,Gopay
+B190,S060,Bulanan,60000,2026-11-27,Transfer,T001,belum full,2026-11,Transfer,Transfer Bank
+B191,S061,Bulanan,90000,2026-09-28,Dana,T001,Lunas,2026-09,Transfer,Dana
+B192,S061,Bulanan,135000,2026-10-20,BCA,T001,,2026-10,Transfer,BCA
+B193,S061,Bulanan,75000,2026-11-21,BCA,T001,belum full,2026-11,Transfer,BCA
+B194,S062,Bulanan,120000,2026-09-23,BCA,T001,transfer langsung,2026-09,Transfer,BCA
+B195,S062,Bulanan,120000,2026-10-20,cash,T001,bukti terlampir,2026-10,Cash,Cash
+B196,S062,Harian,45000,2026-11-23,OVO,T001,,2026-11,Transfer,OVO
+B197,S062,Harian,45000,2026-11-02,transfer,T001,bayar bulan ini,2026-11,Transfer,Transfer Bank
+B198,S063,Bulanan,120000,2026-09-28,BRI,T001,kurang 5rb,2026-09,Transfer,BRI
+B199,S063,Bulanan,120000,2026-10-28,Cash,T001,,2026-10,Cash,Cash
+B200,S063,Bulanan,70000,2026-11-24,Gopay,T001,,2026-11,Transfer,Gopay
+B201,S064,Bulanan,120000,2026-09-28,cash,T001,bukti terlampir,2026-09,Cash,Cash
+B202,S064,Bulanan,135000,2026-10-23,transfer,T001,bayar bulan ini,2026-10,Transfer,Transfer Bank
+B203,S064,Bulanan,130000,2026-11-28,Dana,T001,titip ke kak Nella,2026-11,Transfer,Dana
+B204,S065,Bulanan,75000,2026-09-28,BCA,T001,dibayar ibu,2026-09,Transfer,BCA
+B205,S065,Bulanan,150000,2026-10-26,BRI,T001,,2026-10,Transfer,BRI
+B206,S065,Bulanan,105000,2026-11-21,BCA,T001,transfer langsung,2026-11,Transfer,BCA
+B207,S066,Bulanan,45000,2026-09-24,Dana,T001,dibayar ibu,2026-09,Transfer,Dana
+B208,S066,Bulanan,60000,2026-10-24,cash,T001,,2026-10,Cash,Cash
+B209,S066,Bulanan,45000,2026-11-25,BCA,T001,,2026-11,Transfer,BCA
+B210,S067,Bulanan,80000,2026-09-28,BCA,T001,bayar bulan ini,2026-09,Transfer,BCA
+B211,S067,Bulanan,100000,2026-10-28,Gopay,T001,belum full,2026-10,Transfer,Gopay
+B212,S067,Bulanan,75000,2026-11-25,Gopay,T001,titip ke kak Nella,2026-11,Transfer,Gopay
+B213,S068,Bulanan,60000,2026-09-28,Cash,T001,cicilan,2026-09,Cash,Cash
+B214,S068,Bulanan,45000,2026-10-28,BCA,T001,bukti terlampir,2026-10,Transfer,BCA
+B215,S068,Bulanan,60000,2026-11-25,BCA,T001,belum full,2026-11,Transfer,BCA
+B216,S069,Bulanan,60000,2026-09-28,Transfer,T001,,2026-09,Transfer,Transfer Bank
+B217,S069,Bulanan,75000,2026-10-27,Transfer,T001,transfer langsung,2026-10,Transfer,Transfer Bank
+B218,S069,Bulanan,60000,2026-11-28,transfer,T001,dibayar ibu,2026-11,Transfer,Transfer Bank
+B219,S071,Bulanan,160000,2026-09-07,Cash,T001,bukti terlampir,2026-09,Cash,Cash
+B220,S071,Bulanan,140000,2026-10-28,BRI,T001,cicilan,2026-10,Transfer,BRI
+B221,S071,Bulanan,140000,2026-11-26,Gopay,T001,titip ke kak Nella,2026-11,Transfer,Gopay
+B222,S072,Bulanan,115000,2026-09-20,Transfer,T001,,2026-09,Transfer,Transfer Bank
+B223,S072,Bulanan,135000,2026-10-28,transfer,T001,,2026-10,Transfer,Transfer Bank
+B224,S072,Bulanan,105000,2026-11-27,Transfer,T001,lunas,2026-11,Transfer,Transfer Bank
+B225,S073,Bulanan,60000,2026-09-28,BRI,T001,bayar bulan ini,2026-09,Transfer,BRI
+B226,S073,Bulanan,100000,2026-10-21,Transfer,T001,,2026-10,Transfer,Transfer Bank
+B227,S073,Bulanan,60000,2026-11-21,transfer,T001,,2026-11,Transfer,Transfer Bank
+B228,S074,Bulanan,60000,2026-09-28,transfer,T001,bayar bulan ini,2026-09,Transfer,Transfer Bank
+B229,S074,Bulanan,75000,2026-10-28,Transfer,T001,,2026-10,Transfer,Transfer Bank
+B230,S074,Bulanan,45000,2026-11-21,Cash,T001,,2026-11,Cash,Cash
+B231,S075,Bulanan,120000,2026-09-28,Cash,T001,titip ke kak Nella,2026-09,Cash,Cash
+B232,S075,Bulanan,135000,2026-10-25,Dana,T001,,2026-10,Transfer,Dana
+B233,S075,Bulanan,105000,2026-11-28,cash,T001,,2026-11,Cash,Cash
+B234,S076,Bulanan,105000,2026-09-23,Gopay,T001,,2026-09,Transfer,Gopay
+B235,S076,Bulanan,135000,2026-10-28,Cash,T001,bukti terlampir,2026-10,Cash,Cash
+B236,S076,Harian,45000,2026-11-24,Transfer,T001,,2026-11,Transfer,Transfer Bank
+B237,S076,Harian,60000,2026-11-06,transfer,T001,transfer langsung,2026-11,Transfer,Transfer Bank
+B238,S004,Bulanan,120000,2026-09-20,Gopay,T001,belum full,2026-09,Transfer,Gopay
+B239,S004,Bulanan,105000,2026-10-27,cash,T001,belum full,2026-10,Cash,Cash
+B240,S004,Bulanan,105000,2026-11-24,Transfer,T001,,2026-11,Transfer,Transfer Bank
+B241,S077,Harian,60000,2026-09-17,transfer,T001,cicilan,2026-09,Transfer,Transfer Bank
+B242,S077,Harian,60000,2026-09-11,transfer,T001,lunas,2026-09,Transfer,Transfer Bank
+B243,S077,Bulanan,135000,2026-10-28,cash,T001,belum full,2026-10,Cash,Cash
+B244,S077,Bulanan,105000,2026-11-28,Transfer,T001,,2026-11,Transfer,Transfer Bank
+B245,S078,Bulanan,60000,2026-09-28,BRI,T001,belum full,2026-09,Transfer,BRI
+B246,S078,Harian,30000,2026-10-10,cash,T001,lunas,2026-10,Cash,Cash
+B247,S078,Harian,45000,2026-10-01,OVO,T001,titip ke kak Nella,2026-10,Transfer,OVO
+B248,S078,Bulanan,45000,2026-11-22,Dana,T001,kurang 5rb,2026-11,Transfer,Dana
+B249,S079,Bulanan,60000,2026-09-28,OVO,T001,belum full,2026-09,Transfer,OVO
+B250,S079,Bulanan,75000,2026-10-25,transfer,T001,dibayar ibu,2026-10,Transfer,Transfer Bank
+B251,S079,Bulanan,45000,2026-11-28,transfer,T001,kurang 5rb,2026-11,Transfer,Transfer Bank
+B252,S080,Bulanan,60000,2026-09-23,Dana,T001,,2026-09,Transfer,Dana
+B253,S080,Bulanan,60000,2026-10-26,Gopay,T001,,2026-10,Transfer,Gopay
+B254,S080,Bulanan,45000,2026-11-26,OVO,T001,,2026-11,Transfer,OVO
+B255,S081,Bulanan,45000,2026-09-28,transfer,T001,kurang 5rb,2026-09,Transfer,Transfer Bank
+B256,S081,Bulanan,75000,2026-10-28,cash,T001,belum full,2026-10,Cash,Cash
+B257,S081,Bulanan,45000,2026-11-24,BRI,T001,,2026-11,Transfer,BRI
+B258,S082,Bulanan,30000,2026-09-22,Dana,T001,kurang 5rb,2026-09,Transfer,Dana
+B259,S082,Bulanan,45000,2026-10-22,BRI,T001,transfer langsung,2026-10,Transfer,BRI
+B260,S082,Bulanan,60000,2026-11-21,Dana,T001,bayar bulan ini,2026-11,Transfer,Dana
+B261,S083,Bulanan,60000,2026-09-08,Dana,T001,transfer langsung,2026-09,Transfer,Dana
+B262,S083,Bulanan,60000,2026-10-23,BRI,T001,Lunas,2026-10,Transfer,BRI
+B263,S083,Bulanan,45000,2026-11-23,Gopay,T001,bayar bulan ini,2026-11,Transfer,Gopay
+B264,S084,Bulanan,60000,2026-09-28,Cash,T001,,2026-09,Cash,Cash
+B265,S084,Bulanan,80000,2026-10-09,Dana,T001,bayar bulan ini,2026-10,Transfer,Dana
+B266,S084,Bulanan,60000,2026-11-21,Dana,T001,transfer langsung,2026-11,Transfer,Dana
+B267,S085,Bulanan,65000,2026-09-25,Cash,T001,bukti terlampir,2026-09,Cash,Cash
+B268,S085,Bulanan,35000,2026-10-24,Transfer,T001,dibayar ibu,2026-10,Transfer,Transfer Bank
+B269,S085,Bulanan,60000,2026-11-22,transfer,T001,belum full,2026-11,Transfer,Transfer Bank
+B270,S086,Bulanan,135000,2026-09-28,BRI,T002,titip ke kak Nella,2026-09,Transfer,BRI
+B271,S086,Harian,60000,2026-10-16,OVO,T002,cicilan,2026-10,Transfer,OVO
+B272,S086,Harian,60000,2026-10-20,Dana,T002,lunas,2026-10,Transfer,Dana
+B273,S086,Bulanan,105000,2026-11-27,Dana,T002,titip ke kak Nella,2026-11,Transfer,Dana
+B274,S087,Bulanan,260000,2026-09-22,Transfer,T002,belum full,2026-09,Transfer,Transfer Bank
+B275,S087,Bulanan,260000,2026-10-27,Cash,T002,,2026-10,Cash,Cash
+B276,S087,Bulanan,200000,2026-11-21,Cash,T002,lunas,2026-11,Cash,Cash
+B277,S088,Bulanan,120000,2026-09-21,transfer,T002,,2026-09,Transfer,Transfer Bank
+B278,S088,Bulanan,120000,2026-10-25,cash,T002,,2026-10,Cash,Cash
+B279,S088,Bulanan,120000,2026-11-27,OVO,T002,,2026-11,Transfer,OVO
+B281,S089,Harian,60000,2026-09-06,Dana,T002,,2026-09,Transfer,Dana
+B282,S089,Harian,75000,2026-09-04,Dana,T002,,2026-09,Transfer,Dana
+B283,S089,Bulanan,135000,2026-10-28,OVO,T002,cicilan,2026-10,Transfer,OVO
+B284,S089,Bulanan,120000,2026-11-23,Gopay,T002,,2026-11,Transfer,Gopay
+B285,S090,Harian,120000,2026-09-06,BRI,T002,bukti terlampir,2026-09,Transfer,BRI
+B286,S090,Harian,135000,2026-09-02,Dana,T002,,2026-09,Transfer,Dana
+B287,S090,Harian,105000,2026-10-27,Dana,T002,,2026-10,Transfer,Dana
+B288,S090,Harian,120000,2026-10-09,Cash,T002,lunas,2026-10,Cash,Cash
+B289,S090,Bulanan,225000,2026-11-24,OVO,T002,bayar bulan ini,2026-11,Transfer,OVO
+B290,S091,Bulanan,260000,2026-09-28,Gopay,T002,dibayar ibu,2026-09,Transfer,Gopay
+B291,S091,Harian,120000,2026-10-06,Transfer,T002,dibayar ibu,2026-10,Transfer,Transfer Bank
+B292,S091,Harian,120000,2026-10-16,Gopay,T002,,2026-10,Transfer,Gopay
+B293,S091,Bulanan,220000,2026-11-23,Dana,T002,,2026-11,Transfer,Dana
+B294,S092,Bulanan,210000,2026-09-27,OVO,T002,dibayar ibu,2026-09,Transfer,OVO
+B295,S092,Bulanan,165000,2026-10-28,Gopay,T002,,2026-10,Transfer,Gopay
+B296,S092,Bulanan,165000,2026-11-20,OVO,T002,kurang 5rb,2026-11,Transfer,OVO
+B297,S093,Bulanan,105000,2026-09-28,Transfer,T002,bayar bulan ini,2026-09,Transfer,Transfer Bank
+B298,S093,Bulanan,160000,2026-10-27,Gopay,T002,bayar bulan ini,2026-10,Transfer,Gopay
+B299,S093,Bulanan,100000,2026-11-25,Gopay,T002,bayar bulan ini,2026-11,Transfer,Gopay
+B300,S094,Bulanan,240000,2026-09-23,cash,T002,Lunas,2026-09,Cash,Cash
+B301,S094,Bulanan,200000,2026-10-06,OVO,T002,belum full,2026-10,Transfer,OVO
+B302,S094,Bulanan,240000,2026-11-22,cash,T002,belum full,2026-11,Cash,Cash
+B303,S095,Bulanan,150000,2026-09-26,Cash,T002,transfer langsung,2026-09,Cash,Cash
+B304,S095,Bulanan,150000,2026-10-23,Gopay,T002,kurang 5rb,2026-10,Transfer,Gopay
+B305,S095,Harian,75000,2026-11-06,Cash,T002,,2026-11,Cash,Cash
+B306,S095,Harian,75000,2026-11-28,Cash,T002,Lunas,2026-11,Cash,Cash
+B307,S096,Bulanan,100000,2026-09-23,Dana,T003,belum full,2026-09,Transfer,Dana
+B308,S096,Bulanan,180000,2026-10-28,cash,T003,dibayar ibu,2026-10,Cash,Cash
+B309,S096,Bulanan,160000,2026-11-28,Transfer,T003,dibayar ibu,2026-11,Transfer,Transfer Bank
+B310,S097,Bulanan,140000,2026-09-28,Cash,T003,transfer langsung,2026-09,Cash,Cash
+B311,S097,Bulanan,140000,2026-10-22,Dana,T003,belum full,2026-10,Transfer,Dana
+B312,S097,Bulanan,160000,2026-11-28,OVO,T003,,2026-11,Transfer,OVO
+B313,S098,Bulanan,220000,2026-09-21,OVO,T003,dibayar ibu,2026-09,Transfer,OVO
+B314,S098,Bulanan,240000,2026-10-22,Dana,T003,kurang 5rb,2026-10,Transfer,Dana
+B315,S098,Bulanan,180000,2026-11-22,transfer,T003,kurang 5rb,2026-11,Transfer,Transfer Bank
+B316,S099,Bulanan,180000,2026-09-28,Cash,T003,belum full,2026-09,Cash,Cash
+B317,S099,Bulanan,140000,2026-10-23,BCA,T003,titip ke kak Nella,2026-10,Transfer,BCA
+B318,S099,Bulanan,160000,2026-11-26,BRI,T003,kurang 5rb,2026-11,Transfer,BRI
+B319,S100,Harian,90000,2026-09-04,BCA,T003,,2026-09,Transfer,BCA
+B320,S100,Harian,105000,2026-09-18,BRI,T003,,2026-09,Transfer,BRI
+B321,S100,Bulanan,165000,2026-10-22,OVO,T003,bayar bulan ini,2026-10,Transfer,OVO
+B322,S100,Bulanan,165000,2026-11-28,transfer,T003,dibayar ibu,2026-11,Transfer,Transfer Bank
+B323,S101,Bulanan,160000,2026-09-28,Dana,T003,transfer langsung,2026-09,Transfer,Dana
+B324,S101,Bulanan,180000,2026-10-28,Transfer,T003,,2026-10,Transfer,Transfer Bank
+B325,S101,Harian,60000,2026-11-22,BRI,T003,,2026-11,Transfer,BRI
+B326,S101,Harian,80000,2026-11-06,BRI,T003,belum full,2026-11,Transfer,BRI
+B327,S102,Bulanan,320000,2026-09-22,Dana,T003,Lunas,2026-09,Transfer,Dana
+B328,S102,Bulanan,340000,2026-10-28,transfer,T003,titip ke kak Nella,2026-10,Transfer,Transfer Bank
+B329,S102,Bulanan,280000,2026-11-21,Transfer,T003,belum full,2026-11,Transfer,Transfer Bank
+B330,S103,Bulanan,195000,2026-09-28,Dana,T003,lunas,2026-09,Transfer,Dana
+B331,S103,Harian,90000,2026-10-11,OVO,T003,transfer langsung,2026-10,Transfer,OVO
+B332,S103,Harian,105000,2026-10-25,BCA,T003,dibayar ibu,2026-10,Transfer,BCA
+B333,S103,Bulanan,165000,2026-11-23,Transfer,T003,kurang 5rb,2026-11,Transfer,Transfer Bank
+B334,S104,Bulanan,160000,2026-09-21,OVO,T003,,2026-09,Transfer,OVO
+B335,S104,Bulanan,180000,2026-10-28,BCA,T003,,2026-10,Transfer,BCA
+B336,S104,Bulanan,140000,2026-11-26,BCA,T003,Lunas,2026-11,Transfer,BCA
+B337,S105,Bulanan,280000,2026-09-21,BRI,T003,,2026-09,Transfer,BRI
+B338,S105,Bulanan,360000,2026-10-28,Transfer,T003,belum full,2026-10,Transfer,Transfer Bank
+B339,S105,Bulanan,300000,2026-11-10,cash,T003,lunas,2026-11,Cash,Cash
+B340,S106,Bulanan,600000,2026-09-06,OVO,T004,,2026-09,Transfer,OVO
+B341,S106,Bulanan,650000,2026-10-28,Gopay,T004,cicilan,2026-10,Transfer,Gopay
+B342,S106,Bulanan,550000,2026-11-06,transfer,T004,,2026-11,Transfer,Transfer Bank
+B343,S107,Bulanan,450000,2026-09-25,cash,T004,,2026-09,Cash,Cash
+B344,S107,Bulanan,450000,2026-10-26,Gopay,T004,Lunas,2026-10,Transfer,Gopay
+B345,S107,Bulanan,480000,2026-11-24,cash,T004,,2026-11,Cash,Cash
+B346,S108,Bulanan,320000,2026-09-28,Gopay,T004,lunas,2026-09,Transfer,Gopay
+B347,S108,Bulanan,300000,2026-10-25,BCA,T004,Lunas,2026-10,Transfer,BCA
+B348,S108,Bulanan,260000,2026-11-21,Dana,T004,transfer langsung,2026-11,Transfer,Dana
+B349,S109,Bulanan,315000,2026-09-20,BRI,T004,lunas,2026-09,Transfer,BRI
+B350,S109,Bulanan,320000,2026-10-21,Transfer,T004,,2026-10,Transfer,Transfer Bank
+B351,S109,Harian,140000,2026-11-01,BRI,T004,Lunas,2026-11,Transfer,BRI
+B352,S109,Harian,160000,2026-11-16,Gopay,T004,,2026-11,Transfer,Gopay
+B353,S110,Bulanan,480000,2026-09-28,Transfer,T004,dibayar ibu,2026-09,Transfer,Transfer Bank
+B354,S110,Bulanan,390000,2026-10-28,OVO,T004,kurang 5rb,2026-10,Transfer,OVO
+B355,S110,Bulanan,390000,2026-11-23,OVO,T004,,2026-11,Transfer,OVO
+B356,S111,Bulanan,800000,2026-09-06,Gopay,T004,bukti terlampir,2026-09,Transfer,Gopay
+B357,S111,Bulanan,800000,2026-10-24,Gopay,T004,,2026-10,Transfer,Gopay
+B358,S111,Bulanan,750000,2026-11-21,Transfer,T004,,2026-11,Transfer,Transfer Bank
+B359,S112,Bulanan,160000,2026-09-05,Transfer,T004,kurang 5rb,2026-09,Transfer,Transfer Bank
+B360,S112,Bulanan,180000,2026-10-28,OVO,T004,lunas,2026-10,Transfer,OVO
+B361,S112,Bulanan,140000,2026-11-20,OVO,T004,transfer langsung,2026-11,Transfer,OVO
+B362,S113,Bulanan,300000,2026-09-22,BRI,T004,,2026-09,Transfer,BRI
+B363,S113,Bulanan,350000,2026-10-25,OVO,T004,lunas,2026-10,Transfer,OVO
+B364,S113,Bulanan,300000,2026-11-20,Transfer,T004,kurang 5rb,2026-11,Transfer,Transfer Bank
+B365,S114,Bulanan,360000,2026-09-27,Gopay,T004,dibayar ibu,2026-09,Transfer,Gopay
+B366,S114,Harian,160000,2026-10-28,OVO,T004,,2026-10,Transfer,OVO
+B367,S114,Harian,160000,2026-10-04,OVO,T004,dibayar ibu,2026-10,Transfer,OVO
+B368,S114,Bulanan,240000,2026-11-23,transfer,T004,transfer langsung,2026-11,Transfer,Transfer Bank
+B369,S115,Bulanan,210000,2026-09-20,cash,T004,,2026-09,Cash,Cash
+B370,S115,Bulanan,240000,2026-10-28,Transfer,T004,,2026-10,Transfer,Transfer Bank
+B371,S115,Bulanan,210000,2026-11-28,transfer,T004,lunas,2026-11,Transfer,Transfer Bank
+B372,S116,Bulanan,300000,2026-09-25,transfer,T005,titip ke kak Nella,2026-09,Transfer,Transfer Bank
+B373,S116,Bulanan,325000,2026-10-25,BCA,T005,lunas,2026-10,Transfer,BCA
+B374,S116,Bulanan,225000,2026-11-28,transfer,T005,cicilan,2026-11,Transfer,Transfer Bank
+B375,S117,Bulanan,325000,2026-09-20,BCA,T005,lunas,2026-09,Transfer,BCA
+B376,S117,Bulanan,300000,2026-10-28,OVO,T005,,2026-10,Transfer,OVO
+B377,S117,Bulanan,275000,2026-11-20,OVO,T005,,2026-11,Transfer,OVO
+B378,S118,Bulanan,305000,2026-09-28,OVO,T005,belum full,2026-09,Transfer,OVO
+B379,S118,Bulanan,325000,2026-10-25,Gopay,T005,belum full,2026-10,Transfer,Gopay
+B380,S118,Bulanan,275000,2026-11-21,Dana,T005,Lunas,2026-11,Transfer,Dana
+B381,S119,Harian,150000,2026-09-07,Cash,T005,,2026-09,Cash,Cash
+B382,S119,Harian,150000,2026-09-02,Gopay,T005,lunas,2026-09,Transfer,Gopay
+B383,S119,Bulanan,350000,2026-10-28,Gopay,T005,belum full,2026-10,Transfer,Gopay
+B384,S119,Bulanan,275000,2026-11-23,BRI,T005,titip ke kak Nella,2026-11,Transfer,BRI
+B385,S120,Bulanan,350000,2026-09-28,Cash,T005,,2026-09,Cash,Cash
+B386,S120,Bulanan,425000,2026-10-26,BRI,T005,bukti terlampir,2026-10,Transfer,BRI
+B387,S120,Bulanan,355000,2026-11-28,Transfer,T005,,2026-11,Transfer,Transfer Bank
+B389,S121,Bulanan,320000,2026-09-28,BRI,T005,titip ke kak Nella,2026-09,Transfer,BRI
+B390,S121,Bulanan,340000,2026-10-24,Gopay,T005,titip ke kak Nella,2026-10,Transfer,Gopay
+B391,S121,Bulanan,240000,2026-11-20,Transfer,T005,cicilan,2026-11,Transfer,Transfer Bank
+B392,S122,Harian,160000,2026-09-04,Dana,T005,,2026-09,Transfer,Dana
+B393,S122,Harian,160000,2026-09-02,cash,T005,dibayar ibu,2026-09,Cash,Cash
+B394,S122,Bulanan,320000,2026-10-22,OVO,T005,dibayar ibu,2026-10,Transfer,OVO
+B395,S122,Bulanan,320000,2026-11-21,Transfer,T005,titip ke kak Nella,2026-11,Transfer,Transfer Bank
+B396,S123,Bulanan,450000,2026-09-10,Cash,T005,titip ke kak Nella,2026-09,Cash,Cash
+B397,S123,Bulanan,425000,2026-10-28,transfer,T005,,2026-10,Transfer,Transfer Bank
+B398,S123,Bulanan,325000,2026-11-20,Dana,T005,,2026-11,Transfer,Dana
+B399,S124,Harian,150000,2026-09-06,BCA,T005,cicilan,2026-09,Transfer,BCA
+B400,S124,Harian,150000,2026-09-25,Transfer,T005,belum full,2026-09,Transfer,Transfer Bank
+B401,S124,Bulanan,300000,2026-10-22,Cash,T005,lunas,2026-10,Cash,Cash
+B402,S124,Bulanan,275000,2026-11-22,Cash,T005,bukti terlampir,2026-11,Cash,Cash
+B403,S125,Bulanan,275000,2026-09-28,Cash,T005,,2026-09,Cash,Cash
+B404,S125,Bulanan,325000,2026-10-25,Dana,T005,Lunas,2026-10,Transfer,Dana
+B405,S125,Bulanan,230000,2026-11-23,BRI,T005,kurang 5rb,2026-11,Transfer,BRI
+B406,S126,Bulanan,400000,2026-09-20,OVO,T006,,2026-09,Transfer,OVO
+B407,S126,Bulanan,400000,2026-10-25,BRI,T006,belum full,2026-10,Transfer,BRI
+B408,S126,Bulanan,400000,2026-11-20,cash,T006,,2026-11,Cash,Cash
+B410,S127,Bulanan,275000,2026-09-25,transfer,T006,cicilan,2026-09,Transfer,Transfer Bank
+B411,S127,Bulanan,325000,2026-10-28,Transfer,T006,titip ke kak Nella,2026-10,Transfer,Transfer Bank
+B412,S127,Harian,150000,2026-11-08,cash,T006,,2026-11,Cash,Cash
+B413,S127,Harian,150000,2026-11-28,Gopay,T006,lunas,2026-11,Transfer,Gopay
+B414,S128,Bulanan,240000,2026-09-25,cash,T006,bukti terlampir,2026-09,Cash,Cash
+B415,S128,Bulanan,270000,2026-10-23,BCA,T006,bukti terlampir,2026-10,Transfer,BCA
+B416,S128,Bulanan,215000,2026-11-26,OVO,T006,kurang 5rb,2026-11,Transfer,OVO
+B417,S129,Bulanan,340000,2026-09-21,BRI,T006,kurang 5rb,2026-09,Transfer,BRI
+B418,S129,Bulanan,340000,2026-10-23,Transfer,T006,bukti terlampir,2026-10,Transfer,Transfer Bank
+B419,S129,Bulanan,260000,2026-11-20,Cash,T006,belum full,2026-11,Cash,Cash
+B420,S130,Bulanan,240000,2026-09-20,Dana,T006,transfer langsung,2026-09,Transfer,Dana
+B421,S130,Bulanan,270000,2026-10-21,Gopay,T006,bayar bulan ini,2026-10,Transfer,Gopay
+B422,S130,Bulanan,235000,2026-11-28,cash,T006,,2026-11,Cash,Cash
+B423,S131,Bulanan,320000,2026-09-25,Transfer,T006,cicilan,2026-09,Transfer,Transfer Bank
+B424,S131,Bulanan,230000,2026-10-20,BRI,T006,,2026-10,Transfer,BRI
+B425,S131,Bulanan,310000,2026-11-28,BCA,T006,cicilan,2026-11,Transfer,BCA
+B426,S132,Bulanan,160000,2026-09-10,cash,T006,bayar bulan ini,2026-09,Cash,Cash
+B427,S132,Bulanan,160000,2026-10-27,BCA,T006,bayar bulan ini,2026-10,Transfer,BCA
+B428,S132,Bulanan,120000,2026-11-25,transfer,T006,dibayar ibu,2026-11,Transfer,Transfer Bank
+B429,S133,Bulanan,240000,2026-09-27,Dana,T006,bukti terlampir,2026-09,Transfer,Dana
+B430,S133,Bulanan,260000,2026-10-25,transfer,T006,belum full,2026-10,Transfer,Transfer Bank
+B431,S133,Bulanan,200000,2026-11-20,Dana,T006,lunas,2026-11,Transfer,Dana
+B432,S134,Bulanan,200000,2026-09-28,Transfer,T006,transfer langsung,2026-09,Transfer,Transfer Bank
+B433,S134,Bulanan,235000,2026-10-21,Cash,T006,,2026-10,Cash,Cash
+B434,S134,Bulanan,200000,2026-11-28,BCA,T006,titip ke kak Nella,2026-11,Transfer,BCA
+B435,S135,Bulanan,225000,2026-09-28,cash,T006,transfer langsung,2026-09,Cash,Cash
+B436,S135,Bulanan,200000,2026-10-28,OVO,T006,bukti terlampir,2026-10,Transfer,OVO
+B437,S135,Bulanan,150000,2026-11-27,Transfer,T006,dibayar ibu,2026-11,Transfer,Transfer Bank
+B438,S136,Bulanan,200000,2026-09-26,BCA,T007,belum full,2026-09,Transfer,BCA
+B439,S136,Bulanan,220000,2026-10-22,Cash,T007,lunas,2026-10,Cash,Cash
+B440,S136,Bulanan,220000,2026-11-22,cash,T007,bayar bulan ini,2026-11,Cash,Cash
+B441,S137,Bulanan,175000,2026-09-28,Transfer,T007,kurang 5rb,2026-09,Transfer,Transfer Bank
+B442,S137,Harian,100000,2026-10-23,BCA,T007,bukti terlampir,2026-10,Transfer,BCA
+B443,S137,Harian,125000,2026-10-06,Dana,T007,,2026-10,Transfer,Dana
+B444,S137,Bulanan,175000,2026-11-08,Gopay,T007,,2026-11,Transfer,Gopay
+B445,S138,Bulanan,550000,2026-09-21,cash,T007,,2026-09,Cash,Cash
+B446,S138,Bulanan,600000,2026-10-28,Gopay,T007,,2026-10,Transfer,Gopay
+B447,S138,Bulanan,600000,2026-11-28,Gopay,T007,kurang 5rb,2026-11,Transfer,Gopay
+B448,S139,Bulanan,225000,2026-09-27,Transfer,T007,,2026-09,Transfer,Transfer Bank
+B449,S139,Harian,100000,2026-10-27,Gopay,T007,belum full,2026-10,Transfer,Gopay
+B450,S139,Harian,125000,2026-10-21,BCA,T007,kurang 5rb,2026-10,Transfer,BCA
+B451,S139,Bulanan,175000,2026-11-21,Dana,T007,,2026-11,Transfer,Dana
+B452,S140,Bulanan,320000,2026-09-21,BRI,T007,,2026-09,Transfer,BRI
+B453,S140,Bulanan,320000,2026-10-27,OVO,T007,Lunas,2026-10,Transfer,OVO
+B454,S140,Harian,140000,2026-11-01,Gopay,T007,lunas,2026-11,Transfer,Gopay
+B455,S140,Harian,140000,2026-11-02,OVO,T007,bayar bulan ini,2026-11,Transfer,OVO
+B456,S141,Bulanan,800000,2026-09-22,Transfer,T007,bayar bulan ini,2026-09,Transfer,Transfer Bank
+B457,S141,Bulanan,850000,2026-10-28,Gopay,T007,,2026-10,Transfer,Gopay
+B458,S141,Bulanan,650000,2026-11-22,Gopay,T007,bayar bulan ini,2026-11,Transfer,Gopay
+B459,S142,Bulanan,175000,2026-09-26,OVO,T007,dibayar ibu,2026-09,Transfer,OVO
+B460,S142,Bulanan,180000,2026-10-23,Transfer,T007,lunas,2026-10,Transfer,Transfer Bank
+B461,S142,Bulanan,175000,2026-11-20,transfer,T007,belum full,2026-11,Transfer,Transfer Bank
+B462,S143,Bulanan,320000,2026-09-28,BRI,T007,,2026-09,Transfer,BRI
+B463,S143,Bulanan,340000,2026-10-27,Dana,T007,bukti terlampir,2026-10,Transfer,Dana
+B464,S143,Bulanan,320000,2026-11-26,Dana,T007,lunas,2026-11,Transfer,Dana
+B465,S144,Bulanan,275000,2026-09-28,OVO,T007,lunas,2026-09,Transfer,OVO
+B466,S144,Bulanan,275000,2026-10-22,Dana,T007,,2026-10,Transfer,Dana
+B467,S144,Bulanan,250000,2026-11-23,BCA,T007,bayar bulan ini,2026-11,Transfer,BCA
+B468,S145,Bulanan,300000,2026-09-28,transfer,T007,transfer langsung,2026-09,Transfer,Transfer Bank
+B469,S145,Bulanan,325000,2026-10-23,Dana,T007,,2026-10,Transfer,Dana
+B470,S145,Bulanan,275000,2026-11-28,Transfer,T007,kurang 5rb,2026-11,Transfer,Transfer Bank
+B471,S146,Harian,75000,2026-09-10,transfer,T008,,2026-09,Transfer,Transfer Bank
+B472,S146,Harian,100000,2026-09-27,transfer,T008,,2026-09,Transfer,Transfer Bank
+B473,S146,Bulanan,175000,2026-10-28,transfer,T008,,2026-10,Transfer,Transfer Bank
+B474,S146,Bulanan,175000,2026-11-28,BRI,T008,,2026-11,Transfer,BRI
+B475,S147,Bulanan,325000,2026-09-25,Dana,T008,,2026-09,Transfer,Dana
+B476,S147,Harian,150000,2026-10-06,BCA,T008,Lunas,2026-10,Transfer,BCA
+B477,S147,Harian,150000,2026-10-25,OVO,T008,lunas,2026-10,Transfer,OVO
+B478,S147,Bulanan,250000,2026-11-21,Cash,T008,dibayar ibu,2026-11,Cash,Cash
+B479,S148,Bulanan,400000,2026-09-28,Transfer,T008,bukti terlampir,2026-09,Transfer,Transfer Bank
+B480,S148,Bulanan,450000,2026-10-28,cash,T008,belum full,2026-10,Cash,Cash
+B481,S148,Bulanan,350000,2026-11-28,Gopay,T008,belum full,2026-11,Transfer,Gopay
+B482,S149,Bulanan,375000,2026-09-27,Transfer,T008,,2026-09,Transfer,Transfer Bank
+B483,S149,Bulanan,425000,2026-10-21,BRI,T008,bukti terlampir,2026-10,Transfer,BRI
+B484,S149,Bulanan,375000,2026-11-24,Gopay,T008,kurang 5rb,2026-11,Transfer,Gopay
+B485,S150,Bulanan,390000,2026-09-28,Gopay,T008,kurang 5rb,2026-09,Transfer,Gopay
+B486,S150,Bulanan,420000,2026-10-24,Transfer,T008,bukti terlampir,2026-10,Transfer,Transfer Bank
+B487,S150,Bulanan,360000,2026-11-02,cash,T008,kurang 5rb,2026-11,Cash,Cash
+B488,S151,Harian,210000,2026-09-22,OVO,T008,transfer langsung,2026-09,Transfer,OVO
+B489,S151,Harian,210000,2026-09-12,Dana,T008,,2026-09,Transfer,Dana
+B490,S151,Harian,180000,2026-10-04,OVO,T008,,2026-10,Transfer,OVO
+B491,S151,Harian,210000,2026-10-03,Cash,T008,bayar bulan ini,2026-10,Cash,Cash
+B492,S151,Bulanan,360000,2026-11-28,Dana,T008,,2026-11,Transfer,Dana
+B493,S152,Bulanan,240000,2026-09-22,BCA,T008,kurang 5rb,2026-09,Transfer,BCA
+B494,S152,Bulanan,270000,2026-10-10,BCA,T008,dibayar ibu,2026-10,Transfer,BCA
+B495,S152,Bulanan,180000,2026-11-24,Dana,T008,lunas,2026-11,Transfer,Dana
+B496,S153,Bulanan,240000,2026-09-28,Dana,T008,kurang 5rb,2026-09,Transfer,Dana
+B497,S153,Bulanan,260000,2026-10-26,BCA,T008,,2026-10,Transfer,BCA
+B498,S153,Bulanan,220000,2026-11-27,Cash,T008,,2026-11,Cash,Cash
+B499,S154,Bulanan,450000,2026-09-25,Gopay,T008,,2026-09,Transfer,Gopay
+B500,S154,Bulanan,475000,2026-10-25,Dana,T008,bayar bulan ini,2026-10,Transfer,Dana
+B501,S154,Bulanan,390000,2026-11-26,Cash,T008,lunas,2026-11,Cash,Cash
+B502,S155,Bulanan,160000,2026-09-25,Cash,T008,,2026-09,Cash,Cash
+B503,S155,Bulanan,180000,2026-10-22,BCA,T008,,2026-10,Transfer,BCA
+B504,S155,Bulanan,140000,2026-11-27,BCA,T008,cicilan,2026-11,Transfer,BCA
