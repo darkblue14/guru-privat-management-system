@@ -1,0 +1,391 @@
+﻿jadwal_id,tutor_id,nama_tutor,wilayah_tutor,siswa_id,nama_panggilan,nama_lengkap,jenis_les,lokasi_les,tarif,hari,jam_mulai,slot_waktu,tipe_sesi,aktif
+J020,T001,Miss Nellam,Tegalglagah,S020,Azrina,Azrina Rizki Budiman,Mapel,Tempat,15000,Senin,07:15,Pagi,Kelompok,True
+J011,T001,Miss Nellam,Tegalglagah,S011,Nadif,Nadif Hamzah,Calistung,Tempat,15000,Senin,07:15,Pagi,Kelompok,True
+J022,T001,Miss Nellam,Tegalglagah,S022,Kia,Kia Gunawan,Calistung,Rumah,15000,Senin,07:30,Pagi,Individual,False
+J023,T001,Miss Nellam,Tegalglagah,S023,Nisa,Nisa Al Prasetyo,Calistung,Rumah,15000,Senin,07:45,Pagi,Kelompok,True
+J021,T001,Miss Nellam,Tegalglagah,S021,Alfahrezi,Alfahrezi Wibowo,Calistung,Rumah,15000,Senin,08:15,Pagi,Kelompok,True
+J019,T001,Miss Nellam,Tegalglagah,S019,Habel,Muh. Habel Bachtiar,Mapel,Tempat,15000,Senin,09:30,Pagi,Kelompok,True
+J012,T001,Miss Nellam,Tegalglagah,S012,Gibran,Gibran Khusna,Calistung,Rumah,15000,Senin,10:00,Pagi,Individual,True
+J013,T001,Miss Nellam,Tegalglagah,S013,Danis,Danis Lestari,Calistung,Tempat,15000,Senin,10:40,Pagi,Individual,True
+J001,T001,Miss Nellam,Tegalglagah,S001,Keysa,Keysa Sholeh,Mapel,Tempat,15000,Senin,11:30,Pagi,Kelompok,True
+J018,T001,Miss Nellam,Tegalglagah,S018,Rama,Rama Firmansyah,Calistung,Rumah,15000,Senin,11:45,Pagi,Individual,True
+J002,T001,Miss Nellam,Tegalglagah,S002,Farel,Farel Utami,Mapel,Rumah,20000,Senin,12:30,Siang,Kelompok,True
+J003,T001,Miss Nellam,Tegalglagah,S003,Arsya,Arsya Anggraini,Mapel,Rumah,20000,Senin,13:15,Siang,Individual,True
+J014,T001,Miss Nellam,Tegalglagah,S014,Yusuf,Yusuf Ramadhan,Calistung,Rumah,15000,Senin,13:30,Siang,Kelompok,True
+J004,T001,Miss Nellam,Tegalglagah,S004,Adrian,Adrian Tri Mufidah,Calistung,Tempat,15000,Senin,14:00,Siang,Individual,False
+J005,T001,Miss Nellam,Tegalglagah,S005,Husna,Husna Kusuma,Mapel,Rumah,20000,Senin,15:00,Sore,Individual,True
+J015,T001,Miss Nellam,Tegalglagah,S015,Ibnu,Ibnu Hakim,Mapel,Tempat,15000,Senin,15:00,Sore,Individual,True
+J024,T001,Miss Nellam,Tegalglagah,S024,Seryl,Seryl Cahyo Ghazali,Mapel,Rumah,20000,Senin,15:15,Sore,Individual,True
+J017,T001,Miss Nellam,Tegalglagah,S017,Afifah,Afifah Saputra,Calistung,Rumah,15000,Senin,15:30,Sore,Kelompok,True
+J016,T001,Miss Nellam,Tegalglagah,S016,Hafizah,Hafizah Utama Wardani,Calistung,Rumah,15000,Senin,15:30,Sore,Individual,True
+J006,T001,Miss Nellam,Tegalglagah,S006,Fahrie,Fahrie Saputra Prasetyo,Calistung,Tempat,15000,Senin,16:00,Sore,Individual,True
+J007,T001,Miss Nellam,Tegalglagah,S007,Agis,Agis Ramadan Maulana,Calistung,Tempat,15000,Senin,17:00,Sore,Individual,True
+J008,T001,Miss Nellam,Tegalglagah,S008,Naila,Naila Nur Nugroho,Calistung,Rumah,15000,Senin,18:30,Malam,Individual,False
+J009,T001,Miss Nellam,Tegalglagah,S009,Asila,Asila Setiawan,Calistung,Rumah,15000,Senin,19:00,Malam,Individual,True
+J010,T001,Miss Nellam,Tegalglagah,S010,Erno,Erno Kurnia Rahayu,Calistung,Rumah,15000,Senin,19:30,Malam,Individual,True
+J053,T001,Miss Nellam,Tegalglagah,S045,Ega,Ega Putri Asyhari,Mapel,Rumah,20000,Selasa,09:15,Pagi,Individual,True
+J042,T001,Miss Nellam,Tegalglagah,S019,Habel,Muh. Habel Bachtiar,Mapel,Tempat,15000,Selasa,09:45,Pagi,Individual,True
+J025,T001,Miss Nellam,Tegalglagah,S025,Epan,Epan Ghazali,Mapel,Rumah,20000,Selasa,10:30,Pagi,Kelompok,True
+J048,T001,Miss Nellam,Tegalglagah,S023,Nisa,Nisa Al Prasetyo,Calistung,Rumah,15000,Selasa,11:00,Pagi,Kelompok,True
+J039,T001,Miss Nellam,Tegalglagah,S012,Gibran,Gibran Khusna,Calistung,Rumah,15000,Selasa,11:30,Pagi,Individual,True
+J026,T001,Miss Nellam,Tegalglagah,S026,Keanu,M. Keanu Prabowo,Calistung,Rumah,15000,Selasa,11:30,Pagi,Individual,True
+J027,T001,Miss Nellam,Tegalglagah,S027,Bastian,Bastian Hasanah,Calistung,Rumah,15000,Selasa,12:00,Siang,Individual,True
+J047,T001,Miss Nellam,Tegalglagah,S041,Eca,Eca Budiman,Calistung,Rumah,15000,Selasa,12:15,Siang,Individual,True
+J049,T001,Miss Nellam,Tegalglagah,S024,Seryl,Seryl Cahyo Ghazali,Mapel,Rumah,20000,Selasa,12:15,Siang,Kelompok,True
+J028,T001,Miss Nellam,Tegalglagah,S028,Naura,Naura Setiawan,Calistung,Rumah,15000,Selasa,12:30,Siang,Individual,True
+J045,T001,Miss Nellam,Tegalglagah,S021,Alfahrezi,Alfahrezi Wibowo,Calistung,Rumah,15000,Selasa,12:45,Siang,Individual,True
+J029,T001,Miss Nellam,Tegalglagah,S017,Afifah,Afifah Saputra,Calistung,Rumah,15000,Selasa,13:00,Siang,Kelompok,True
+J038,T001,Miss Nellam,Tegalglagah,S036,Nadhif,Nadhif Hasanah,Calistung,Tempat,15000,Selasa,13:15,Siang,Individual,True
+J037,T001,Miss Nellam,Tegalglagah,S035,Alfa,Alfa,Mapel,Rumah,20000,Selasa,13:45,Siang,Individual,True
+J030,T001,Miss Nellam,Tegalglagah,S029,Nesha,Nesha Sari,Mapel,Rumah,20000,Selasa,14:00,Siang,Individual,True
+J031,T001,Miss Nellam,Tegalglagah,S030,Fahri,Fahri Rohman,Mapel,Rumah,20000,Selasa,14:45,Siang,Individual,False
+J043,T001,Miss Nellam,Tegalglagah,S039,Aura,Aura Lestari,Mapel,Rumah,20000,Selasa,15:15,Sore,Individual,True
+J041,T001,Miss Nellam,Tegalglagah,S038,Athala,Athala Putri Kusuma,Mapel,Rumah,20000,Selasa,15:45,Sore,Individual,True
+J032,T001,Miss Nellam,Tegalglagah,S031,Kinar,Kinar Nugroho Nurdiana,Calistung,Rumah,15000,Selasa,15:45,Sore,Individual,True
+J040,T001,Miss Nellam,Tegalglagah,S037,Danish,Mohammad Danish Setiawan,Calistung,Rumah,15000,Selasa,16:15,Sore,Individual,True
+J033,T001,Miss Nellam,Tegalglagah,S032,Moli,Moli Saputri,Calistung,Tempat,15000,Selasa,16:30,Sore,Kelompok,True
+J046,T001,Miss Nellam,Tegalglagah,S040,Shahia,Shahia Cahyo Putra,Calistung,Rumah,15000,Selasa,16:30,Sore,Individual,True
+J052,T001,Miss Nellam,Tegalglagah,S044,Ahtar,Ahtar Setia Putri,Mapel,Rumah,20000,Selasa,16:45,Sore,Individual,True
+J050,T001,Miss Nellam,Tegalglagah,S042,Singgang,Singgang Nurdiana,Mapel,Tempat,15000,Selasa,17:15,Sore,Individual,True
+J051,T001,Miss Nellam,Tegalglagah,S043,Fira,Fira Sandy Wibowo,Mapel,Rumah,20000,Selasa,18:00,Malam,Kelompok,True
+J034,T001,Miss Nellam,Tegalglagah,S033,Azril,Azril Ramadhan,Calistung,Rumah,15000,Selasa,18:30,Malam,Kelompok,True
+J054,T001,Miss Nellam,Tegalglagah,S046,Nayef,Nayef Yusuf,Calistung,Rumah,15000,Selasa,18:30,Malam,Kelompok,True
+J044,T001,Miss Nellam,Tegalglagah,S020,Azrina,Azrina Rizki Budiman,Mapel,Tempat,15000,Selasa,19:00,Malam,Kelompok,True
+J035,T001,Miss Nellam,Tegalglagah,S008,Naila,Naila Nur Nugroho,Calistung,Rumah,15000,Selasa,19:00,Malam,Individual,True
+J036,T001,Miss Nellam,Tegalglagah,S034,Diva,Diva Nugroho,Calistung,Tempat,15000,Selasa,19:30,Malam,Individual,True
+J080,T001,Miss Nellam,Tegalglagah,S043,Fira,Fira Sandy Wibowo,Mapel,Rumah,20000,Rabu,08:30,Pagi,Individual,True
+J068,T001,Miss Nellam,Tegalglagah,S052,Syahdan,Syahdan Hidayat,Calistung,Rumah,15000,Rabu,08:30,Pagi,Kelompok,True
+J067,T001,Miss Nellam,Tegalglagah,S036,Nadhif,Nadhif Hasanah,Calistung,Tempat,15000,Rabu,09:00,Pagi,Kelompok,True
+J074,T001,Miss Nellam,Tegalglagah,S019,Habel,Muh. Habel Bachtiar,Mapel,Tempat,15000,Rabu,09:15,Pagi,Kelompok,True
+J073,T001,Miss Nellam,Tegalglagah,S018,Rama,Rama Firmansyah,Calistung,Rumah,15000,Rabu,09:45,Pagi,Individual,True
+J070,T001,Miss Nellam,Tegalglagah,S014,Yusuf,Yusuf Ramadhan,Calistung,Rumah,15000,Rabu,09:45,Pagi,Kelompok,False
+J081,T001,Miss Nellam,Tegalglagah,S044,Ahtar,Ahtar Setia Putri,Mapel,Rumah,20000,Rabu,10:00,Pagi,Individual,True
+J055,T001,Miss Nellam,Tegalglagah,S025,Epan,Epan Ghazali,Mapel,Rumah,20000,Rabu,10:15,Pagi,Kelompok,True
+J056,T001,Miss Nellam,Tegalglagah,S047,Abel,Abel Putri Rahayu,Calistung,Tempat,15000,Rabu,11:00,Pagi,Individual,True
+J057,T001,Miss Nellam,Tegalglagah,S026,Keanu,M. Keanu Prabowo,Calistung,Rumah,15000,Rabu,12:00,Siang,Individual,False
+J058,T001,Miss Nellam,Tegalglagah,S028,Naura,Naura Setiawan,Calistung,Rumah,15000,Rabu,12:30,Siang,Kelompok,True
+J079,T001,Miss Nellam,Tegalglagah,S042,Singgang,Singgang Nurdiana,Mapel,Tempat,15000,Rabu,12:30,Siang,Individual,True
+J059,T001,Miss Nellam,Tegalglagah,S027,Bastian,Bastian Hasanah,Calistung,Rumah,15000,Rabu,13:00,Siang,Individual,True
+J083,T001,Miss Nellam,Tegalglagah,S054,Citra,Nurul Citra Susanto,Mapel,Rumah,20000,Rabu,13:15,Siang,Kelompok,True
+J084,T001,Miss Nellam,Tegalglagah,S055,Rizal,Rizal Saputra Ghazali,Calistung,Tempat,15000,Rabu,13:30,Siang,Individual,True
+J060,T001,Miss Nellam,Tegalglagah,S048,Ara,Ara Budiman,Mapel,Tempat,15000,Rabu,14:00,Siang,Individual,True
+J078,T001,Miss Nellam,Tegalglagah,S024,Seryl,Seryl Cahyo Ghazali,Mapel,Rumah,20000,Rabu,14:15,Siang,Individual,True
+J061,T001,Miss Nellam,Tegalglagah,S029,Nesha,Nesha Sari,Mapel,Rumah,20000,Rabu,14:45,Siang,Individual,True
+J062,T001,Miss Nellam,Tegalglagah,S049,Aam,Aam Khusna,Mapel,Tempat,15000,Rabu,15:20,Sore,Individual,True
+J069,T001,Miss Nellam,Tegalglagah,S037,Danish,Mohammad Danish Setiawan,Calistung,Rumah,15000,Rabu,16:00,Sore,Individual,True
+J076,T001,Miss Nellam,Tegalglagah,S022,Kia,Kia Gunawan,Calistung,Rumah,15000,Rabu,16:00,Sore,Individual,True
+J063,T001,Miss Nellam,Tegalglagah,S032,Moli,Moli Saputri,Calistung,Tempat,15000,Rabu,16:00,Sore,Individual,True
+J075,T001,Miss Nellam,Tegalglagah,S053,Naynuff,Naynuff Wijaya,Calistung,Tempat,15000,Rabu,16:45,Sore,Kelompok,True
+J064,T001,Miss Nellam,Tegalglagah,S007,Agis,Agis Ramadan Maulana,Calistung,Tempat,15000,Rabu,17:00,Sore,Kelompok,True
+J071,T001,Miss Nellam,Tegalglagah,S015,Ibnu,Ibnu Hakim,Mapel,Tempat,15000,Rabu,17:30,Sore,Individual,False
+J082,T001,Miss Nellam,Tegalglagah,S003,Arsya,Arsya Anggraini,Mapel,Rumah,20000,Rabu,18:00,Malam,Individual,True
+J072,T001,Miss Nellam,Tegalglagah,S017,Afifah,Afifah Saputra,Calistung,Rumah,15000,Rabu,18:30,Malam,Individual,True
+J065,T001,Miss Nellam,Tegalglagah,S050,Naira,Naira Ramadhan,Calistung,Rumah,15000,Rabu,18:30,Malam,Kelompok,True
+J077,T001,Miss Nellam,Tegalglagah,S023,Nisa,Nisa Al Prasetyo,Calistung,Rumah,15000,Rabu,19:15,Malam,Individual,True
+J066,T001,Miss Nellam,Tegalglagah,S051,Aufa,Aufa Hidayat Arifin,Mapel,Rumah,20000,Rabu,19:30,Malam,Individual,True
+J095,T001,Miss Nellam,Tegalglagah,S036,Nadhif,Nadhif Hasanah,Calistung,Tempat,15000,Kamis,07:45,Pagi,Kelompok,True
+J099,T001,Miss Nellam,Tegalglagah,S053,Naynuff,Naynuff Wijaya,Calistung,Tempat,15000,Kamis,08:00,Pagi,Individual,True
+J101,T001,Miss Nellam,Tegalglagah,S035,Alfa,Alfa,Mapel,Rumah,20000,Kamis,08:30,Pagi,Kelompok,True
+J104,T001,Miss Nellam,Tegalglagah,S046,Nayef,Nayef Yusuf,Calistung,Rumah,15000,Kamis,08:30,Pagi,Kelompok,True
+J106,T001,Miss Nellam,Tegalglagah,S060,Hafiz,Hafiz Kusuma,Mapel,Rumah,20000,Kamis,09:30,Pagi,Kelompok,True
+J085,T001,Miss Nellam,Tegalglagah,S001,Keysa,Keysa Sholeh,Mapel,Tempat,15000,Kamis,10:30,Pagi,Individual,True
+J097,T001,Miss Nellam,Tegalglagah,S037,Danish,Mohammad Danish Setiawan,Calistung,Rumah,15000,Kamis,10:45,Pagi,Individual,True
+J086,T001,Miss Nellam,Tegalglagah,S049,Aam,Aam Khusna,Mapel,Tempat,15000,Kamis,11:15,Pagi,Individual,True
+J087,T001,Miss Nellam,Tegalglagah,S047,Abel,Abel Putri Rahayu,Calistung,Tempat,15000,Kamis,12:00,Siang,Individual,True
+J088,T001,Miss Nellam,Tegalglagah,S048,Ara,Ara Budiman,Mapel,Tempat,15000,Kamis,13:00,Siang,Kelompok,True
+J096,T001,Miss Nellam,Tegalglagah,S052,Syahdan,Syahdan Hidayat,Calistung,Rumah,15000,Kamis,13:15,Siang,Individual,True
+J089,T001,Miss Nellam,Tegalglagah,S056,Yesa,Yesa Hidayat Maulana,Calistung,Rumah,15000,Kamis,14:00,Siang,Individual,False
+J102,T001,Miss Nellam,Tegalglagah,S003,Arsya,Arsya Anggraini,Mapel,Rumah,20000,Kamis,14:15,Siang,Individual,True
+J100,T001,Miss Nellam,Tegalglagah,S024,Seryl,Seryl Cahyo Ghazali,Mapel,Rumah,20000,Kamis,14:15,Siang,Individual,True
+J090,T001,Miss Nellam,Tegalglagah,S007,Agis,Agis Ramadan Maulana,Calistung,Tempat,15000,Kamis,15:30,Sore,Individual,True
+J091,T001,Miss Nellam,Tegalglagah,S031,Kinar,Kinar Nugroho Nurdiana,Calistung,Rumah,15000,Kamis,16:15,Sore,Individual,True
+J092,T001,Miss Nellam,Tegalglagah,S057,Ardan,Ardan,Mapel,Rumah,20000,Kamis,17:00,Sore,Individual,True
+J103,T001,Miss Nellam,Tegalglagah,S058,Kiran,Mohammad Kiran Rahayu,Mapel,Rumah,20000,Kamis,17:30,Sore,Kelompok,True
+J105,T001,Miss Nellam,Tegalglagah,S059,Mikha,Mikha Sulistyo,Calistung,Rumah,15000,Kamis,17:30,Sore,Individual,True
+J098,T001,Miss Nellam,Tegalglagah,S038,Athala,Athala Putri Kusuma,Mapel,Rumah,20000,Kamis,18:30,Malam,Individual,True
+J093,T001,Miss Nellam,Tegalglagah,S050,Naira,Naira Ramadhan,Calistung,Rumah,15000,Kamis,18:30,Malam,Individual,True
+J094,T001,Miss Nellam,Tegalglagah,S051,Aufa,Aufa Hidayat Arifin,Mapel,Rumah,20000,Kamis,19:30,Malam,Individual,True
+J127,T001,Miss Nellam,Tegalglagah,S072,Mirza,Nurul Mirza Prabowo,Calistung,Rumah,15000,Jumat,07:45,Pagi,Individual,True
+J129,T001,Miss Nellam,Tegalglagah,S052,Syahdan,Syahdan Hidayat,Calistung,Rumah,15000,Jumat,08:30,Pagi,Kelompok,True
+J122,T001,Miss Nellam,Tegalglagah,S070,Arfa,Arfa Zakaria,Mapel,Rumah,20000,Jumat,09:00,Pagi,Individual,False
+J121,T001,Miss Nellam,Tegalglagah,S069,Keiran,Keiran Anggraini,Calistung,Rumah,15000,Jumat,09:15,Pagi,Kelompok,True
+J132,T001,Miss Nellam,Tegalglagah,S015,Ibnu,Ibnu Hakim,Mapel,Tempat,15000,Jumat,09:45,Pagi,Individual,True
+J107,T001,Miss Nellam,Tegalglagah,S001,Keysa,Keysa Sholeh,Mapel,Tempat,15000,Jumat,10:00,Pagi,Individual,True
+J108,T001,Miss Nellam,Tegalglagah,S025,Epan,Epan Ghazali,Mapel,Rumah,20000,Jumat,10:30,Pagi,Individual,True
+J109,T001,Miss Nellam,Tegalglagah,S061,Azzam,Azzam Nugroho,Mapel,Tempat,15000,Jumat,11:00,Pagi,Individual,True
+J134,T001,Miss Nellam,Tegalglagah,S017,Afifah,Afifah Saputra,Calistung,Rumah,15000,Jumat,11:30,Pagi,Individual,True
+J135,T001,Miss Nellam,Tegalglagah,S018,Rama,Rama Firmansyah,Calistung,Rumah,15000,Jumat,11:30,Pagi,Individual,True
+J137,T001,Miss Nellam,Tegalglagah,S020,Azrina,Azrina Rizki Budiman,Mapel,Tempat,15000,Jumat,11:45,Pagi,Kelompok,True
+J110,T001,Miss Nellam,Tegalglagah,S062,Alifia,Alifia Pratama Putri,Calistung,Rumah,15000,Jumat,12:00,Siang,Kelompok,True
+J133,T001,Miss Nellam,Tegalglagah,S016,Hafizah,Hafizah Utama Wardani,Calistung,Rumah,15000,Jumat,12:15,Siang,Individual,True
+J111,T001,Miss Nellam,Tegalglagah,S063,Azka,Azka Khusna,Calistung,Rumah,15000,Jumat,13:00,Siang,Individual,True
+J123,T001,Miss Nellam,Tegalglagah,S071,Elsa,Elsa Wibowo,Mapel,Rumah,20000,Jumat,13:15,Siang,Kelompok,True
+J130,T001,Miss Nellam,Tegalglagah,S037,Danish,Mohammad Danish Setiawan,Calistung,Rumah,15000,Jumat,13:30,Siang,Individual,True
+J112,T001,Miss Nellam,Tegalglagah,S056,Yesa,Yesa Hidayat Maulana,Calistung,Rumah,15000,Jumat,14:00,Siang,Individual,False
+J139,T001,Miss Nellam,Tegalglagah,S023,Nisa,Nisa Al Prasetyo,Calistung,Rumah,15000,Jumat,14:15,Siang,Kelompok,True
+J140,T001,Miss Nellam,Tegalglagah,S024,Seryl,Seryl Cahyo Ghazali,Mapel,Rumah,20000,Jumat,14:30,Siang,Kelompok,True
+J113,T001,Miss Nellam,Tegalglagah,S064,Alesya,Alesya Fauzi,Mapel,Tempat,15000,Jumat,15:00,Sore,Individual,True
+J114,T001,Miss Nellam,Tegalglagah,S065,Nadira,Nadira Budiman Ghazali,Calistung,Rumah,15000,Jumat,15:30,Sore,Kelompok,True
+J126,T001,Miss Nellam,Tegalglagah,S055,Rizal,Rizal Saputra Ghazali,Calistung,Tempat,15000,Jumat,15:30,Sore,Kelompok,True
+J115,T001,Miss Nellam,Tegalglagah,S066,Alif,Alif Setiawan,Calistung,Rumah,15000,Jumat,16:00,Sore,Individual,True
+J128,T001,Miss Nellam,Tegalglagah,S036,Nadhif,Nadhif Hasanah,Calistung,Tempat,15000,Jumat,16:00,Sore,Kelompok,True
+J124,T001,Miss Nellam,Tegalglagah,S042,Singgang,Singgang Nurdiana,Mapel,Tempat,15000,Jumat,16:30,Sore,Individual,True
+J116,T001,Miss Nellam,Tegalglagah,S067,Zahra,Zahra Eka Saputra,Mapel,Rumah,20000,Jumat,16:30,Sore,Kelompok,True
+J131,T001,Miss Nellam,Tegalglagah,S014,Yusuf,Yusuf Ramadhan,Calistung,Rumah,15000,Jumat,16:45,Sore,Individual,True
+J136,T001,Miss Nellam,Tegalglagah,S019,Habel,Muh. Habel Bachtiar,Mapel,Tempat,15000,Jumat,18:00,Malam,Kelompok,True
+J119,T001,Miss Nellam,Tegalglagah,S068,Tahfidz,Tahfidz Wibowo,Calistung,Rumah,15000,Jumat,18:00,Malam,Individual,True
+J117,T001,Miss Nellam,Tegalglagah,S050,Naira,Naira Ramadhan,Calistung,Rumah,15000,Jumat,18:30,Malam,Kelompok,True
+J138,T001,Miss Nellam,Tegalglagah,S041,Eca,Eca Budiman,Calistung,Rumah,15000,Jumat,18:45,Malam,Individual,True
+J125,T001,Miss Nellam,Tegalglagah,S054,Citra,Nurul Citra Susanto,Mapel,Rumah,20000,Jumat,19:00,Malam,Individual,True
+J120,T001,Miss Nellam,Tegalglagah,S059,Mikha,Mikha Sulistyo,Calistung,Rumah,15000,Jumat,19:15,Malam,Individual,True
+J118,T001,Miss Nellam,Tegalglagah,S034,Diva,Diva Nugroho,Calistung,Tempat,15000,Jumat,19:30,Malam,Individual,True
+J157,T001,Miss Nellam,Tegalglagah,S078,Ersya,Ersya Zakaria,Calistung,Rumah,15000,Sabtu,07:00,Pagi,Individual,True
+J158,T001,Miss Nellam,Tegalglagah,S071,Elsa,Elsa Wibowo,Mapel,Rumah,20000,Sabtu,09:00,Pagi,Individual,True
+J155,T001,Miss Nellam,Tegalglagah,S040,Shahia,Shahia Cahyo Putra,Calistung,Rumah,15000,Sabtu,09:15,Pagi,Kelompok,True
+J141,T001,Miss Nellam,Tegalglagah,S065,Nadira,Nadira Budiman Ghazali,Calistung,Rumah,15000,Sabtu,10:30,Pagi,Individual,True
+J154,T001,Miss Nellam,Tegalglagah,S020,Azrina,Azrina Rizki Budiman,Mapel,Tempat,15000,Sabtu,11:00,Pagi,Individual,True
+J142,T001,Miss Nellam,Tegalglagah,S073,Sheila,Sheila Setiawan,Mapel,Rumah,20000,Sabtu,11:00,Pagi,Individual,True
+J163,T001,Miss Nellam,Tegalglagah,S080,Amira,Amira Bachtiar,Calistung,Rumah,15000,Sabtu,11:30,Pagi,Individual,True
+J159,T001,Miss Nellam,Tegalglagah,S079,Cantik,Cantik Putri Ghazali,Calistung,Rumah,15000,Sabtu,11:30,Pagi,Individual,True
+J143,T001,Miss Nellam,Tegalglagah,S074,Hasna,Hasna Saputri,Calistung,Rumah,15000,Sabtu,11:30,Pagi,Kelompok,True
+J144,T001,Miss Nellam,Tegalglagah,S048,Ara,Ara Budiman,Mapel,Tempat,15000,Sabtu,12:15,Siang,Individual,True
+J164,T001,Miss Nellam,Tegalglagah,S081,Darel,Darel Saputri,Mapel,Tempat,15000,Sabtu,12:30,Siang,Individual,True
+J160,T001,Miss Nellam,Tegalglagah,S054,Citra,Nurul Citra Susanto,Mapel,Rumah,20000,Sabtu,12:45,Siang,Individual,True
+J145,T001,Miss Nellam,Tegalglagah,S075,Alula,Alula Hidayat,Calistung,Rumah,15000,Sabtu,13:00,Siang,Kelompok,True
+J146,T001,Miss Nellam,Tegalglagah,S076,Dera,Dera Saputra Wibowo,Mapel,Tempat,15000,Sabtu,13:30,Siang,Individual,True
+J147,T001,Miss Nellam,Tegalglagah,S004,Adrian,Adrian Tri Mufidah,Calistung,Tempat,15000,Sabtu,14:00,Siang,Kelompok,True
+J148,T001,Miss Nellam,Tegalglagah,S077,Zidan,Zidan Wardani,Mapel,Tempat,15000,Sabtu,15:15,Sore,Individual,True
+J149,T001,Miss Nellam,Tegalglagah,S031,Kinar,Kinar Nugroho Nurdiana,Calistung,Rumah,15000,Sabtu,16:15,Sore,Individual,True
+J153,T001,Miss Nellam,Tegalglagah,S039,Aura,Aura Lestari,Mapel,Rumah,20000,Sabtu,16:30,Sore,Individual,True
+J150,T001,Miss Nellam,Tegalglagah,S057,Ardan,Ardan,Mapel,Rumah,20000,Sabtu,17:00,Sore,Individual,True
+J156,T001,Miss Nellam,Tegalglagah,S024,Seryl,Seryl Cahyo Ghazali,Mapel,Rumah,20000,Sabtu,17:15,Sore,Individual,True
+J162,T001,Miss Nellam,Tegalglagah,S072,Mirza,Nurul Mirza Prabowo,Calistung,Rumah,15000,Sabtu,17:30,Sore,Individual,True
+J161,T001,Miss Nellam,Tegalglagah,S055,Rizal,Rizal Saputra Ghazali,Calistung,Tempat,15000,Sabtu,17:45,Sore,Individual,True
+J151,T001,Miss Nellam,Tegalglagah,S061,Azzam,Azzam Nugroho,Mapel,Tempat,15000,Sabtu,18:30,Malam,Individual,True
+J152,T001,Miss Nellam,Tegalglagah,S063,Azka,Azka Khusna,Calistung,Rumah,15000,Sabtu,19:00,Malam,Individual,True
+J165,T001,Miss Nellam,Tegalglagah,S082,Shaka,Shaka Saputra,Mapel,Tempat,15000,Minggu,08:00,Pagi,Individual,True
+J166,T001,Miss Nellam,Tegalglagah,S062,Alifia,Alifia Pratama Putri,Calistung,Rumah,15000,Minggu,08:30,Pagi,Kelompok,True
+J167,T001,Miss Nellam,Tegalglagah,S005,Husna,Husna Kusuma,Mapel,Rumah,20000,Minggu,09:30,Pagi,Individual,True
+J168,T001,Miss Nellam,Tegalglagah,S083,Arhan,Arhan Pratama Saputri,Calistung,Rumah,15000,Minggu,10:30,Pagi,Kelompok,True
+J169,T001,Miss Nellam,Tegalglagah,S084,Resti,Resti Mansur,Mapel,Rumah,20000,Minggu,11:30,Pagi,Kelompok,True
+J170,T001,Miss Nellam,Tegalglagah,S075,Alula,Alula Hidayat,Calistung,Rumah,15000,Minggu,12:00,Siang,Individual,True
+J171,T001,Miss Nellam,Tegalglagah,S076,Dera,Dera Saputra Wibowo,Mapel,Tempat,15000,Minggu,12:30,Siang,Kelompok,True
+J172,T001,Miss Nellam,Tegalglagah,S085,Alip,Alip Husein,Calistung,Rumah,15000,Minggu,13:00,Siang,Kelompok,True
+J173,T001,Miss Nellam,Tegalglagah,S064,Alesya,Alesya Fauzi,Mapel,Tempat,15000,Minggu,13:30,Siang,Individual,True
+J174,T001,Miss Nellam,Tegalglagah,S004,Adrian,Adrian Tri Mufidah,Calistung,Tempat,15000,Minggu,14:00,Siang,Individual,True
+J175,T001,Miss Nellam,Tegalglagah,S033,Azril,Azril Ramadhan,Calistung,Rumah,15000,Minggu,14:45,Siang,Individual,True
+J176,T001,Miss Nellam,Tegalglagah,S077,Zidan,Zidan Wardani,Mapel,Tempat,15000,Minggu,15:30,Sore,Kelompok,True
+J177,T001,Miss Nellam,Tegalglagah,S002,Farel,Farel Utami,Mapel,Rumah,20000,Minggu,16:15,Sore,Individual,True
+J178,T001,Miss Nellam,Tegalglagah,S007,Agis,Agis Ramadan Maulana,Calistung,Tempat,15000,Minggu,16:45,Sore,Kelompok,True
+J179,T001,Miss Nellam,Tegalglagah,S003,Arsya,Arsya Anggraini,Mapel,Rumah,20000,Minggu,17:15,Sore,Individual,True
+J180,T001,Miss Nellam,Tegalglagah,S050,Naira,Naira Ramadhan,Calistung,Rumah,15000,Minggu,18:30,Malam,Kelompok,True
+J181,T001,Miss Nellam,Tegalglagah,S034,Diva,Diva Nugroho,Calistung,Tempat,15000,Minggu,19:30,Malam,Individual,True
+J208,T002,Miss Lina,Tegalglagah,S095,Vika,Vika Rohman,Calistung,Rumah,15000,Senin,14:15,Siang,Individual,True
+J205,T002,Miss Lina,Tegalglagah,S094,Rio,Rio Saputri Rohman,Mapel,Rumah,20000,Senin,17:00,Sore,Individual,True
+J194,T002,Miss Lina,Tegalglagah,S090,Faiz,Faiz Jaya Rohman,Calistung,Tempat,15000,Senin,19:15,Malam,Individual,True
+J201,T002,Miss Lina,Tegalglagah,S092,Maya,Maya Faiqoh,Calistung,Rumah,15000,Selasa,09:00,Pagi,Individual,True
+J195,T002,Miss Lina,Tegalglagah,S091,Wulan,Wulan Anggraini,Mapel,Rumah,20000,Selasa,09:00,Pagi,Individual,True
+J187,T002,Miss Lina,Tegalglagah,S088,Aulia,Aulia Firmansyah,Calistung,Tempat,15000,Selasa,12:45,Siang,Kelompok,True
+J192,T002,Miss Lina,Tegalglagah,S090,Faiz,Faiz Jaya Rohman,Calistung,Tempat,15000,Selasa,14:45,Siang,Individual,True
+J185,T002,Miss Lina,Tegalglagah,S087,Bagas,Bagas Saputra,Mapel,Rumah,20000,Rabu,07:00,Pagi,Individual,True
+J200,T002,Miss Lina,Tegalglagah,S092,Maya,Maya Faiqoh,Calistung,Rumah,15000,Rabu,09:15,Pagi,Individual,True
+J197,T002,Miss Lina,Tegalglagah,S091,Wulan,Wulan Anggraini,Mapel,Rumah,20000,Rabu,11:45,Pagi,Individual,True
+J190,T002,Miss Lina,Tegalglagah,S089,Dian,Dian Prayoga Lestari,Calistung,Tempat,15000,Rabu,14:30,Siang,Individual,True
+J183,T002,Miss Lina,Tegalglagah,S086,Rafi,Rafi Saputri,Calistung,Rumah,15000,Rabu,17:00,Sore,Individual,True
+J199,T002,Miss Lina,Tegalglagah,S092,Maya,Maya Faiqoh,Calistung,Rumah,15000,Kamis,09:45,Pagi,Individual,True
+J202,T002,Miss Lina,Tegalglagah,S093,Aldi,Aldi Kusuma,Mapel,Rumah,20000,Kamis,11:00,Pagi,Individual,True
+J184,T002,Miss Lina,Tegalglagah,S087,Bagas,Bagas Saputra,Mapel,Rumah,20000,Kamis,11:30,Pagi,Individual,True
+J204,T002,Miss Lina,Tegalglagah,S094,Rio,Rio Saputri Rohman,Mapel,Rumah,20000,Kamis,11:45,Pagi,Individual,True
+J189,T002,Miss Lina,Tegalglagah,S089,Dian,Dian Prayoga Lestari,Calistung,Tempat,15000,Kamis,17:15,Sore,Individual,True
+J193,T002,Miss Lina,Tegalglagah,S090,Faiz,Faiz Jaya Rohman,Calistung,Tempat,15000,Kamis,18:30,Malam,Kelompok,True
+J198,T002,Miss Lina,Tegalglagah,S091,Wulan,Wulan Anggraini,Mapel,Rumah,20000,Jumat,12:45,Siang,Kelompok,False
+J209,T002,Miss Lina,Tegalglagah,S095,Vika,Vika Rohman,Calistung,Rumah,15000,Jumat,15:15,Sore,Individual,True
+J206,T002,Miss Lina,Tegalglagah,S094,Rio,Rio Saputri Rohman,Mapel,Rumah,20000,Jumat,17:30,Sore,Individual,True
+J203,T002,Miss Lina,Tegalglagah,S093,Aldi,Aldi Kusuma,Mapel,Rumah,20000,Sabtu,08:00,Pagi,Individual,True
+J186,T002,Miss Lina,Tegalglagah,S087,Bagas,Bagas Saputra,Mapel,Rumah,20000,Sabtu,08:45,Pagi,Individual,True
+J182,T002,Miss Lina,Tegalglagah,S086,Rafi,Rafi Saputri,Calistung,Rumah,15000,Sabtu,18:15,Malam,Kelompok,True
+J196,T002,Miss Lina,Tegalglagah,S091,Wulan,Wulan Anggraini,Mapel,Rumah,20000,Minggu,09:00,Pagi,Kelompok,True
+J191,T002,Miss Lina,Tegalglagah,S090,Faiz,Faiz Jaya Rohman,Calistung,Tempat,15000,Minggu,09:45,Pagi,Individual,True
+J188,T002,Miss Lina,Tegalglagah,S088,Aulia,Aulia Firmansyah,Calistung,Tempat,15000,Minggu,14:15,Siang,Individual,True
+J207,T002,Miss Lina,Tegalglagah,S095,Vika,Vika Rohman,Calistung,Rumah,15000,Minggu,18:00,Malam,Individual,True
+J235,T003,Bunda Dewi,Tegalglagah,S105,Yani,Yani Rohman,Mapel,Rumah,20000,Senin,08:30,Pagi,Kelompok,True
+J210,T003,Bunda Dewi,Tegalglagah,S096,Farhan,Farhan Saputri Anggraini,Mapel,Rumah,20000,Senin,14:15,Siang,Individual,True
+J220,T003,Bunda Dewi,Tegalglagah,S100,Galih,Galih Santoso Nugroho,Calistung,Rumah,15000,Senin,14:45,Siang,Individual,True
+J231,T003,Bunda Dewi,Tegalglagah,S104,Hendra,Hendra Muhammad Budiman,Mapel,Rumah,20000,Senin,15:45,Sore,Individual,True
+J222,T003,Bunda Dewi,Tegalglagah,S101,Nita,Nita Nugroho Wardani,Mapel,Rumah,20000,Senin,16:45,Sore,Kelompok,True
+J217,T003,Bunda Dewi,Tegalglagah,S099,Reza,Reza Setia Mansur,Mapel,Rumah,20000,Senin,17:15,Sore,Individual,True
+J215,T003,Bunda Dewi,Tegalglagah,S098,Dimas,Muh. Dimas Ibrahim,Mapel,Rumah,20000,Selasa,09:00,Pagi,Kelompok,True
+J219,T003,Bunda Dewi,Tegalglagah,S100,Galih,Galih Santoso Nugroho,Calistung,Rumah,15000,Selasa,13:45,Siang,Individual,True
+J233,T003,Bunda Dewi,Tegalglagah,S104,Hendra,Hendra Muhammad Budiman,Mapel,Rumah,20000,Selasa,14:45,Siang,Individual,False
+J218,T003,Bunda Dewi,Tegalglagah,S099,Reza,Reza Setia Mansur,Mapel,Rumah,20000,Selasa,16:30,Sore,Kelompok,True
+J226,T003,Bunda Dewi,Tegalglagah,S102,Lusi,Lusi Jaya Firmansyah,Mapel,Rumah,20000,Selasa,17:15,Sore,Kelompok,True
+J228,T003,Bunda Dewi,Tegalglagah,S103,Irfan,Muhammad Irfan Putra,Calistung,Tempat,15000,Rabu,09:00,Pagi,Individual,True
+J237,T003,Bunda Dewi,Tegalglagah,S105,Yani,Yani Rohman,Mapel,Rumah,20000,Kamis,07:15,Pagi,Kelompok,True
+J221,T003,Bunda Dewi,Tegalglagah,S100,Galih,Galih Santoso Nugroho,Calistung,Rumah,15000,Kamis,08:15,Pagi,Individual,True
+J230,T003,Bunda Dewi,Tegalglagah,S103,Irfan,Muhammad Irfan Putra,Calistung,Tempat,15000,Kamis,08:45,Pagi,Individual,True
+J223,T003,Bunda Dewi,Tegalglagah,S101,Nita,Nita Nugroho Wardani,Mapel,Rumah,20000,Kamis,09:45,Pagi,Kelompok,True
+J227,T003,Bunda Dewi,Tegalglagah,S102,Lusi,Lusi Jaya Firmansyah,Mapel,Rumah,20000,Kamis,12:00,Siang,Individual,True
+J216,T003,Bunda Dewi,Tegalglagah,S098,Dimas,Muh. Dimas Ibrahim,Mapel,Rumah,20000,Kamis,17:30,Sore,Individual,True
+J211,T003,Bunda Dewi,Tegalglagah,S096,Farhan,Farhan Saputri Anggraini,Mapel,Rumah,20000,Jumat,10:00,Pagi,Individual,True
+J232,T003,Bunda Dewi,Tegalglagah,S104,Hendra,Hendra Muhammad Budiman,Mapel,Rumah,20000,Jumat,14:45,Siang,Kelompok,True
+J213,T003,Bunda Dewi,Tegalglagah,S097,Fikri,Fikri Sandy Gunawan,Mapel,Rumah,20000,Jumat,15:00,Sore,Individual,True
+J225,T003,Bunda Dewi,Tegalglagah,S102,Lusi,Lusi Jaya Firmansyah,Mapel,Rumah,20000,Sabtu,08:30,Pagi,Individual,True
+J214,T003,Bunda Dewi,Tegalglagah,S098,Dimas,Muh. Dimas Ibrahim,Mapel,Rumah,20000,Sabtu,11:30,Pagi,Individual,True
+J234,T003,Bunda Dewi,Tegalglagah,S105,Yani,Yani Rohman,Mapel,Rumah,20000,Sabtu,13:00,Siang,Individual,True
+J229,T003,Bunda Dewi,Tegalglagah,S103,Irfan,Muhammad Irfan Putra,Calistung,Tempat,15000,Sabtu,15:45,Sore,Kelompok,True
+J224,T003,Bunda Dewi,Tegalglagah,S102,Lusi,Lusi Jaya Firmansyah,Mapel,Rumah,20000,Minggu,14:00,Siang,Kelompok,True
+J212,T003,Bunda Dewi,Tegalglagah,S097,Fikri,Fikri Sandy Gunawan,Mapel,Rumah,20000,Minggu,17:45,Sore,Individual,True
+J236,T003,Bunda Dewi,Tegalglagah,S105,Yani,Yani Rohman,Mapel,Rumah,20000,Minggu,17:45,Sore,Kelompok,True
+J258,T004,Miss Naily,Slatri,S111,Cindy,Cindy Cahyo Ramadhan,Mapel,Rumah,50000,Senin,11:30,Pagi,Individual,True
+J270,T004,Miss Naily,Slatri,S115,Zaky,Zaky Asyhari,Mapel,Tempat,30000,Senin,12:00,Siang,Kelompok,True
+J243,T004,Miss Naily,Slatri,S107,Lukman,Lukman Kurnia Santoso,Mapel,Tempat,30000,Senin,14:15,Siang,Individual,True
+J248,T004,Miss Naily,Slatri,S108,Raihan,Mohammad Raihan Saputri,Calistung,Rumah,20000,Selasa,09:15,Pagi,Individual,True
+J251,T004,Miss Naily,Slatri,S109,Novi,Novi Budiman,Calistung,Tempat,20000,Selasa,13:30,Siang,Kelompok,True
+J245,T004,Miss Naily,Slatri,S107,Lukman,Lukman Kurnia Santoso,Mapel,Tempat,30000,Selasa,16:00,Sore,Kelompok,True
+J265,T004,Miss Naily,Slatri,S113,Nurul,Nurul Saputri,Calistung,Rumah,25000,Selasa,16:15,Sore,Kelompok,False
+J255,T004,Miss Naily,Slatri,S110,Anggi,Siti Anggi Mufidah,Mapel,Tempat,30000,Selasa,16:45,Sore,Individual,True
+J271,T004,Miss Naily,Slatri,S115,Zaky,Zaky Asyhari,Mapel,Tempat,30000,Selasa,17:30,Sore,Individual,True
+J259,T004,Miss Naily,Slatri,S111,Cindy,Cindy Cahyo Ramadhan,Mapel,Rumah,50000,Selasa,19:30,Malam,Individual,True
+J257,T004,Miss Naily,Slatri,S110,Anggi,Siti Anggi Mufidah,Mapel,Tempat,30000,Rabu,07:00,Pagi,Individual,True
+J264,T004,Miss Naily,Slatri,S113,Nurul,Nurul Saputri,Calistung,Rumah,25000,Rabu,10:30,Pagi,Kelompok,True
+J269,T004,Miss Naily,Slatri,S114,Dafa,Dafa Tri Santoso,Mapel,Rumah,40000,Rabu,11:00,Pagi,Individual,True
+J240,T004,Miss Naily,Slatri,S106,Fauzan,Fauzan Santoso Hidayat,Mapel,Rumah,50000,Rabu,11:30,Pagi,Individual,True
+J252,T004,Miss Naily,Slatri,S109,Novi,Novi Budiman,Calistung,Tempat,20000,Rabu,12:15,Siang,Individual,True
+J260,T004,Miss Naily,Slatri,S111,Cindy,Cindy Cahyo Ramadhan,Mapel,Rumah,50000,Rabu,12:45,Siang,Individual,True
+J244,T004,Miss Naily,Slatri,S107,Lukman,Lukman Kurnia Santoso,Mapel,Tempat,30000,Rabu,13:00,Siang,Kelompok,True
+J267,T004,Miss Naily,Slatri,S113,Nurul,Nurul Saputri,Calistung,Rumah,25000,Kamis,09:15,Pagi,Individual,True
+J242,T004,Miss Naily,Slatri,S107,Lukman,Lukman Kurnia Santoso,Mapel,Tempat,30000,Kamis,10:00,Pagi,Kelompok,True
+J253,T004,Miss Naily,Slatri,S109,Novi,Novi Budiman,Calistung,Tempat,20000,Kamis,11:30,Pagi,Kelompok,True
+J239,T004,Miss Naily,Slatri,S106,Fauzan,Fauzan Santoso Hidayat,Mapel,Rumah,50000,Kamis,12:30,Siang,Kelompok,False
+J249,T004,Miss Naily,Slatri,S108,Raihan,Mohammad Raihan Saputri,Calistung,Rumah,20000,Kamis,13:30,Siang,Individual,True
+J268,T004,Miss Naily,Slatri,S114,Dafa,Dafa Tri Santoso,Mapel,Rumah,40000,Kamis,15:30,Sore,Individual,True
+J246,T004,Miss Naily,Slatri,S108,Raihan,Mohammad Raihan Saputri,Calistung,Rumah,20000,Jumat,07:00,Pagi,Individual,True
+J238,T004,Miss Naily,Slatri,S106,Fauzan,Fauzan Santoso Hidayat,Mapel,Rumah,50000,Jumat,08:00,Pagi,Kelompok,True
+J262,T004,Miss Naily,Slatri,S112,Rina,Rina Sandy Hakim,Calistung,Rumah,20000,Jumat,11:00,Pagi,Kelompok,True
+J266,T004,Miss Naily,Slatri,S113,Nurul,Nurul Saputri,Calistung,Rumah,25000,Jumat,11:45,Pagi,Individual,True
+J256,T004,Miss Naily,Slatri,S110,Anggi,Siti Anggi Mufidah,Mapel,Tempat,30000,Jumat,15:30,Sore,Kelompok,True
+J241,T004,Miss Naily,Slatri,S106,Fauzan,Fauzan Santoso Hidayat,Mapel,Rumah,50000,Sabtu,09:45,Pagi,Individual,True
+J250,T004,Miss Naily,Slatri,S109,Novi,Novi Budiman,Calistung,Tempat,20000,Sabtu,12:30,Siang,Individual,True
+J254,T004,Miss Naily,Slatri,S110,Anggi,Siti Anggi Mufidah,Mapel,Tempat,30000,Sabtu,18:00,Malam,Kelompok,True
+J261,T004,Miss Naily,Slatri,S111,Cindy,Cindy Cahyo Ramadhan,Mapel,Rumah,50000,Sabtu,18:15,Malam,Individual,True
+J263,T004,Miss Naily,Slatri,S112,Rina,Rina Sandy Hakim,Calistung,Rumah,20000,Sabtu,19:30,Malam,Kelompok,True
+J247,T004,Miss Naily,Slatri,S108,Raihan,Mohammad Raihan Saputri,Calistung,Rumah,20000,Minggu,16:45,Sore,Kelompok,True
+J286,T005,Miss Izun,Petunjungan,S120,Mufidah,Nurul Mufidah Prabowo,Calistung,Tempat,25000,Senin,08:15,Pagi,Kelompok,True
+J272,T005,Miss Izun,Petunjungan,S116,Hafidz,Hafidz Hasanah,Calistung,Tempat,25000,Senin,15:15,Sore,Kelompok,True
+J299,T005,Miss Izun,Petunjungan,S124,Zaidan,Zaidan Eka Nugroho,Calistung,Rumah,25000,Senin,15:45,Sore,Individual,True
+J282,T005,Miss Izun,Petunjungan,S119,Khusna,Siti Khusna Ramadhan,Mapel,Tempat,25000,Senin,17:15,Sore,Kelompok,True
+J296,T005,Miss Izun,Petunjungan,S123,Wardani,Wardani Cahyo Anggraini,Mapel,Tempat,25000,Senin,18:30,Malam,Individual,True
+J288,T005,Miss Izun,Petunjungan,S121,Faiqoh,Faiqoh Hidayat Maulana,Calistung,Rumah,20000,Senin,19:00,Malam,Individual,True
+J279,T005,Miss Izun,Petunjungan,S118,Rofiq,Muhammad Rofiq Ghazali,Calistung,Tempat,25000,Senin,19:30,Malam,Individual,True
+J293,T005,Miss Izun,Petunjungan,S122,Nurdiana,Nurdiana Mansur,Mapel,Rumah,40000,Selasa,11:15,Pagi,Individual,True
+J287,T005,Miss Izun,Petunjungan,S120,Mufidah,Nurul Mufidah Prabowo,Calistung,Tempat,25000,Selasa,14:45,Siang,Individual,True
+J297,T005,Miss Izun,Petunjungan,S123,Wardani,Wardani Cahyo Anggraini,Mapel,Tempat,25000,Selasa,15:15,Sore,Individual,True
+J304,T005,Miss Izun,Petunjungan,S125,Fabian,Fabian Santoso,Calistung,Tempat,25000,Selasa,16:30,Sore,Kelompok,False
+J298,T005,Miss Izun,Petunjungan,S124,Zaidan,Zaidan Eka Nugroho,Calistung,Rumah,25000,Selasa,17:00,Sore,Kelompok,True
+J274,T005,Miss Izun,Petunjungan,S116,Hafidz,Hafidz Hasanah,Calistung,Tempat,25000,Rabu,08:30,Pagi,Individual,True
+J302,T005,Miss Izun,Petunjungan,S125,Fabian,Fabian Santoso,Calistung,Tempat,25000,Rabu,10:30,Pagi,Individual,True
+J275,T005,Miss Izun,Petunjungan,S117,Aziz,Aziz Ghazali,Mapel,Rumah,25000,Rabu,10:45,Pagi,Kelompok,True
+J295,T005,Miss Izun,Petunjungan,S123,Wardani,Wardani Cahyo Anggraini,Mapel,Tempat,25000,Rabu,15:00,Sore,Individual,True
+J285,T005,Miss Izun,Petunjungan,S120,Mufidah,Nurul Mufidah Prabowo,Calistung,Tempat,25000,Kamis,08:00,Pagi,Individual,True
+J278,T005,Miss Izun,Petunjungan,S118,Rofiq,Muhammad Rofiq Ghazali,Calistung,Tempat,25000,Kamis,11:30,Pagi,Individual,True
+J301,T005,Miss Izun,Petunjungan,S125,Fabian,Fabian Santoso,Calistung,Tempat,25000,Kamis,17:15,Sore,Individual,True
+J281,T005,Miss Izun,Petunjungan,S119,Khusna,Siti Khusna Ramadhan,Mapel,Tempat,25000,Jumat,09:00,Pagi,Individual,True
+J292,T005,Miss Izun,Petunjungan,S122,Nurdiana,Nurdiana Mansur,Mapel,Rumah,40000,Jumat,09:45,Pagi,Kelompok,True
+J289,T005,Miss Izun,Petunjungan,S121,Faiqoh,Faiqoh Hidayat Maulana,Calistung,Rumah,20000,Jumat,15:00,Sore,Individual,True
+J294,T005,Miss Izun,Petunjungan,S123,Wardani,Wardani Cahyo Anggraini,Mapel,Tempat,25000,Sabtu,08:00,Pagi,Individual,True
+J283,T005,Miss Izun,Petunjungan,S119,Khusna,Siti Khusna Ramadhan,Mapel,Tempat,25000,Sabtu,08:15,Pagi,Individual,True
+J277,T005,Miss Izun,Petunjungan,S117,Aziz,Aziz Ghazali,Mapel,Rumah,25000,Sabtu,10:15,Pagi,Kelompok,True
+J291,T005,Miss Izun,Petunjungan,S121,Faiqoh,Faiqoh Hidayat Maulana,Calistung,Rumah,20000,Sabtu,13:45,Siang,Kelompok,True
+J303,T005,Miss Izun,Petunjungan,S125,Fabian,Fabian Santoso,Calistung,Tempat,25000,Sabtu,17:30,Sore,Individual,True
+J273,T005,Miss Izun,Petunjungan,S116,Hafidz,Hafidz Hasanah,Calistung,Tempat,25000,Sabtu,19:15,Malam,Individual,True
+J284,T005,Miss Izun,Petunjungan,S120,Mufidah,Nurul Mufidah Prabowo,Calistung,Tempat,25000,Minggu,07:45,Pagi,Individual,True
+J280,T005,Miss Izun,Petunjungan,S118,Rofiq,Muhammad Rofiq Ghazali,Calistung,Tempat,25000,Minggu,14:00,Siang,Individual,True
+J290,T005,Miss Izun,Petunjungan,S121,Faiqoh,Faiqoh Hidayat Maulana,Calistung,Rumah,20000,Minggu,16:00,Sore,Individual,True
+J276,T005,Miss Izun,Petunjungan,S117,Aziz,Aziz Ghazali,Mapel,Rumah,25000,Minggu,17:00,Sore,Individual,True
+J300,T005,Miss Izun,Petunjungan,S124,Zaidan,Zaidan Eka Nugroho,Calistung,Rumah,25000,Minggu,17:00,Sore,Individual,True
+J305,T006,Bunda Iim,Sitanggal,S126,Budi,Budi Hakim,Mapel,Rumah,50000,Senin,10:15,Pagi,Individual,True
+J320,T006,Bunda Iim,Sitanggal,S132,Ririn,Ririn Ismail,Calistung,Rumah,20000,Senin,12:00,Siang,Individual,True
+J311,T006,Bunda Iim,Sitanggal,S128,Joko,Joko Saputri,Mapel,Tempat,30000,Senin,19:15,Malam,Kelompok,True
+J326,T006,Bunda Iim,Sitanggal,S134,Slamet,Slamet Hidayat,Mapel,Rumah,25000,Selasa,09:15,Pagi,Individual,True
+J314,T006,Bunda Iim,Sitanggal,S129,Heri,Heri Anggraini,Calistung,Tempat,20000,Selasa,13:30,Siang,Individual,True
+J328,T006,Bunda Iim,Sitanggal,S135,Rohman,Rohman Saputra Putra,Calistung,Rumah,25000,Selasa,14:45,Siang,Individual,True
+J316,T006,Bunda Iim,Sitanggal,S130,Zulfa,Zulfa Setiawan,Mapel,Rumah,30000,Selasa,16:15,Sore,Individual,True
+J309,T006,Bunda Iim,Sitanggal,S127,Eko,Eko Prasetyo,Calistung,Rumah,25000,Rabu,09:15,Pagi,Individual,True
+J318,T006,Bunda Iim,Sitanggal,S131,Nihayah,Nihayah Wijaya,Mapel,Rumah,40000,Rabu,10:00,Pagi,Individual,True
+J306,T006,Bunda Iim,Sitanggal,S126,Budi,Budi Hakim,Mapel,Rumah,50000,Rabu,11:30,Pagi,Individual,True
+J324,T006,Bunda Iim,Sitanggal,S133,Desi,Desi Sholeh,Calistung,Rumah,20000,Rabu,14:45,Siang,Kelompok,True
+J315,T006,Bunda Iim,Sitanggal,S129,Heri,Heri Anggraini,Calistung,Tempat,20000,Rabu,19:15,Malam,Kelompok,True
+J325,T006,Bunda Iim,Sitanggal,S134,Slamet,Slamet Hidayat,Mapel,Rumah,25000,Kamis,10:00,Pagi,Individual,True
+J323,T006,Bunda Iim,Sitanggal,S133,Desi,Desi Sholeh,Calistung,Rumah,20000,Kamis,10:45,Pagi,Individual,True
+J313,T006,Bunda Iim,Sitanggal,S129,Heri,Heri Anggraini,Calistung,Tempat,20000,Kamis,11:15,Pagi,Individual,True
+J307,T006,Bunda Iim,Sitanggal,S127,Eko,Eko Prasetyo,Calistung,Rumah,25000,Kamis,19:30,Malam,Individual,True
+J317,T006,Bunda Iim,Sitanggal,S130,Zulfa,Zulfa Setiawan,Mapel,Rumah,30000,Jumat,12:00,Siang,Individual,True
+J312,T006,Bunda Iim,Sitanggal,S129,Heri,Heri Anggraini,Calistung,Tempat,20000,Jumat,13:15,Siang,Kelompok,True
+J310,T006,Bunda Iim,Sitanggal,S128,Joko,Joko Saputri,Mapel,Tempat,30000,Sabtu,07:00,Pagi,Kelompok,True
+J321,T006,Bunda Iim,Sitanggal,S132,Ririn,Ririn Ismail,Calistung,Rumah,20000,Sabtu,11:30,Pagi,Individual,True
+J327,T006,Bunda Iim,Sitanggal,S135,Rohman,Rohman Saputra Putra,Calistung,Rumah,25000,Sabtu,13:30,Siang,Individual,True
+J322,T006,Bunda Iim,Sitanggal,S133,Desi,Desi Sholeh,Calistung,Rumah,20000,Sabtu,16:00,Sore,Individual,True
+J308,T006,Bunda Iim,Sitanggal,S127,Eko,Eko Prasetyo,Calistung,Rumah,25000,Minggu,17:00,Sore,Kelompok,True
+J319,T006,Bunda Iim,Sitanggal,S131,Nihayah,Nihayah Wijaya,Mapel,Rumah,40000,Minggu,19:30,Malam,Individual,True
+J340,T007,Miss Susi,Jagalempeni,S140,Dian,Dian Surya Ramadhan,Calistung,Rumah,20000,Senin,07:45,Pagi,Individual,True
+J344,T007,Miss Susi,Jagalempeni,S141,Fitri,Fitri Kurnia Ibrahim,Mapel,Tempat,50000,Senin,08:30,Pagi,Individual,True
+J329,T007,Miss Susi,Jagalempeni,S136,Firmansyah,Firmansyah Dwi Prasetyo,Calistung,Rumah,20000,Senin,09:15,Pagi,Individual,True
+J356,T007,Miss Susi,Jagalempeni,S144,Reza,Muhammad Reza Santoso,Mapel,Tempat,25000,Senin,16:45,Sore,Individual,True
+J357,T007,Miss Susi,Jagalempeni,S145,Bagas,Bagas Eka Susanto,Calistung,Rumah,25000,Senin,18:45,Malam,Kelompok,True
+J346,T007,Miss Susi,Jagalempeni,S141,Fitri,Fitri Kurnia Ibrahim,Mapel,Tempat,50000,Selasa,07:00,Pagi,Individual,True
+J335,T007,Miss Susi,Jagalempeni,S138,Aldo,Siti Aldo Ghazali,Mapel,Rumah,50000,Selasa,09:30,Pagi,Kelompok,True
+J353,T007,Miss Susi,Jagalempeni,S144,Reza,Muhammad Reza Santoso,Mapel,Tempat,25000,Selasa,10:45,Pagi,Kelompok,True
+J337,T007,Miss Susi,Jagalempeni,S139,Aulia,Aulia Saputri Hamzah,Calistung,Tempat,25000,Selasa,15:45,Sore,Kelompok,True
+J330,T007,Miss Susi,Jagalempeni,S136,Firmansyah,Firmansyah Dwi Prasetyo,Calistung,Rumah,20000,Selasa,16:15,Sore,Individual,True
+J348,T007,Miss Susi,Jagalempeni,S142,Wulan,Wulan Al Fauzi,Calistung,Rumah,25000,Rabu,16:30,Sore,Individual,True
+J349,T007,Miss Susi,Jagalempeni,S143,Galih,Galih Saputri Setiawan,Calistung,Rumah,20000,Rabu,19:15,Malam,Individual,True
+J345,T007,Miss Susi,Jagalempeni,S141,Fitri,Fitri Kurnia Ibrahim,Mapel,Tempat,50000,Kamis,11:15,Pagi,Individual,True
+J352,T007,Miss Susi,Jagalempeni,S143,Galih,Galih Saputri Setiawan,Calistung,Rumah,20000,Kamis,13:15,Siang,Kelompok,True
+J354,T007,Miss Susi,Jagalempeni,S144,Reza,Muhammad Reza Santoso,Mapel,Tempat,25000,Kamis,16:00,Sore,Individual,False
+J342,T007,Miss Susi,Jagalempeni,S140,Dian,Dian Surya Ramadhan,Calistung,Rumah,20000,Kamis,19:45,Malam,Individual,True
+J338,T007,Miss Susi,Jagalempeni,S139,Aulia,Aulia Saputri Hamzah,Calistung,Tempat,25000,Jumat,09:45,Pagi,Kelompok,True
+J343,T007,Miss Susi,Jagalempeni,S141,Fitri,Fitri Kurnia Ibrahim,Mapel,Tempat,50000,Jumat,11:45,Pagi,Kelompok,True
+J350,T007,Miss Susi,Jagalempeni,S143,Galih,Galih Saputri Setiawan,Calistung,Rumah,20000,Jumat,14:15,Siang,Individual,True
+J339,T007,Miss Susi,Jagalempeni,S140,Dian,Dian Surya Ramadhan,Calistung,Rumah,20000,Jumat,17:15,Sore,Kelompok,True
+J358,T007,Miss Susi,Jagalempeni,S145,Bagas,Bagas Eka Susanto,Calistung,Rumah,25000,Jumat,17:30,Sore,Individual,True
+J334,T007,Miss Susi,Jagalempeni,S138,Aldo,Siti Aldo Ghazali,Mapel,Rumah,50000,Jumat,19:15,Malam,Individual,True
+J341,T007,Miss Susi,Jagalempeni,S140,Dian,Dian Surya Ramadhan,Calistung,Rumah,20000,Sabtu,07:45,Pagi,Individual,True
+J347,T007,Miss Susi,Jagalempeni,S142,Wulan,Wulan Al Fauzi,Calistung,Rumah,25000,Sabtu,13:30,Siang,Individual,True
+J332,T007,Miss Susi,Jagalempeni,S137,Kevin,Kevin Al Sari,Mapel,Rumah,25000,Sabtu,17:30,Sore,Kelompok,True
+J355,T007,Miss Susi,Jagalempeni,S144,Reza,Muhammad Reza Santoso,Mapel,Tempat,25000,Minggu,07:00,Pagi,Kelompok,True
+J336,T007,Miss Susi,Jagalempeni,S138,Aldo,Siti Aldo Ghazali,Mapel,Rumah,50000,Minggu,08:15,Pagi,Individual,True
+J331,T007,Miss Susi,Jagalempeni,S136,Firmansyah,Firmansyah Dwi Prasetyo,Calistung,Rumah,20000,Minggu,09:45,Pagi,Individual,True
+J351,T007,Miss Susi,Jagalempeni,S143,Galih,Galih Saputri Setiawan,Calistung,Rumah,20000,Minggu,11:30,Pagi,Individual,True
+J333,T007,Miss Susi,Jagalempeni,S137,Kevin,Kevin Al Sari,Mapel,Rumah,25000,Minggu,16:45,Sore,Kelompok,True
+J359,T007,Miss Susi,Jagalempeni,S145,Bagas,Bagas Eka Susanto,Calistung,Rumah,25000,Minggu,19:15,Malam,Individual,True
+J364,T008,Miss Neni,Karangsari,S147,Yudi,Yudi Maulana,Calistung,Rumah,25000,Senin,07:00,Pagi,Kelompok,True
+J388,T008,Miss Neni,Karangsari,S154,Lusi,Lusi Pratama Putra,Mapel,Rumah,30000,Senin,11:45,Pagi,Kelompok,True
+J381,T008,Miss Neni,Karangsari,S153,Dimas,M. Dimas Nurdiana,Calistung,Rumah,20000,Senin,14:30,Siang,Individual,False
+J362,T008,Miss Neni,Karangsari,S147,Yudi,Yudi Maulana,Calistung,Rumah,25000,Selasa,09:00,Pagi,Kelompok,True
+J377,T008,Miss Neni,Karangsari,S151,Fauzan,Fauzan Arifin,Mapel,Tempat,30000,Selasa,10:45,Pagi,Individual,True
+J386,T008,Miss Neni,Karangsari,S154,Lusi,Lusi Pratama Putra,Mapel,Rumah,30000,Selasa,17:15,Sore,Individual,True
+J371,T008,Miss Neni,Karangsari,S149,Nita,Nita Sholeh,Calistung,Rumah,25000,Rabu,07:45,Pagi,Individual,True
+J383,T008,Miss Neni,Karangsari,S153,Dimas,M. Dimas Nurdiana,Calistung,Rumah,20000,Rabu,09:00,Pagi,Individual,True
+J374,T008,Miss Neni,Karangsari,S150,Lukman,Lukman Rahayu,Mapel,Tempat,30000,Rabu,11:00,Pagi,Individual,True
+J376,T008,Miss Neni,Karangsari,S151,Fauzan,Fauzan Arifin,Mapel,Tempat,30000,Rabu,11:15,Pagi,Kelompok,True
+J368,T008,Miss Neni,Karangsari,S148,Zaky,Zaky Anggraini,Mapel,Rumah,50000,Rabu,12:00,Siang,Kelompok,False
+J389,T008,Miss Neni,Karangsari,S155,Yani,Yani Utama Tamam,Calistung,Rumah,20000,Kamis,10:45,Pagi,Individual,True
+J387,T008,Miss Neni,Karangsari,S154,Lusi,Lusi Pratama Putra,Mapel,Rumah,30000,Kamis,12:30,Siang,Individual,True
+J373,T008,Miss Neni,Karangsari,S150,Lukman,Lukman Rahayu,Mapel,Tempat,30000,Kamis,15:00,Sore,Individual,True
+J382,T008,Miss Neni,Karangsari,S153,Dimas,M. Dimas Nurdiana,Calistung,Rumah,20000,Kamis,15:30,Sore,Individual,True
+J372,T008,Miss Neni,Karangsari,S149,Nita,Nita Sholeh,Calistung,Rumah,25000,Kamis,17:15,Sore,Individual,True
+J380,T008,Miss Neni,Karangsari,S152,Fikri,Fikri Setiawan,Mapel,Rumah,30000,Jumat,08:45,Pagi,Individual,True
+J378,T008,Miss Neni,Karangsari,S151,Fauzan,Fauzan Arifin,Mapel,Tempat,30000,Jumat,10:30,Pagi,Individual,True
+J375,T008,Miss Neni,Karangsari,S150,Lukman,Lukman Rahayu,Mapel,Tempat,30000,Jumat,12:00,Siang,Individual,True
+J366,T008,Miss Neni,Karangsari,S148,Zaky,Zaky Anggraini,Mapel,Rumah,50000,Jumat,14:45,Siang,Individual,True
+J384,T008,Miss Neni,Karangsari,S153,Dimas,M. Dimas Nurdiana,Calistung,Rumah,20000,Jumat,15:00,Sore,Individual,True
+J370,T008,Miss Neni,Karangsari,S149,Nita,Nita Sholeh,Calistung,Rumah,25000,Jumat,19:45,Malam,Individual,True
+J363,T008,Miss Neni,Karangsari,S147,Yudi,Yudi Maulana,Calistung,Rumah,25000,Sabtu,12:45,Siang,Individual,True
+J367,T008,Miss Neni,Karangsari,S148,Zaky,Zaky Anggraini,Mapel,Rumah,50000,Sabtu,13:00,Siang,Individual,True
+J361,T008,Miss Neni,Karangsari,S146,Raihan,Raihan Prabowo,Mapel,Rumah,25000,Sabtu,15:15,Sore,Individual,True
+J379,T008,Miss Neni,Karangsari,S152,Fikri,Fikri Setiawan,Mapel,Rumah,30000,Minggu,12:15,Siang,Kelompok,True
+J365,T008,Miss Neni,Karangsari,S148,Zaky,Zaky Anggraini,Mapel,Rumah,50000,Minggu,12:30,Siang,Individual,False
+J390,T008,Miss Neni,Karangsari,S155,Yani,Yani Utama Tamam,Calistung,Rumah,20000,Minggu,13:30,Siang,Individual,True
+J369,T008,Miss Neni,Karangsari,S149,Nita,Nita Sholeh,Calistung,Rumah,25000,Minggu,13:45,Siang,Kelompok,True
+J385,T008,Miss Neni,Karangsari,S154,Lusi,Lusi Pratama Putra,Mapel,Rumah,30000,Minggu,18:45,Malam,Individual,True
+J360,T008,Miss Neni,Karangsari,S146,Raihan,Raihan Prabowo,Mapel,Rumah,25000,Minggu,19:30,Malam,Individual,True

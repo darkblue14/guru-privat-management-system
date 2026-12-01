@@ -1,0 +1,391 @@
+﻿jadwal_id;tutor_id;nama_tutor;siswa_id;nama_panggilan;nama_lengkap;hari;jam_mulai;tipe_sesi;aktif
+J001;T001;Miss Nellam;S001;Keysa;Keysa Sholeh;Senin;11:30;Kelompok;TRUE
+J002;T001;Miss Nellam;S002;Farel;Farel Utami;Senin;12:30;Kelompok;TRUE
+J003;T001;Miss Nellam;S003;Arsya;Arsya Anggraini;Senin;13:15;Individual;TRUE
+J004;T001;Miss Nellam;S004;Adrian;Adrian Tri Mufidah;Senin;14:00;Individual;FALSE
+J005;T001;Miss Nellam;S005;Husna;Husna Kusuma;Senin;15:00;Individual;TRUE
+J006;T001;Miss Nellam;S006;Fahrie;Fahrie Saputra Prasetyo;Senin;16:00;Individual;TRUE
+J007;T001;Miss Nellam;S007;Agis;Agis Ramadan Maulana;Senin;17:00;Individual;TRUE
+J008;T001;Miss Nellam;S008;Naila;Naila Nur Nugroho;Senin;18:30;Individual;FALSE
+J009;T001;Miss Nellam;S009;Asila;Asila Setiawan;Senin;19:00;Individual;TRUE
+J010;T001;Miss Nellam;S010;Erno;ERNO KURNIA RAHAYU;Senin;19:30;Individual;TRUE
+J011;T001;Miss Nellam;S011;Nadif;Nadif Hamzah;Senin;07:15;Kelompok;TRUE
+J012;T001;Miss Nellam;S012;Gibran;Gibran Khusna;Senin;10:00;Individual;TRUE
+J013;T001;Miss Nellam;S013;Danis;Danis Lestari;Senin;10:40;Individual;TRUE
+J014;T001;Miss Nellam;S014;Yusuf;Yusuf Ramadhan;Senin;13:30;Kelompok;TRUE
+J015;T001;Miss Nellam;S015;Ibnu;Ibnu Hakim;Senin;15:00;Individual;TRUE
+J016;T001;Miss Nellam;S016;Hafizah;Hafizah Utama Wardani;Senin;15:30;Individual;TRUE
+J017;T001;Miss Nellam;S017;Afifah;Afifah Saputra;Senin;15:30;Kelompok;TRUE
+J018;T001;Miss Nellam;S018;Rama;Rama Firmansyah;Senin;11:45;Individual;TRUE
+J019;T001;Miss Nellam;S019;Habel;Muh. Habel Bachtiar;Senin;09:30;Kelompok;TRUE
+J020;T001;Miss Nellam;S020;Azrina;Azrina Rizki Budiman;Senin;07:15;Kelompok;TRUE
+J021;T001;Miss Nellam;S021;Alfahrezi;Alfahrezi Wibowo;Senin;08:15;Kelompok;TRUE
+J022;T001;Miss Nellam;S022;Kia;Kia Gunawan;Senin;07:30;Individual;FALSE
+J023;T001;Miss Nellam;S023;Nisa;Nisa Al Prasetyo;Senin;07:45;Kelompok;TRUE
+J024;T001;Miss Nellam;S024;Seryl;Seryl Cahyo Ghazali;Senin;15:15;Individual;TRUE
+J025;T001;Miss Nellam;S025;Epan;Epan Ghazali;Selasa;10:30;Kelompok;TRUE
+J026;T001;Miss Nellam;S026;Keanu;M. Keanu Prabowo;Selasa;11:30;Individual;TRUE
+J027;T001;Miss Nellam;S027;Bastian;Bastian Hasanah;Selasa;12:00;Individual;TRUE
+J028;T001;Miss Nellam;S028;Naura;Naura Setiawan;Selasa;12:30;Individual;TRUE
+J029;T001;Miss Nellam;S017;Afifah;Afifah Saputra;Selasa;13:00;Kelompok;TRUE
+J030;T001;Miss Nellam;S029;Nesha;Nesha Sari;Selasa;14:00;Individual;TRUE
+J031;T001;Miss Nellam;S030;Fahri;Fahri Rohman;Selasa;14:45;Individual;FALSE
+J032;T001;Miss Nellam;S031;Kinar;KINAR NUGROHO NURDIANA;Selasa;15:45;Individual;TRUE
+J033;T001;Miss Nellam;S032;Moli;Moli Saputri;Selasa;16:30;Kelompok;TRUE
+J034;T001;Miss Nellam;S033;Azril;Azril Ramadhan;Selasa;18:30;Kelompok;TRUE
+J035;T001;Miss Nellam;S008;Naila;Naila Nur Nugroho;Selasa;19:00;Individual;TRUE
+J036;T001;Miss Nellam;S034;Diva;Diva Nugroho;Selasa;19:30;Individual;TRUE
+J037;T001;Miss Nellam;S035;Alfa;Alfa;Selasa;13:45;Individual;TRUE
+J038;T001;Miss Nellam;S036;Nadhif;Nadhif Hasanah;Selasa;13:15;Individual;TRUE
+J039;T001;Miss Nellam;S012;Gibran;Gibran Khusna;Selasa;11:30;Individual;TRUE
+J040;T001;Miss Nellam;S037;Danish;Mohammad Danish Setiawan;Selasa;16:15;Individual;TRUE
+J041;T001;Miss Nellam;S038;Athala;Athala Putri Kusuma;Selasa;15:45;Individual;TRUE
+J042;T001;Miss Nellam;S019;Habel;Muh. Habel Bachtiar;Selasa;09:45;Individual;TRUE
+J043;T001;Miss Nellam;S039;Aura;Aura Lestari;Selasa;15:15;Individual;TRUE
+J044;T001;Miss Nellam;S020;Azrina;Azrina Rizki Budiman;Selasa;19:00;Kelompok;TRUE
+J045;T001;Miss Nellam;S021;Alfahrezi;Alfahrezi Wibowo;Selasa;12:45;Individual;TRUE
+J046;T001;Miss Nellam;S040;Shahia;Shahia Cahyo Putra;Selasa;16:30;Individual;TRUE
+J047;T001;Miss Nellam;S041;Eca;Eca Budiman;Selasa;12:15;Individual;TRUE
+J048;T001;Miss Nellam;S023;Nisa;Nisa Al Prasetyo;Selasa;11:00;Kelompok;TRUE
+J049;T001;Miss Nellam;S024;Seryl;Seryl Cahyo Ghazali;Selasa;12:15;Kelompok;TRUE
+J050;T001;Miss Nellam;S042;Singgang;Singgang Nurdiana;Selasa;17:15;Individual;TRUE
+J051;T001;Miss Nellam;S043;Fira;Fira Sandy Wibowo;Selasa;18:00;Kelompok;TRUE
+J052;T001;Miss Nellam;S044;Ahtar;Ahtar Setia Putri;Selasa;16:45;Individual;TRUE
+J053;T001;Miss Nellam;S045;Ega;Ega Putri Asyhari;Selasa;09:15;Individual;TRUE
+J054;T001;Miss Nellam;S046;Nayef;Nayef Yusuf;Selasa;18:30;Kelompok;TRUE
+J055;T001;Miss Nellam;S025;Epan;Epan Ghazali;Rabu;10:15;Kelompok;TRUE
+J056;T001;Miss Nellam;S047;Abel;Abel Putri Rahayu;Rabu;11:00;Individual;TRUE
+J057;T001;Miss Nellam;S026;Keanu;M. Keanu Prabowo;Rabu;12:00;Individual;FALSE
+J058;T001;Miss Nellam;S028;Naura;Naura Setiawan;Rabu;12:30;Kelompok;TRUE
+J059;T001;Miss Nellam;S027;Bastian;Bastian Hasanah;Rabu;13:00;Individual;TRUE
+J060;T001;Miss Nellam;S048;Ara;Ara Budiman;Rabu;14:00;Individual;TRUE
+J061;T001;Miss Nellam;S029;Nesha;Nesha Sari;Rabu;14:45;Individual;TRUE
+J062;T001;Miss Nellam;S049;Aam;Aam Khusna;Rabu;15:20;Individual;TRUE
+J063;T001;Miss Nellam;S032;Moli;Moli Saputri;Rabu;16:00;Individual;TRUE
+J064;T001;Miss Nellam;S007;Agis;Agis Ramadan Maulana;Rabu;17:00;Kelompok;TRUE
+J065;T001;Miss Nellam;S050;Naira;Naira Ramadhan;Rabu;18:30;Kelompok;TRUE
+J066;T001;Miss Nellam;S051;Aufa;Aufa Hidayat Arifin;Rabu;19:30;Individual;TRUE
+J067;T001;Miss Nellam;S036;Nadhif;Nadhif Hasanah;Rabu;09:00;Kelompok;TRUE
+J068;T001;Miss Nellam;S052;Syahdan;Syahdan Hidayat;Rabu;08:30;Kelompok;TRUE
+J069;T001;Miss Nellam;S037;Danish;Mohammad Danish Setiawan;Rabu;16:00;Individual;TRUE
+J070;T001;Miss Nellam;S014;Yusuf;Yusuf Ramadhan;Rabu;09:45;Kelompok;FALSE
+J071;T001;Miss Nellam;S015;Ibnu;Ibnu Hakim;Rabu;17:30;Individual;FALSE
+J072;T001;Miss Nellam;S017;Afifah;Afifah Saputra;Rabu;18:30;Individual;TRUE
+J073;T001;Miss Nellam;S018;Rama;Rama Firmansyah;Rabu;09:45;Individual;TRUE
+J074;T001;Miss Nellam;S019;Habel;Muh. Habel Bachtiar;Rabu;09:15;Kelompok;TRUE
+J075;T001;Miss Nellam;S053;Naynuff;Naynuff Wijaya;Rabu;16:45;Kelompok;TRUE
+J076;T001;Miss Nellam;S022;Kia;Kia Gunawan;Rabu;16:00;Individual;TRUE
+J077;T001;Miss Nellam;S023;Nisa;Nisa Al Prasetyo;Rabu;19:15;Individual;TRUE
+J078;T001;Miss Nellam;S024;Seryl;Seryl Cahyo Ghazali;Rabu;14:15;Individual;TRUE
+J079;T001;Miss Nellam;S042;Singgang;Singgang Nurdiana;Rabu;12:30;Individual;TRUE
+J080;T001;Miss Nellam;S043;Fira;Fira Sandy Wibowo;Rabu;08:30;Individual;TRUE
+J081;T001;Miss Nellam;S044;Ahtar;Ahtar Setia Putri;Rabu;10:00;Individual;TRUE
+J082;T001;Miss Nellam;S003;Arsya;Arsya Anggraini;Rabu;18:00;Individual;TRUE
+J083;T001;Miss Nellam;S054;Citra;Nurul Citra Susanto;Rabu;13:15;Kelompok;TRUE
+J084;T001;Miss Nellam;S055;Rizal;Rizal Saputra Ghazali;Rabu;13:30;Individual;TRUE
+J085;T001;Miss Nellam;S001;Keysa;Keysa Sholeh;Kamis;10:30;Individual;TRUE
+J086;T001;Miss Nellam;S049;Aam;Aam Khusna;Kamis;11:15;Individual;TRUE
+J087;T001;Miss Nellam;S047;Abel;Abel Putri Rahayu;Kamis;12:00;Individual;TRUE
+J088;T001;Miss Nellam;S048;Ara;Ara Budiman;Kamis;13:00;Kelompok;TRUE
+J089;T001;Miss Nellam;S056;Yesa;Yesa Hidayat Maulana;Kamis;14:00;Individual;FALSE
+J090;T001;Miss Nellam;S007;Agis;Agis Ramadan Maulana;Kamis;15:30;Individual;TRUE
+J091;T001;Miss Nellam;S031;Kinar;KINAR NUGROHO NURDIANA;Kamis;16:15;Individual;TRUE
+J092;T001;Miss Nellam;S057;Ardan;Ardan;Kamis;17:00;Individual;TRUE
+J093;T001;Miss Nellam;S050;Naira;Naira Ramadhan;Kamis;18:30;Individual;TRUE
+J094;T001;Miss Nellam;S051;Aufa;Aufa Hidayat Arifin;Kamis;19:30;Individual;TRUE
+J095;T001;Miss Nellam;S036;Nadhif;Nadhif Hasanah;Kamis;07:45;Kelompok;TRUE
+J096;T001;Miss Nellam;S052;Syahdan;Syahdan Hidayat;Kamis;13:15;Individual;TRUE
+J097;T001;Miss Nellam;S037;Danish;Mohammad Danish Setiawan;Kamis;10:45;Individual;TRUE
+J098;T001;Miss Nellam;S038;Athala;Athala Putri Kusuma;Kamis;18:30;Individual;TRUE
+J099;T001;Miss Nellam;S053;Naynuff;Naynuff Wijaya;Kamis;08:00;Individual;TRUE
+J100;T001;Miss Nellam;S024;Seryl;Seryl Cahyo Ghazali;Kamis;14:15;Individual;TRUE
+J101;T001;Miss Nellam;S035;Alfa;Alfa;Kamis;08:30;Kelompok;TRUE
+J102;T001;Miss Nellam;S003;Arsya;Arsya Anggraini;Kamis;14:15;Individual;TRUE
+J103;T001;Miss Nellam;S058;Kiran;Mohammad Kiran Rahayu;Kamis;17:30;Kelompok;TRUE
+J104;T001;Miss Nellam;S046;Nayef;Nayef Yusuf;Kamis;08:30;Kelompok;TRUE
+J105;T001;Miss Nellam;S059;Mikha;Mikha Sulistyo;Kamis;17:30;Individual;TRUE
+J106;T001;Miss Nellam;S060;Hafiz;hafiz kusuma;Kamis;09:30;Kelompok;TRUE
+J107;T001;Miss Nellam;S001;Keysa;Keysa Sholeh;Jumat;10:00;Individual;TRUE
+J108;T001;Miss Nellam;S025;Epan;Epan Ghazali;Jumat;10:30;Individual;TRUE
+J109;T001;Miss Nellam;S061;Azzam;Azzam Nugroho;Jumat;11:00;Individual;TRUE
+J110;T001;Miss Nellam;S062;Alifia;Alifia Pratama Putri;Jumat;12:00;Kelompok;TRUE
+J111;T001;Miss Nellam;S063;Azka;Azka Khusna;Jumat;13:00;Individual;TRUE
+J112;T001;Miss Nellam;S056;Yesa;Yesa Hidayat Maulana;Jumat;14:00;Individual;FALSE
+J113;T001;Miss Nellam;S064;Alesya;Alesya Fauzi;Jumat;15:00;Individual;TRUE
+J114;T001;Miss Nellam;S065;Nadira;Nadira Budiman Ghazali;Jumat;15:30;Kelompok;TRUE
+J115;T001;Miss Nellam;S066;Alif;Alif Setiawan;Jumat;16:00;Individual;TRUE
+J116;T001;Miss Nellam;S067;Zahra;Zahra Eka Saputra;Jumat;16:30;Kelompok;TRUE
+J117;T001;Miss Nellam;S050;Naira;Naira Ramadhan;Jumat;18:30;Kelompok;TRUE
+J118;T001;Miss Nellam;S034;Diva;Diva Nugroho;Jumat;19:30;Individual;TRUE
+J119;T001;Miss Nellam;S068;Tahfidz;Tahfidz Wibowo;Jumat;18:00;Individual;TRUE
+J120;T001;Miss Nellam;S059;Mikha;Mikha Sulistyo;Jumat;19:15;Individual;TRUE
+J121;T001;Miss Nellam;S069;Keiran;Keiran Anggraini;Jumat;09:15;Kelompok;TRUE
+J122;T001;Miss Nellam;S070;Arfa;Arfa Zakaria;Jumat;09:00;Individual;FALSE
+J123;T001;Miss Nellam;S071;Elsa;Elsa Wibowo;Jumat;13:15;Kelompok;TRUE
+J124;T001;Miss Nellam;S042;Singgang;Singgang Nurdiana;Jumat;16:30;Individual;TRUE
+J125;T001;Miss Nellam;S054;Citra;Nurul Citra Susanto;Jumat;19:00;Individual;TRUE
+J126;T001;Miss Nellam;S055;Rizal;Rizal Saputra Ghazali;Jumat;15:30;Kelompok;TRUE
+J127;T001;Miss Nellam;S072;Mirza;NURUL MIRZA PRABOWO;Jumat;07:45;Individual;TRUE
+J128;T001;Miss Nellam;S036;Nadhif;Nadhif Hasanah;Jumat;16:00;Kelompok;TRUE
+J129;T001;Miss Nellam;S052;Syahdan;Syahdan Hidayat;Jumat;08:30;Kelompok;TRUE
+J130;T001;Miss Nellam;S037;Danish;Mohammad Danish Setiawan;Jumat;13:30;Individual;TRUE
+J131;T001;Miss Nellam;S014;Yusuf;Yusuf Ramadhan;Jumat;16:45;Individual;TRUE
+J132;T001;Miss Nellam;S015;Ibnu;Ibnu Hakim;Jumat;09:45;Individual;TRUE
+J133;T001;Miss Nellam;S016;Hafizah;Hafizah Utama Wardani;Jumat;12:15;Individual;TRUE
+J134;T001;Miss Nellam;S017;Afifah;Afifah Saputra;Jumat;11:30;Individual;TRUE
+J135;T001;Miss Nellam;S018;Rama;Rama Firmansyah;Jumat;11:30;Individual;TRUE
+J136;T001;Miss Nellam;S019;Habel;Muh. Habel Bachtiar;Jumat;18:00;Kelompok;TRUE
+J137;T001;Miss Nellam;S020;Azrina;Azrina Rizki Budiman;Jumat;11:45;Kelompok;TRUE
+J138;T001;Miss Nellam;S041;Eca;Eca Budiman;Jumat;18:45;Individual;TRUE
+J139;T001;Miss Nellam;S023;Nisa;Nisa Al Prasetyo;Jumat;14:15;Kelompok;TRUE
+J140;T001;Miss Nellam;S024;Seryl;Seryl Cahyo Ghazali;Jumat;14:30;Kelompok;TRUE
+J141;T001;Miss Nellam;S065;Nadira;Nadira Budiman Ghazali;Sabtu;10:30;Individual;TRUE
+J142;T001;Miss Nellam;S073;Sheila;Sheila Setiawan;Sabtu;11:00;Individual;TRUE
+J143;T001;Miss Nellam;S074;Hasna;Hasna Saputri;Sabtu;11:30;Kelompok;TRUE
+J144;T001;Miss Nellam;S048;Ara;Ara Budiman;Sabtu;12:15;Individual;TRUE
+J145;T001;Miss Nellam;S075;Alula;Alula Hidayat;Sabtu;13:00;Kelompok;TRUE
+J146;T001;Miss Nellam;S076;Dera;Dera Saputra Wibowo;Sabtu;13:30;Individual;TRUE
+J147;T001;Miss Nellam;S004;Adrian;Adrian Tri Mufidah;Sabtu;14:00;Kelompok;TRUE
+J148;T001;Miss Nellam;S077;Zidan;Zidan Wardani;Sabtu;15:15;Individual;TRUE
+J149;T001;Miss Nellam;S031;Kinar;KINAR NUGROHO NURDIANA;Sabtu;16:15;Individual;TRUE
+J150;T001;Miss Nellam;S057;Ardan;Ardan;Sabtu;17:00;Individual;TRUE
+J151;T001;Miss Nellam;S061;Azzam;Azzam Nugroho;Sabtu;18:30;Individual;TRUE
+J152;T001;Miss Nellam;S063;Azka;Azka Khusna;Sabtu;19:00;Individual;TRUE
+J153;T001;Miss Nellam;S039;Aura;Aura Lestari;Sabtu;16:30;Individual;TRUE
+J154;T001;Miss Nellam;S020;Azrina;Azrina Rizki Budiman;Sabtu;11:00;Individual;TRUE
+J155;T001;Miss Nellam;S040;Shahia;Shahia Cahyo Putra;Sabtu;09:15;Kelompok;TRUE
+J156;T001;Miss Nellam;S024;Seryl;Seryl Cahyo Ghazali;Sabtu;17:15;Individual;TRUE
+J157;T001;Miss Nellam;S078;Ersya;Ersya Zakaria;Sabtu;07:00;Individual;TRUE
+J158;T001;Miss Nellam;S071;Elsa;Elsa Wibowo;Sabtu;09:00;Individual;TRUE
+J159;T001;Miss Nellam;S079;Cantik;Cantik Putri Ghazali;Sabtu;11:30;Individual;TRUE
+J160;T001;Miss Nellam;S054;Citra;Nurul Citra Susanto;Sabtu;12:45;Individual;TRUE
+J161;T001;Miss Nellam;S055;Rizal;Rizal Saputra Ghazali;Sabtu;17:45;Individual;TRUE
+J162;T001;Miss Nellam;S072;Mirza;NURUL MIRZA PRABOWO;Sabtu;17:30;Individual;TRUE
+J163;T001;Miss Nellam;S080;Amira;Amira Bachtiar;Sabtu;11:30;Individual;TRUE
+J164;T001;Miss Nellam;S081;Darel;Darel Saputri;Sabtu;12:30;Individual;TRUE
+J165;T001;Miss Nellam;S082;Shaka;Shaka Saputra;Minggu;08:00;Individual;TRUE
+J166;T001;Miss Nellam;S062;Alifia;Alifia Pratama Putri;Minggu;08:30;Kelompok;TRUE
+J167;T001;Miss Nellam;S005;Husna;Husna Kusuma;Minggu;09:30;Individual;TRUE
+J168;T001;Miss Nellam;S083;Arhan;Arhan Pratama Saputri;Minggu;10:30;Kelompok;TRUE
+J169;T001;Miss Nellam;S084;Resti;Resti Mansur;Minggu;11:30;Kelompok;TRUE
+J170;T001;Miss Nellam;S075;Alula;Alula Hidayat;Minggu;12:00;Individual;TRUE
+J171;T001;Miss Nellam;S076;Dera;Dera Saputra Wibowo;Minggu;12:30;Kelompok;TRUE
+J172;T001;Miss Nellam;S085;Alip;Alip Husein;Minggu;13:00;Kelompok;TRUE
+J173;T001;Miss Nellam;S064;Alesya;Alesya Fauzi;Minggu;13:30;Individual;TRUE
+J174;T001;Miss Nellam;S004;Adrian;Adrian Tri Mufidah;Minggu;14:00;Individual;TRUE
+J175;T001;Miss Nellam;S033;Azril;Azril Ramadhan;Minggu;14:45;Individual;TRUE
+J176;T001;Miss Nellam;S077;Zidan;Zidan Wardani;Minggu;15:30;Kelompok;TRUE
+J177;T001;Miss Nellam;S002;Farel;Farel Utami;Minggu;16:15;Individual;TRUE
+J178;T001;Miss Nellam;S007;Agis;Agis Ramadan Maulana;Minggu;16:45;Kelompok;TRUE
+J179;T001;Miss Nellam;S003;Arsya;Arsya Anggraini;Minggu;17:15;Individual;TRUE
+J180;T001;Miss Nellam;S050;Naira;Naira Ramadhan;Minggu;18:30;Kelompok;TRUE
+J181;T001;Miss Nellam;S034;Diva;Diva Nugroho;Minggu;19:30;Individual;TRUE
+J182;T002;Miss Lina;S086;Rafi;Rafi Saputri;Sabtu;18:15;Kelompok;TRUE
+J183;T002;Miss Lina;S086;Rafi;Rafi Saputri;Rabu;17:00;Individual;TRUE
+J184;T002;Miss Lina;S087;Bagas;Bagas Saputra;Kamis;11:30;Individual;TRUE
+J185;T002;Miss Lina;S087;Bagas;Bagas Saputra;Rabu;07:00;Individual;TRUE
+J186;T002;Miss Lina;S087;Bagas;Bagas Saputra;Sabtu;08:45;Individual;TRUE
+J187;T002;Miss Lina;S088;Aulia;Aulia Firmansyah;Selasa;12:45;Kelompok;TRUE
+J188;T002;Miss Lina;S088;Aulia;Aulia Firmansyah;Minggu;14:15;Individual;TRUE
+J189;T002;Miss Lina;S089;Dian;Dian Prayoga Lestari;Kamis;17:15;Individual;TRUE
+J190;T002;Miss Lina;S089;Dian;Dian Prayoga Lestari;Rabu;14:30;Individual;TRUE
+J191;T002;Miss Lina;S090;Faiz;Faiz Jaya Rohman;Minggu;09:45;Individual;TRUE
+J192;T002;Miss Lina;S090;Faiz;Faiz Jaya Rohman;Selasa;14:45;Individual;TRUE
+J193;T002;Miss Lina;S090;Faiz;Faiz Jaya Rohman;Kamis;18:30;Kelompok;TRUE
+J194;T002;Miss Lina;S090;Faiz;Faiz Jaya Rohman;Senin;19:15;Individual;TRUE
+J195;T002;Miss Lina;S091;Wulan;Wulan Anggraini;Selasa;09:00;Individual;TRUE
+J196;T002;Miss Lina;S091;Wulan;Wulan Anggraini;Minggu;09:00;Kelompok;TRUE
+J197;T002;Miss Lina;S091;Wulan;Wulan Anggraini;Rabu;11:45;Individual;TRUE
+J198;T002;Miss Lina;S091;Wulan;Wulan Anggraini;Jumat;12:45;Kelompok;FALSE
+J199;T002;Miss Lina;S092;Maya;MAYA FAIQOH;Kamis;09:45;Individual;TRUE
+J200;T002;Miss Lina;S092;Maya;MAYA FAIQOH;Rabu;09:15;Individual;TRUE
+J201;T002;Miss Lina;S092;Maya;MAYA FAIQOH;Selasa;09:00;Individual;TRUE
+J202;T002;Miss Lina;S093;Aldi;Aldi Kusuma;Kamis;11:00;Individual;TRUE
+J203;T002;Miss Lina;S093;Aldi;Aldi Kusuma;Sabtu;08:00;Individual;TRUE
+J204;T002;Miss Lina;S094;Rio;Rio Saputri Rohman;Kamis;11:45;Individual;TRUE
+J205;T002;Miss Lina;S094;Rio;Rio Saputri Rohman;Senin;17:00;Individual;TRUE
+J206;T002;Miss Lina;S094;Rio;Rio Saputri Rohman;Jumat;17:30;Individual;TRUE
+J207;T002;Miss Lina;S095;Vika;Vika Rohman;Minggu;18:00;Individual;TRUE
+J208;T002;Miss Lina;S095;Vika;Vika Rohman;Senin;14:15;Individual;TRUE
+J209;T002;Miss Lina;S095;Vika;Vika Rohman;Jumat;15:15;Individual;TRUE
+J210;T003;Bunda Dewi;S096;Farhan;FARHAN SAPUTRI ANGGRAINI;Senin;14:15;Individual;TRUE
+J211;T003;Bunda Dewi;S096;Farhan;FARHAN SAPUTRI ANGGRAINI;Jumat;10:00;Individual;TRUE
+J212;T003;Bunda Dewi;S097;Fikri;Fikri Sandy Gunawan;Minggu;17:45;Individual;TRUE
+J213;T003;Bunda Dewi;S097;Fikri;Fikri Sandy Gunawan;Jumat;15:00;Individual;TRUE
+J214;T003;Bunda Dewi;S098;Dimas;Muh. Dimas Ibrahim;Sabtu;11:30;Individual;TRUE
+J215;T003;Bunda Dewi;S098;Dimas;Muh. Dimas Ibrahim;Selasa;09:00;Kelompok;TRUE
+J216;T003;Bunda Dewi;S098;Dimas;Muh. Dimas Ibrahim;Kamis;17:30;Individual;TRUE
+J217;T003;Bunda Dewi;S099;Reza;Reza Setia Mansur;Senin;17:15;Individual;TRUE
+J218;T003;Bunda Dewi;S099;Reza;Reza Setia Mansur;Selasa;16:30;Kelompok;TRUE
+J219;T003;Bunda Dewi;S100;Galih;GALIH SANTOSO NUGROHO;Selasa;13:45;Individual;TRUE
+J220;T003;Bunda Dewi;S100;Galih;GALIH SANTOSO NUGROHO;Senin;14:45;Individual;TRUE
+J221;T003;Bunda Dewi;S100;Galih;GALIH SANTOSO NUGROHO;Kamis;08:15;Individual;TRUE
+J222;T003;Bunda Dewi;S101;Nita;Nita Nugroho Wardani;Senin;16:45;Kelompok;TRUE
+J223;T003;Bunda Dewi;S101;Nita;Nita Nugroho Wardani;Kamis;09:45;Kelompok;TRUE
+J224;T003;Bunda Dewi;S102;Lusi;Lusi Jaya Firmansyah;Minggu;14:00;Kelompok;TRUE
+J225;T003;Bunda Dewi;S102;Lusi;Lusi Jaya Firmansyah;Sabtu;08:30;Individual;TRUE
+J226;T003;Bunda Dewi;S102;Lusi;Lusi Jaya Firmansyah;Selasa;17:15;Kelompok;TRUE
+J227;T003;Bunda Dewi;S102;Lusi;Lusi Jaya Firmansyah;Kamis;12:00;Individual;TRUE
+J228;T003;Bunda Dewi;S103;Irfan;Muhammad Irfan Putra;Rabu;09:00;Individual;TRUE
+J229;T003;Bunda Dewi;S103;Irfan;Muhammad Irfan Putra;Sabtu;15:45;Kelompok;TRUE
+J230;T003;Bunda Dewi;S103;Irfan;Muhammad Irfan Putra;Kamis;08:45;Individual;TRUE
+J231;T003;Bunda Dewi;S104;Hendra;Hendra Muhammad Budiman;Senin;15:45;Individual;TRUE
+J232;T003;Bunda Dewi;S104;Hendra;Hendra Muhammad Budiman;Jumat;14:45;Kelompok;TRUE
+J233;T003;Bunda Dewi;S104;Hendra;Hendra Muhammad Budiman;Selasa;14:45;Individual;FALSE
+J234;T003;Bunda Dewi;S105;Yani;Yani Rohman;Sabtu;13:00;Individual;TRUE
+J235;T003;Bunda Dewi;S105;Yani;Yani Rohman;Senin;08:30;Kelompok;TRUE
+J236;T003;Bunda Dewi;S105;Yani;Yani Rohman;Minggu;17:45;Kelompok;TRUE
+J237;T003;Bunda Dewi;S105;Yani;Yani Rohman;Kamis;07:15;Kelompok;TRUE
+J238;T004;Miss Naily;S106;Fauzan;Fauzan Santoso Hidayat;Jumat;08:00;Kelompok;TRUE
+J239;T004;Miss Naily;S106;Fauzan;Fauzan Santoso Hidayat;Kamis;12:30;Kelompok;FALSE
+J240;T004;Miss Naily;S106;Fauzan;Fauzan Santoso Hidayat;Rabu;11:30;Individual;TRUE
+J241;T004;Miss Naily;S106;Fauzan;Fauzan Santoso Hidayat;Sabtu;09:45;Individual;TRUE
+J242;T004;Miss Naily;S107;Lukman;Lukman Kurnia Santoso;Kamis;10:00;Kelompok;TRUE
+J243;T004;Miss Naily;S107;Lukman;Lukman Kurnia Santoso;Senin;14:15;Individual;TRUE
+J244;T004;Miss Naily;S107;Lukman;Lukman Kurnia Santoso;Rabu;13:00;Kelompok;TRUE
+J245;T004;Miss Naily;S107;Lukman;Lukman Kurnia Santoso;Selasa;16:00;Kelompok;TRUE
+J246;T004;Miss Naily;S108;Raihan;Mohammad Raihan Saputri;Jumat;07:00;Individual;TRUE
+J247;T004;Miss Naily;S108;Raihan;Mohammad Raihan Saputri;Minggu;16:45;Kelompok;TRUE
+J248;T004;Miss Naily;S108;Raihan;Mohammad Raihan Saputri;Selasa;09:15;Individual;TRUE
+J249;T004;Miss Naily;S108;Raihan;Mohammad Raihan Saputri;Kamis;13:30;Individual;TRUE
+J250;T004;Miss Naily;S109;Novi;Novi Budiman;Sabtu;12:30;Individual;TRUE
+J251;T004;Miss Naily;S109;Novi;Novi Budiman;Selasa;13:30;Kelompok;TRUE
+J252;T004;Miss Naily;S109;Novi;Novi Budiman;Rabu;12:15;Individual;TRUE
+J253;T004;Miss Naily;S109;Novi;Novi Budiman;Kamis;11:30;Kelompok;TRUE
+J254;T004;Miss Naily;S110;Anggi;Siti Anggi Mufidah;Sabtu;18:00;Kelompok;TRUE
+J255;T004;Miss Naily;S110;Anggi;Siti Anggi Mufidah;Selasa;16:45;Individual;TRUE
+J256;T004;Miss Naily;S110;Anggi;Siti Anggi Mufidah;Jumat;15:30;Kelompok;TRUE
+J257;T004;Miss Naily;S110;Anggi;Siti Anggi Mufidah;Rabu;07:00;Individual;TRUE
+J258;T004;Miss Naily;S111;Cindy;CINDY CAHYO RAMADHAN;Senin;11:30;Individual;TRUE
+J259;T004;Miss Naily;S111;Cindy;CINDY CAHYO RAMADHAN;Selasa;19:30;Individual;TRUE
+J260;T004;Miss Naily;S111;Cindy;CINDY CAHYO RAMADHAN;Rabu;12:45;Individual;TRUE
+J261;T004;Miss Naily;S111;Cindy;CINDY CAHYO RAMADHAN;Sabtu;18:15;Individual;TRUE
+J262;T004;Miss Naily;S112;Rina;Rina Sandy Hakim;Jumat;11:00;Kelompok;TRUE
+J263;T004;Miss Naily;S112;Rina;Rina Sandy Hakim;Sabtu;19:30;Kelompok;TRUE
+J264;T004;Miss Naily;S113;Nurul;Nurul Saputri;Rabu;10:30;Kelompok;TRUE
+J265;T004;Miss Naily;S113;Nurul;Nurul Saputri;Selasa;16:15;Kelompok;FALSE
+J266;T004;Miss Naily;S113;Nurul;Nurul Saputri;Jumat;11:45;Individual;TRUE
+J267;T004;Miss Naily;S113;Nurul;Nurul Saputri;Kamis;09:15;Individual;TRUE
+J268;T004;Miss Naily;S114;Dafa;Dafa Tri Santoso;Kamis;15:30;Individual;TRUE
+J269;T004;Miss Naily;S114;Dafa;Dafa Tri Santoso;Rabu;11:00;Individual;TRUE
+J270;T004;Miss Naily;S115;Zaky;Zaky Asyhari;Senin;12:00;Kelompok;TRUE
+J271;T004;Miss Naily;S115;Zaky;Zaky Asyhari;Selasa;17:30;Individual;TRUE
+J272;T005;Miss Izun;S116;Hafidz;Hafidz Hasanah;Senin;15:15;Kelompok;TRUE
+J273;T005;Miss Izun;S116;Hafidz;Hafidz Hasanah;Sabtu;19:15;Individual;TRUE
+J274;T005;Miss Izun;S116;Hafidz;Hafidz Hasanah;Rabu;08:30;Individual;TRUE
+J275;T005;Miss Izun;S117;Aziz;Aziz Ghazali;Rabu;10:45;Kelompok;TRUE
+J276;T005;Miss Izun;S117;Aziz;Aziz Ghazali;Minggu;17:00;Individual;TRUE
+J277;T005;Miss Izun;S117;Aziz;Aziz Ghazali;Sabtu;10:15;Kelompok;TRUE
+J278;T005;Miss Izun;S118;Rofiq;MUHAMMAD ROFIQ GHAZALI;Kamis;11:30;Individual;TRUE
+J279;T005;Miss Izun;S118;Rofiq;MUHAMMAD ROFIQ GHAZALI;Senin;19:30;Individual;TRUE
+J280;T005;Miss Izun;S118;Rofiq;MUHAMMAD ROFIQ GHAZALI;Minggu;14:00;Individual;TRUE
+J281;T005;Miss Izun;S119;Khusna;Siti Khusna Ramadhan;Jumat;09:00;Individual;TRUE
+J282;T005;Miss Izun;S119;Khusna;Siti Khusna Ramadhan;Senin;17:15;Kelompok;TRUE
+J283;T005;Miss Izun;S119;Khusna;Siti Khusna Ramadhan;Sabtu;08:15;Individual;TRUE
+J284;T005;Miss Izun;S120;Mufidah;Nurul Mufidah Prabowo;Minggu;07:45;Individual;TRUE
+J285;T005;Miss Izun;S120;Mufidah;Nurul Mufidah Prabowo;Kamis;08:00;Individual;TRUE
+J286;T005;Miss Izun;S120;Mufidah;Nurul Mufidah Prabowo;Senin;08:15;Kelompok;TRUE
+J287;T005;Miss Izun;S120;Mufidah;Nurul Mufidah Prabowo;Selasa;14:45;Individual;TRUE
+J288;T005;Miss Izun;S121;Faiqoh;Faiqoh Hidayat Maulana;Senin;19:00;Individual;TRUE
+J289;T005;Miss Izun;S121;Faiqoh;Faiqoh Hidayat Maulana;Jumat;15:00;Individual;TRUE
+J290;T005;Miss Izun;S121;Faiqoh;Faiqoh Hidayat Maulana;Minggu;16:00;Individual;TRUE
+J291;T005;Miss Izun;S121;Faiqoh;Faiqoh Hidayat Maulana;Sabtu;13:45;Kelompok;TRUE
+J292;T005;Miss Izun;S122;Nurdiana;nurdiana mansur;Jumat;09:45;Kelompok;TRUE
+J293;T005;Miss Izun;S122;Nurdiana;nurdiana mansur;Selasa;11:15;Individual;TRUE
+J294;T005;Miss Izun;S123;Wardani;Wardani Cahyo Anggraini;Sabtu;08:00;Individual;TRUE
+J295;T005;Miss Izun;S123;Wardani;Wardani Cahyo Anggraini;Rabu;15:00;Individual;TRUE
+J296;T005;Miss Izun;S123;Wardani;Wardani Cahyo Anggraini;Senin;18:30;Individual;TRUE
+J297;T005;Miss Izun;S123;Wardani;Wardani Cahyo Anggraini;Selasa;15:15;Individual;TRUE
+J298;T005;Miss Izun;S124;Zaidan;Zaidan Eka Nugroho;Selasa;17:00;Kelompok;TRUE
+J299;T005;Miss Izun;S124;Zaidan;Zaidan Eka Nugroho;Senin;15:45;Individual;TRUE
+J300;T005;Miss Izun;S124;Zaidan;Zaidan Eka Nugroho;Minggu;17:00;Individual;TRUE
+J301;T005;Miss Izun;S125;Fabian;Fabian Santoso;Kamis;17:15;Individual;TRUE
+J302;T005;Miss Izun;S125;Fabian;Fabian Santoso;Rabu;10:30;Individual;TRUE
+J303;T005;Miss Izun;S125;Fabian;Fabian Santoso;Sabtu;17:30;Individual;TRUE
+J304;T005;Miss Izun;S125;Fabian;Fabian Santoso;Selasa;16:30;Kelompok;FALSE
+J305;T006;Bunda Iim;S126;Budi;Budi Hakim;Senin;10:15;Individual;TRUE
+J306;T006;Bunda Iim;S126;Budi;Budi Hakim;Rabu;11:30;Individual;TRUE
+J307;T006;Bunda Iim;S127;Eko;Eko Prasetyo;Kamis;19:30;Individual;TRUE
+J308;T006;Bunda Iim;S127;Eko;Eko Prasetyo;Minggu;17:00;Kelompok;TRUE
+J309;T006;Bunda Iim;S127;Eko;Eko Prasetyo;Rabu;09:15;Individual;TRUE
+J310;T006;Bunda Iim;S128;Joko;Joko Saputri;Sabtu;07:00;Kelompok;TRUE
+J311;T006;Bunda Iim;S128;Joko;Joko Saputri;Senin;19:15;Kelompok;TRUE
+J312;T006;Bunda Iim;S129;Heri;Heri Anggraini;Jumat;13:15;Kelompok;TRUE
+J313;T006;Bunda Iim;S129;Heri;Heri Anggraini;Kamis;11:15;Individual;TRUE
+J314;T006;Bunda Iim;S129;Heri;Heri Anggraini;Selasa;13:30;Individual;TRUE
+J315;T006;Bunda Iim;S129;Heri;Heri Anggraini;Rabu;19:15;Kelompok;TRUE
+J316;T006;Bunda Iim;S130;Zulfa;ZULFA SETIAWAN;Selasa;16:15;Individual;TRUE
+J317;T006;Bunda Iim;S130;Zulfa;ZULFA SETIAWAN;Jumat;12:00;Individual;TRUE
+J318;T006;Bunda Iim;S131;Nihayah;Nihayah Wijaya;Rabu;10:00;Individual;TRUE
+J319;T006;Bunda Iim;S131;Nihayah;Nihayah Wijaya;Minggu;19:30;Individual;TRUE
+J320;T006;Bunda Iim;S132;Ririn;Ririn Ismail;Senin;12:00;Individual;TRUE
+J321;T006;Bunda Iim;S132;Ririn;Ririn Ismail;Sabtu;11:30;Individual;TRUE
+J322;T006;Bunda Iim;S133;Desi;DESI SHOLEH;Sabtu;16:00;Individual;TRUE
+J323;T006;Bunda Iim;S133;Desi;DESI SHOLEH;Kamis;10:45;Individual;TRUE
+J324;T006;Bunda Iim;S133;Desi;DESI SHOLEH;Rabu;14:45;Kelompok;TRUE
+J325;T006;Bunda Iim;S134;Slamet;Slamet Hidayat;Kamis;10:00;Individual;TRUE
+J326;T006;Bunda Iim;S134;Slamet;Slamet Hidayat;Selasa;09:15;Individual;TRUE
+J327;T006;Bunda Iim;S135;Rohman;Rohman Saputra Putra;Sabtu;13:30;Individual;TRUE
+J328;T006;Bunda Iim;S135;Rohman;Rohman Saputra Putra;Selasa;14:45;Individual;TRUE
+J329;T007;Miss Susi;S136;Firmansyah;Firmansyah Dwi Prasetyo;Senin;09:15;Individual;TRUE
+J330;T007;Miss Susi;S136;Firmansyah;Firmansyah Dwi Prasetyo;Selasa;16:15;Individual;TRUE
+J331;T007;Miss Susi;S136;Firmansyah;Firmansyah Dwi Prasetyo;Minggu;09:45;Individual;TRUE
+J332;T007;Miss Susi;S137;Kevin;Kevin Al Sari;Sabtu;17:30;Kelompok;TRUE
+J333;T007;Miss Susi;S137;Kevin;Kevin Al Sari;Minggu;16:45;Kelompok;TRUE
+J334;T007;Miss Susi;S138;Aldo;Siti Aldo Ghazali;Jumat;19:15;Individual;TRUE
+J335;T007;Miss Susi;S138;Aldo;Siti Aldo Ghazali;Selasa;09:30;Kelompok;TRUE
+J336;T007;Miss Susi;S138;Aldo;Siti Aldo Ghazali;Minggu;08:15;Individual;TRUE
+J337;T007;Miss Susi;S139;Aulia;Aulia Saputri Hamzah;Selasa;15:45;Kelompok;TRUE
+J338;T007;Miss Susi;S139;Aulia;Aulia Saputri Hamzah;Jumat;09:45;Kelompok;TRUE
+J339;T007;Miss Susi;S140;Dian;Dian Surya Ramadhan;Jumat;17:15;Kelompok;TRUE
+J340;T007;Miss Susi;S140;Dian;Dian Surya Ramadhan;Senin;07:45;Individual;TRUE
+J341;T007;Miss Susi;S140;Dian;Dian Surya Ramadhan;Sabtu;07:45;Individual;TRUE
+J342;T007;Miss Susi;S140;Dian;Dian Surya Ramadhan;Kamis;19:45;Individual;TRUE
+J343;T007;Miss Susi;S141;Fitri;Fitri Kurnia Ibrahim;Jumat;11:45;Kelompok;TRUE
+J344;T007;Miss Susi;S141;Fitri;Fitri Kurnia Ibrahim;Senin;08:30;Individual;TRUE
+J345;T007;Miss Susi;S141;Fitri;Fitri Kurnia Ibrahim;Kamis;11:15;Individual;TRUE
+J346;T007;Miss Susi;S141;Fitri;Fitri Kurnia Ibrahim;Selasa;07:00;Individual;TRUE
+J347;T007;Miss Susi;S142;Wulan;Wulan Al Fauzi;Sabtu;13:30;Individual;TRUE
+J348;T007;Miss Susi;S142;Wulan;Wulan Al Fauzi;Rabu;16:30;Individual;TRUE
+J349;T007;Miss Susi;S143;Galih;Galih Saputri Setiawan;Rabu;19:15;Individual;TRUE
+J350;T007;Miss Susi;S143;Galih;Galih Saputri Setiawan;Jumat;14:15;Individual;TRUE
+J351;T007;Miss Susi;S143;Galih;Galih Saputri Setiawan;Minggu;11:30;Individual;TRUE
+J352;T007;Miss Susi;S143;Galih;Galih Saputri Setiawan;Kamis;13:15;Kelompok;TRUE
+J353;T007;Miss Susi;S144;Reza;Muhammad Reza Santoso;Selasa;10:45;Kelompok;TRUE
+J354;T007;Miss Susi;S144;Reza;Muhammad Reza Santoso;Kamis;16:00;Individual;FALSE
+J355;T007;Miss Susi;S144;Reza;Muhammad Reza Santoso;Minggu;07:00;Kelompok;TRUE
+J356;T007;Miss Susi;S144;Reza;Muhammad Reza Santoso;Senin;16:45;Individual;TRUE
+J357;T007;Miss Susi;S145;Bagas;Bagas Eka Susanto;Senin;18:45;Kelompok;TRUE
+J358;T007;Miss Susi;S145;Bagas;Bagas Eka Susanto;Jumat;17:30;Individual;TRUE
+J359;T007;Miss Susi;S145;Bagas;Bagas Eka Susanto;Minggu;19:15;Individual;TRUE
+J360;T008;Miss Neni;S146;Raihan;Raihan Prabowo;Minggu;19:30;Individual;TRUE
+J361;T008;Miss Neni;S146;Raihan;Raihan Prabowo;Sabtu;15:15;Individual;TRUE
+J362;T008;Miss Neni;S147;Yudi;Yudi Maulana;Selasa;09:00;Kelompok;TRUE
+J363;T008;Miss Neni;S147;Yudi;Yudi Maulana;Sabtu;12:45;Individual;TRUE
+J364;T008;Miss Neni;S147;Yudi;Yudi Maulana;Senin;07:00;Kelompok;TRUE
+J365;T008;Miss Neni;S148;Zaky;Zaky Anggraini;Minggu;12:30;Individual;FALSE
+J366;T008;Miss Neni;S148;Zaky;Zaky Anggraini;Jumat;14:45;Individual;TRUE
+J367;T008;Miss Neni;S148;Zaky;Zaky Anggraini;Sabtu;13:00;Individual;TRUE
+J368;T008;Miss Neni;S148;Zaky;Zaky Anggraini;Rabu;12:00;Kelompok;FALSE
+J369;T008;Miss Neni;S149;Nita;Nita Sholeh;Minggu;13:45;Kelompok;TRUE
+J370;T008;Miss Neni;S149;Nita;Nita Sholeh;Jumat;19:45;Individual;TRUE
+J371;T008;Miss Neni;S149;Nita;Nita Sholeh;Rabu;07:45;Individual;TRUE
+J372;T008;Miss Neni;S149;Nita;Nita Sholeh;Kamis;17:15;Individual;TRUE
+J373;T008;Miss Neni;S150;Lukman;Lukman Rahayu;Kamis;15:00;Individual;TRUE
+J374;T008;Miss Neni;S150;Lukman;Lukman Rahayu;Rabu;11:00;Individual;TRUE
+J375;T008;Miss Neni;S150;Lukman;Lukman Rahayu;Jumat;12:00;Individual;TRUE
+J376;T008;Miss Neni;S151;Fauzan;Fauzan Arifin;Rabu;11:15;Kelompok;TRUE
+J377;T008;Miss Neni;S151;Fauzan;Fauzan Arifin;Selasa;10:45;Individual;TRUE
+J378;T008;Miss Neni;S151;Fauzan;Fauzan Arifin;Jumat;10:30;Individual;TRUE
+J379;T008;Miss Neni;S152;Fikri;Fikri Setiawan;Minggu;12:15;Kelompok;TRUE
+J380;T008;Miss Neni;S152;Fikri;Fikri Setiawan;Jumat;08:45;Individual;TRUE
+J381;T008;Miss Neni;S153;Dimas;M. Dimas Nurdiana;Senin;14:30;Individual;FALSE
+J382;T008;Miss Neni;S153;Dimas;M. Dimas Nurdiana;Kamis;15:30;Individual;TRUE
+J383;T008;Miss Neni;S153;Dimas;M. Dimas Nurdiana;Rabu;09:00;Individual;TRUE
+J384;T008;Miss Neni;S153;Dimas;M. Dimas Nurdiana;Jumat;15:00;Individual;TRUE
+J385;T008;Miss Neni;S154;Lusi;lusi pratama putra;Minggu;18:45;Individual;TRUE
+J386;T008;Miss Neni;S154;Lusi;lusi pratama putra;Selasa;17:15;Individual;TRUE
+J387;T008;Miss Neni;S154;Lusi;lusi pratama putra;Kamis;12:30;Individual;TRUE
+J388;T008;Miss Neni;S154;Lusi;lusi pratama putra;Senin;11:45;Kelompok;TRUE
+J389;T008;Miss Neni;S155;Yani;Yani Utama Tamam;Kamis;10:45;Individual;TRUE
+J390;T008;Miss Neni;S155;Yani;Yani Utama Tamam;Minggu;13:30;Individual;TRUE

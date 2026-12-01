@@ -1,0 +1,156 @@
+﻿siswa_id;nama;nama_panggilan;alamat;jenis_les;lokasi_les;tutor_id;tarif;status
+S001;Keysa Sholeh;Keysa;Jalan Merdeka, RW2, Tegal Glagah;Mapel;Tempat;T001;15000;aktif
+S002;Farel Utami;Farel;Jalan Ahmad Yani, rt 10, Kec. Bulakamba;Mapel;Rumah;T001;20000;Aktif
+S003;Arsya Anggraini;Arsya;jl pemuda - rw 001 - Tegal Glagah, Kec. Bulakamba;Mapel;Rumah;T001;20000;Aktif
+S004;Adrian Tri Mufidah;Adrian;Jl. K. Saleh, rw 5, Tegal Glagah;Calistung;Tempat;T001;15000;Aktif
+S005;Husna Kusuma;Husna;Jl. Raya Tegalglagah - Rt.003 - rw 004, Kec. Bulakamba;Mapel;Rumah;T001;20000;Aktif
+S006;Fahrie Saputra Prasetyo;Fahrie;Jl. merdeka, RW. 005;Calistung;Tempat;T001;15000;Aktif
+S007;Agis Ramadan Maulana;Agis;Jl Merdeka RW4 Desa Tegalglagah;Calistung;Tempat;T001;15000;AKTIF
+S008;Naila Nur Nugroho;Naila;Jl. merdeka, rt 8;Calistung;Rumah;T001;15000;aktif
+S009;Asila Setiawan;Asila;Jalan Merdeka - RT 7 - RW02;Calistung;Rumah;T001;15000;Aktif
+S010;ERNO KURNIA RAHAYU;Erno;jl ahmad yani, RT 008;Calistung;Rumah;T001;15000;Aktif
+S011;Nadif Hamzah;Nadif;Jl. merdeka - rw 002, kec bulakamba;Calistung;Tempat;T001;15000;Aktif
+S012;Gibran Khusna;Gibran;Jln Pemuda - RT 09 - Rw.02 - Tegal Glagah;Calistung;Rumah;T001;15000;aktif
+S013;Danis Lestari;Danis;jl pemuda - Rt.03 - Tegal Glagah;Calistung;Tempat;T001;15000;Aktif
+S014;Yusuf Ramadhan;Yusuf;jl raya tegalglagah, RW3, Tegalglagah, Kec. Bulakamba;Calistung;Rumah;T001;15000;Aktif
+S015;Ibnu Hakim;Ibnu;jl raya tegalglagah, RT 004, rw 002, tegalglagah, Kec. Bulakamba;Mapel;Tempat;T001;15000;AKTIF
+S016;Hafizah Utama Wardani;Hafizah;jl kyai saleh, Rt.02, Rw.01, tegalglagah, Kec. Bulakamba;Calistung;Rumah;T001;15000;AKTIF
+S017;Afifah Saputra;Afifah;Jln. Raya Tegalglagah rt 09 Rw.1, kec bulakamba;Calistung;Rumah;T001;15000;Aktif
+S018;Rama Firmansyah;Rama;Jl Merdeka - Tegalglagah, kec bulakamba;Calistung;Rumah;T001;15000;AKTIF
+S019;Muh. Habel Bachtiar;Habel;Jl. Kyai Saleh - RT005, kec bulakamba;Mapel;Tempat;T001;15000;Aktif
+S020;Azrina Rizki Budiman;Azrina;jl ahmad yani Rt.004;Mapel;Tempat;T001;15000;aktif
+S021;Alfahrezi Wibowo;Alfahrezi;Jln. Raya Tegalglagah Desa Tegalglagah, Kec. Bulakamba;Calistung;Rumah;T001;15000;aktif
+S022;Kia Gunawan;Kia;Jl. Raya Tegalglagah - Rt.9 - RW01 - Desa Tegalglagah;Calistung;Rumah;T001;15000;Aktif
+S023;Nisa Al Prasetyo;Nisa;jl kyai saleh rw 004;Calistung;Rumah;T001;15000;Aktif
+S024;Seryl Cahyo Ghazali;Seryl;Jl. Ahmad Yani RT. 1 Desa Tegalglagah;Mapel;Rumah;T001;20000;Aktif
+S025;Epan Ghazali;Epan;Jl. Ahmad Yani RT04 RW02 tegalglagah, Kec. Bulakamba;Mapel;Rumah;T001;20000;Aktif
+S026;M. Keanu Prabowo;Keanu;jl kyai saleh rt 3 Rw.03 Desa Tegalglagah;Calistung;Rumah;T001;15000;AKTIF
+S027;Bastian Hasanah;Bastian;Jalan Ahmad Yani, RT 1, RW. 2;Calistung;Rumah;T001;15000;Aktif
+S028;Naura Setiawan;Naura;jl ahmad yani, Rw.04, tegalglagah, kec bulakamba;Calistung;Rumah;T001;15000;Aktif
+S029;Nesha Sari;Nesha;Jl Kyai Saleh - rt 6 - Desa Tegalglagah, Kec. Bulakamba;Mapel;Rumah;T001;20000;Aktif
+S030;Fahri Rohman;Fahri;Jln. Raya Tegalglagah Rt.4 RW03, Kec. Bulakamba;Mapel;Rumah;T001;20000;Aktif
+S031;KINAR NUGROHO NURDIANA;Kinar;jl raya tegalglagah RT4 RW002 Desa Tegalglagah;Calistung;Rumah;T001;15000;Aktif
+S032;Moli Saputri;Moli;jl kyai saleh, rt 007, Kec. Bulakamba;Calistung;Tempat;T001;15000;Aktif
+S033;Azril Ramadhan;Azril;Jl. merdeka Rt.009 rw 3 tegalglagah;Calistung;Rumah;T001;15000;Aktif
+S034;Diva Nugroho;Diva;Jalan Merdeka Rt.08 RW 04 Desa Tegalglagah;Calistung;Tempat;T001;15000;Aktif
+S035;Alfa;Alfa;;Mapel;Rumah;T001;20000;Aktif
+S036;Nadhif Hasanah;Nadhif;Jl. Ahmad yani - rt 08 - RW. 05 - tegalglagah, Kec. Bulakamba;Calistung;Tempat;T001;15000;Aktif
+S037;Mohammad Danish Setiawan;Danish;Jl. Pemuda rt 08 tegalglagah, Kec. Bulakamba;Calistung;Rumah;T001;15000;aktif
+S038;Athala Putri Kusuma;Athala;jl kyai saleh - RT010 - RW 05;Mapel;Rumah;T001;20000;Aktif
+S039;Aura Lestari;Aura;Jl. Ahmad yani rt 010 Desa Tegalglagah, Kec. Bulakamba;Mapel;Rumah;T001;20000;Aktif
+S040;Shahia Cahyo Putra;Shahia;Jl. Kyai Saleh RT03 rw 004 Tegal Glagah, kec bulakamba;Calistung;Rumah;T001;15000;Aktif
+S041;Eca Budiman;Eca;Jl Merdeka - RT006;Calistung;Rumah;T001;15000;AKTIF
+S042;Singgang Nurdiana;Singgang;Jl. K. Saleh - Rw.4, kec bulakamba;Mapel;Tempat;T001;15000;Aktif
+S043;Fira Sandy Wibowo;Fira;jl pemuda - rt 009 - RW2 - Tegal Glagah, kec bulakamba;Mapel;Rumah;T001;20000;Aktif
+S044;Ahtar Setia Putri;Ahtar;Jl. merdeka Rt.09;Mapel;Rumah;T001;20000;aktif
+S045;Ega Putri Asyhari;Ega;jl kyai saleh, tegalglagah;Mapel;Rumah;T001;20000;AKTIF
+S046;Nayef Yusuf;Nayef;jl ahmad yani, RT 006, RW. 004;Calistung;Rumah;T001;15000;AKTIF
+S047;Abel Putri Rahayu;Abel;Jln. Raya Tegalglagah - RT. 06;Calistung;Tempat;T001;15000;AKTIF
+S048;Ara Budiman;Ara;Jln Pemuda RT 08 RW5 Tegal Glagah, kec bulakamba;Mapel;Tempat;T001;15000;Aktif
+S049;Aam Khusna;Aam;;Mapel;Tempat;T001;15000;Aktif
+S050;Naira Ramadhan;Naira;Jln Pemuda - Rt.001, Kec. Bulakamba;Calistung;Rumah;T001;15000;Aktif
+S051;Aufa Hidayat Arifin;Aufa;jl raya tegalglagah, Rt.05, Rw.4, Tegal Glagah, kec bulakamba;Mapel;Rumah;T001;20000;AKTIF
+S052;Syahdan Hidayat;Syahdan;Jl. Kyai Saleh - RW 004 - Tegal Glagah;Calistung;Rumah;T001;15000;Aktif
+S053;Naynuff Wijaya;Naynuff;Jl. Pemuda, RT10;Calistung;Tempat;T001;15000;Aktif
+S054;Nurul Citra Susanto;Citra;Jl Kyai Saleh Rw.005, kec bulakamba (depan masjid);Mapel;Rumah;T001;20000;aktif
+S055;Rizal Saputra Ghazali;Rizal;jl kyai saleh, RW 04, Tegalglagah, kec bulakamba;Calistung;Tempat;T001;15000;Aktif
+S056;Yesa Hidayat Maulana;Yesa;Jalan Ahmad Yani - RT 04 - rw 002 - Tegalglagah;Calistung;Rumah;T001;15000;Aktif
+S057;Ardan;Ardan;Tegal Glagah;Mapel;Rumah;T001;20000;Aktif
+S058;Mohammad Kiran Rahayu;Kiran;Jalan Ahmad Yani - rw 4, kec bulakamba;Mapel;Rumah;T001;20000;Aktif
+S059;Mikha Sulistyo;Mikha;Jl Kyai Saleh RT009 Rw.02 Tegalglagah;Calistung;Rumah;T001;15000;Aktif
+S060;hafiz kusuma;Hafiz;Jln. Raya Tegalglagah RT. 002 RW 3 Desa Tegalglagah;Mapel;Rumah;T001;20000;AKTIF
+S061;Azzam Nugroho;Azzam;Jl.Ahmad Yani - RT. 8 - rw 01;Mapel;Tempat;T001;15000;AKTIF
+S062;Alifia Pratama Putri;Alifia;Jalan Ahmad Yani - RT3 - RW 005, Kec. Bulakamba;Calistung;Rumah;T001;15000;AKTIF
+S063;Azka Khusna;Azka;Jalan Merdeka RW 5;Calistung;Rumah;T001;15000;Aktif
+S064;Alesya Fauzi;Alesya;Jl. Ahmad Yani RT. 5 RW 02 Tegal Glagah, kec bulakamba;Mapel;Tempat;T001;15000;Aktif
+S065;Nadira Budiman Ghazali;Nadira;Jl. Ahmad Yani RT 6;Calistung;Rumah;T001;15000;AKTIF
+S066;Alif Setiawan;Alif;Jln. Raya Tegalglagah, Rt.6, Tegal Glagah, kec bulakamba;Calistung;Rumah;T001;15000;aktif
+S067;Zahra Eka Saputra;Zahra;jl ahmad yani - Rw.2;Mapel;Rumah;T001;20000;AKTIF
+S068;Tahfidz Wibowo;Tahfidz;jl ahmad yani rt 05 RW. 5;Calistung;Rumah;T001;15000;Aktif
+S069;Keiran Anggraini;Keiran;Jl. K. Saleh - Rt.01 - rw 005 - Tegal Glagah;Calistung;Rumah;T001;15000;Aktif
+S070;Arfa Zakaria;Arfa;Jl. Ahmad yani rt 06 Tegalglagah;Mapel;Rumah;T001;20000;Aktif
+S071;Elsa Wibowo;Elsa;Jl. Kyai Saleh;Mapel;Rumah;T001;20000;Aktif
+S072;NURUL MIRZA PRABOWO;Mirza;Jl. merdeka, RT5;Calistung;Rumah;T001;15000;aktif
+S073;Sheila Setiawan;Sheila;Jl. merdeka, RT003, rw 4, Desa Tegalglagah, Kec. Bulakamba;Mapel;Rumah;T001;20000;aktif
+S074;Hasna Saputri;Hasna;jl. A.Yani RT. 08 RW004;Calistung;Rumah;T001;15000;Aktif
+S075;Alula Hidayat;Alula;Jl. merdeka, RT05, RW 5, Desa Tegalglagah;Calistung;Rumah;T001;15000;Aktif
+S076;Dera Saputra Wibowo;Dera;Jl. Ahmad Yani, RT05;Mapel;Tempat;T001;15000;aktif
+S077;Zidan Wardani;Zidan;Jl. Raya Tegalglagah RT 02 Tegal Glagah;Mapel;Tempat;T001;15000;Aktif
+S078;Ersya Zakaria;Ersya;Jl. K. Saleh RW005 Tegalglagah;Calistung;Rumah;T001;15000;AKTIF
+S079;Cantik Putri Ghazali;Cantik;Tegalglagah;Calistung;Rumah;T001;15000;AKTIF
+S080;Amira Bachtiar;Amira;jl pemuda - rt 001 - RW 02 - Desa Tegalglagah;Calistung;Rumah;T001;15000;Aktif
+S081;Darel Saputri;Darel;jl. A.Yani - RT002 - RW. 4, kec bulakamba;Mapel;Tempat;T001;15000;Aktif
+S082;Shaka Saputra;Shaka;jl ahmad yani - RW 04, Kec. Bulakamba;Mapel;Tempat;T001;15000;Aktif
+S083;Arhan Pratama Saputri;Arhan;Jln Pemuda, RW5, kec bulakamba;Calistung;Rumah;T001;15000;Aktif
+S084;Resti Mansur;Resti;Jl. Pemuda, RT02, Rw.003;Mapel;Rumah;T001;20000;AKTIF
+S085;Alip Husein;Alip;jl. A.Yani;Calistung;Rumah;T001;15000;Aktif
+S086;Rafi Saputri;Rafi;Jl. Kyai Saleh - RT 9 - rw 5 - Desa Tegalglagah;Calistung;Rumah;T002;15000;Aktif
+S087;Bagas Saputra;Bagas;Jl. Raya Tegalglagah, Kec. Bulakamba;Mapel;Rumah;T002;20000;AKTIF
+S088;Aulia Firmansyah;Aulia;jl. A.Yani - RT. 005 - tegalglagah, kec bulakamba;Calistung;Tempat;T002;15000;Aktif
+S089;Dian Prayoga Lestari;Dian;Jl. Pemuda, RW. 01;Calistung;Tempat;T002;15000;Aktif
+S090;Faiz Jaya Rohman;Faiz;Jalan Ahmad Yani, rt 03, RW003;Calistung;Tempat;T002;15000;AKTIF
+S091;Wulan Anggraini;Wulan;jl. A.Yani rt 03 Rw.005 Tegal Glagah;Mapel;Rumah;T002;20000;aktif
+S092;MAYA FAIQOH;Maya;Jl.Ahmad Yani RT. 008 RW 04 Desa Tegalglagah;Calistung;Rumah;T002;15000;AKTIF
+S093;Aldi Kusuma;Aldi;Jalan Ahmad Yani - RT. 09 - RW 005 - Tegal Glagah, kec bulakamba;Mapel;Rumah;T002;20000;Aktif
+S094;Rio Saputri Rohman;Rio;jl pemuda - RW. 5 - Tegal Glagah, kec bulakamba;Mapel;Rumah;T002;20000;AKTIF
+S095;Vika Rohman;Vika;Jl. Ahmad Yani - Tegal Glagah, Kec. Bulakamba;Calistung;Rumah;T002;15000;Aktif
+S096;FARHAN SAPUTRI ANGGRAINI;Farhan;Jalan Ahmad Yani rt 2 RW01;Mapel;Rumah;T003;20000;Aktif
+S097;Fikri Sandy Gunawan;Fikri;Jalan Merdeka, tegalglagah, kec bulakamba;Mapel;Rumah;T003;20000;aktif
+S098;Muh. Dimas Ibrahim;Dimas;jl raya tegalglagah RT 009 RW. 03 tegalglagah;Mapel;Rumah;T003;20000;AKTIF
+S099;Reza Setia Mansur;Reza;Tegalglagah;Mapel;Rumah;T003;20000;Aktif
+S100;GALIH SANTOSO NUGROHO;Galih;Jl Merdeka, RT9, RW004;Calistung;Rumah;T003;15000;aktif
+S101;Nita Nugroho Wardani;Nita;Jl. Ahmad yani Tegalglagah, kec bulakamba;Mapel;Rumah;T003;20000;aktif
+S102;Lusi Jaya Firmansyah;Lusi;jl. A.Yani, Kec. Bulakamba;Mapel;Rumah;T003;20000;Aktif
+S103;Muhammad Irfan Putra;Irfan;Jl. Kyai Saleh - RT 03 - rw 3 - Tegal Glagah;Calistung;Tempat;T003;15000;Aktif
+S104;Hendra Muhammad Budiman;Hendra;Jl. Pemuda, RT 009;Mapel;Rumah;T003;20000;Aktif
+S105;Yani Rohman;Yani;Jl. Raya Tegalglagah - RT. 4 - Tegalglagah, Kec. Bulakamba;Mapel;Rumah;T003;20000;Aktif
+S106;Fauzan Santoso Hidayat;Fauzan;jl kenangan RT 8 RW05;Mapel;Rumah;T004;50000;AKTIF
+S107;Lukman Kurnia Santoso;Lukman;Slatri;Mapel;Tempat;T004;30000;Aktif
+S108;Mohammad Raihan Saputri;Raihan;Jalan Kenangan - Desa Slatri;Calistung;Rumah;T004;20000;AKTIF
+S109;Novi Budiman;Novi;Jalan Kenangan - Rw.02 - Slatri;Calistung;Tempat;T004;20000;Aktif
+S110;Siti Anggi Mufidah;Anggi;Jl. Kenangan - slatri;Mapel;Tempat;T004;30000;Aktif
+S111;CINDY CAHYO RAMADHAN;Cindy;Jl.Kenangan;Mapel;Rumah;T004;50000;aktif
+S112;Rina Sandy Hakim;Rina;Jl. Kenangan Rt.8 RW02 slatri;Calistung;Rumah;T004;20000;Aktif
+S113;Nurul Saputri;Nurul;Jl. Kenangan - slatri;Calistung;Rumah;T004;25000;AKTIF
+S114;Dafa Tri Santoso;Dafa;Jl.Kenangan Rw.4 Ds. Slatri;Mapel;Rumah;T004;40000;Aktif
+S115;Zaky Asyhari;Zaky;Jl.Kenangan rw 3 Slatri;Mapel;Tempat;T004;30000;AKTIF
+S116;Hafidz Hasanah;Hafidz;Jl Petunjungan - rt 008 - rw 006 - petunjungan;Calistung;Tempat;T005;25000;aktif
+S117;Aziz Ghazali;Aziz;jl petunjungan;Mapel;Rumah;T005;25000;Aktif
+S118;MUHAMMAD ROFIQ GHAZALI;Rofiq;Jl Petunjungan, RT 12, Petunjungan;Calistung;Tempat;T005;25000;AKTIF
+S119;Siti Khusna Ramadhan;Khusna;Jl. Raya Petunjungan Rt.07 rw 5 Petunjungan;Mapel;Tempat;T005;25000;aktif
+S120;Nurul Mufidah Prabowo;Mufidah;Jl Petunjungan - Rt.002 - Ds. Petunjungan;Calistung;Tempat;T005;25000;Aktif
+S121;Faiqoh Hidayat Maulana;Faiqoh;jl petunjungan Rt.12 Ds. Petunjungan;Calistung;Rumah;T005;20000;Aktif
+S122;nurdiana mansur;Nurdiana;Jl Petunjungan, Ds. Petunjungan;Mapel;Rumah;T005;40000;Aktif
+S123;Wardani Cahyo Anggraini;Wardani;Jl. Raya Petunjungan - petunjungan;Mapel;Tempat;T005;25000;AKTIF
+S124;Zaidan Eka Nugroho;Zaidan;Jl Petunjungan;Calistung;Rumah;T005;25000;Aktif
+S125;Fabian Santoso;Fabian;Jl Petunjungan;Calistung;Tempat;T005;25000;Aktif
+S126;Budi Hakim;Budi;Sitanggal;Mapel;Rumah;T006;50000;AKTIF
+S127;Eko Prasetyo;Eko;jl sitanggal - RT006 - rw 6;Calistung;Rumah;T006;25000;Aktif
+S128;Joko Saputri;Joko;jl sitanggal - RT 9 - RW006 - Desa Sitanggal;Mapel;Tempat;T006;30000;Aktif
+S129;Heri Anggraini;Heri;Jl. Raya Sitanggal - RT007;Calistung;Tempat;T006;20000;AKTIF
+S130;ZULFA SETIAWAN;Zulfa;Jl. Raya Sitanggal RW06 sitanggal;Mapel;Rumah;T006;30000;AKTIF
+S131;Nihayah Wijaya;Nihayah;Jl Sitanggal, rt 2, Desa Sitanggal;Mapel;Rumah;T006;40000;Aktif
+S132;Ririn Ismail;Ririn;jl sitanggal Rt.11;Calistung;Rumah;T006;20000;aktif
+S133;DESI SHOLEH;Desi;Jl. Raya Sitanggal - RT10 - Sitanggal;Calistung;Rumah;T006;20000;Aktif
+S134;Slamet Hidayat;Slamet;Jl. Raya Sitanggal - RT006 - sitanggal;Mapel;Rumah;T006;25000;aktif
+S135;Rohman Saputra Putra;Rohman;Jalan Sitanggal, RW6, Desa Sitanggal;Calistung;Rumah;T006;25000;AKTIF
+S136;Firmansyah Dwi Prasetyo;Firmansyah;Jalan Jagalempeni Rt.6 RW4 Desa Jagalempeni;Calistung;Rumah;T007;20000;AKTIF
+S137;Kevin Al Sari;Kevin;Jl. Raya Jagalempeni - RT03;Mapel;Rumah;T007;25000;Aktif
+S138;Siti Aldo Ghazali;Aldo;Jln Jagalempeni, RT11, Jagalempeni;Mapel;Rumah;T007;50000;aktif
+S139;Aulia Saputri Hamzah;Aulia;jl jagalempeni - rt 001 - Ds. Jagalempeni;Calistung;Tempat;T007;25000;Aktif
+S140;Dian Surya Ramadhan;Dian;Jalan Jagalempeni rt 3 Rw.002;Calistung;Rumah;T007;20000;Aktif
+S141;Fitri Kurnia Ibrahim;Fitri;Jl. Raya Jagalempeni, RW 04, Ds. Jagalempeni;Mapel;Tempat;T007;50000;aktif
+S142;Wulan Al Fauzi;Wulan;Jl. Raya Jagalempeni, RW 05, Jagalempeni;Calistung;Rumah;T007;25000;aktif
+S143;Galih Saputri Setiawan;Galih;Jln Jagalempeni - rt 5 - RW 06;Calistung;Rumah;T007;20000;Aktif
+S144;Muhammad Reza Santoso;Reza;Jln Jagalempeni RT 004 RW 06 jagalempeni;Mapel;Tempat;T007;25000;Aktif
+S145;Bagas Eka Susanto;Bagas;Jl. Raya Jagalempeni RT 003;Calistung;Rumah;T007;25000;aktif
+S146;Raihan Prabowo;Raihan;Jalan Karangsari - rt 002 - karangsari;Mapel;Rumah;T008;25000;AKTIF
+S147;Yudi Maulana;Yudi;Jl. Raya Karangsari - RT 12 - Karangsari;Calistung;Rumah;T008;25000;aktif
+S148;Zaky Anggraini;Zaky;Jl. Karangsari - Desa Karangsari;Mapel;Rumah;T008;50000;Aktif
+S149;Nita Sholeh;Nita;jl karangsari - Rw.3;Calistung;Rumah;T008;25000;aktif
+S150;Lukman Rahayu;Lukman;jl karangsari rw 005 karangsari;Mapel;Tempat;T008;30000;AKTIF
+S151;Fauzan Arifin;Fauzan;Jalan Karangsari RW 04 Karangsari;Mapel;Tempat;T008;30000;AKTIF
+S152;Fikri Setiawan;Fikri;Jl. Karangsari, RW 1;Mapel;Rumah;T008;30000;Aktif
+S153;M. Dimas Nurdiana;Dimas;Jalan Karangsari, Karangsari;Calistung;Rumah;T008;20000;Aktif
+S154;lusi pratama putra;Lusi;Jalan Karangsari rt 8;Mapel;Rumah;T008;30000;Aktif
+S155;Yani Utama Tamam;Yani;Jalan Karangsari, RW 002, Ds. Karangsari;Calistung;Rumah;T008;20000;aktif
