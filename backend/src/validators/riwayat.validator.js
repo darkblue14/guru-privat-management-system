@@ -1,0 +1,3 @@
+const Joi = require('joi');
+exports.query = Joi.object({ page:Joi.number().integer().min(1).default(1), limit:Joi.number().integer().min(1).max(100).default(20), mulai:Joi.string().pattern(/^\d{4}-\d{2}-\d{2}$/).optional(), selesai:Joi.string().pattern(/^\d{4}-\d{2}-\d{2}$/).optional(), periode:Joi.string().valid('Bulanan','Harian').optional(), tutor_id:Joi.string().optional(), jenis_les:Joi.string().valid('Calistung','Mapel').optional(), status:Joi.string().valid('Hadir','Izin','Libur').optional(), metode:Joi.string().valid('Transfer','Cash').optional(), search:Joi.string().allow('').optional() });
+exports.exportQuery = exports.query.keys({ type:Joi.string().valid('sesi','pembayaran').required() });

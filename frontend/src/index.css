@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #0f172a; font-synthesis: none; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: #f8fafc;
+  background-image:
+    radial-gradient(ellipse at 8% 0%, rgba(147, 197, 253, 0.28), transparent 34rem),
+    radial-gradient(ellipse at 94% 12%, rgba(196, 181, 253, 0.2), transparent 30rem),
+    linear-gradient(145deg, #f8fbff 0%, #f8f7ff 52%, #f8fafc 100%);
+  background-attachment: fixed;
+}
+button, input, select { font: inherit; }
+
+@layer components {
+  .glass-surface {
+    @apply border border-white/80 bg-white/75 shadow-[0_8px_30px_rgba(30,41,59,0.06)] backdrop-blur-xl;
+  }
+}

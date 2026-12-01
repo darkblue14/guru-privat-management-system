@@ -1,0 +1,114 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Tutor {
+  tutor_id   String   @id @db.VarChar(20)
+  nama       String   @db.VarChar(120)
+  wilayah    String   @db.VarChar(150)
+  no_hp      String?  @db.VarChar(30)
+  status     String   @default("Aktif") @db.VarChar(20)
+  created_at DateTime @default(now())
+  siswa      Siswa[]
+  jadwal     Jadwal[]
+  sesi       Sesi[]
+  @@map("tutor")
+}
+
+model Siswa {
+  siswa_id    String   @id @db.VarChar(20)
+  nama        String   @db.VarChar(150)
+  alamat      String   @db.VarChar(255)
+  jenis_les   String   @db.VarChar(30)
+  lokasi_les  String   @db.VarChar(30)
+  tutor_id    String   @db.VarChar(20)
+  tarif       Int
+  status      String   @default("Aktif") @db.VarChar(20)
+  created_at  DateTime @default(now())
+  tutor       Tutor    @relation(fields: [tutor_id], references: [tutor_id])
+  jadwal      Jadwal[]
+  sesi        Sesi[]
+  pembayaran  Pembayaran[]
+  @@map("siswa")
+}
+
+model Tarif {
+  tarif_id      String @id @db.VarChar(20)
+  jenis_les     String @db.VarChar(30)
+  lokasi_les    String @db.VarChar(30)
+  area          String @db.VarChar(50)
+  harga_min     Int
+  harga_max     Int
+  durasi_menit  String @db.VarChar(30)
+  @@map("tarif")
+}
+
+model Jadwal {
+  jadwal_id  String  @id @db.VarChar(20)
+  siswa_id   String  @db.VarChar(20)
+  tutor_id   String  @db.VarChar(20)
+  hari       String  @db.VarChar(20)
+  jam_mulai  String  @db.VarChar(10)
+  tipe_sesi  String  @default("Individual") @db.VarChar(30)
+  aktif      Boolean @default(true)
+  siswa      Siswa   @relation(fields: [siswa_id], references: [siswa_id])
+  tutor      Tutor   @relation(fields: [tutor_id], references: [tutor_id])
+  sesi       Sesi[]
+  @@map("jadwal")
+}
+
+model Sesi {
+  sesi_id       String   @id @db.VarChar(20)
+  jadwal_id     String?  @db.VarChar(20)
+  siswa_id      String   @db.VarChar(20)
+  tutor_id      String   @db.VarChar(20)
+  tanggal       DateTime @db.Date
+  status        String   @db.VarChar(20)
+  tarif_dipakai Int
+  catatan       String?  @db.Text
+  created_at    DateTime @default(now())
+  jadwal        Jadwal?  @relation(fields: [jadwal_id], references: [jadwal_id])
+  siswa         Siswa    @relation(fields: [siswa_id], references: [siswa_id])
+  tutor         Tutor    @relation(fields: [tutor_id], references: [tutor_id])
+  @@index([tanggal])
+  @@index([tutor_id, tanggal])
+  @@map("sesi")
+}
+
+model Pembayaran {
+  bayar_id      String   @id @db.VarChar(20)
+  siswa_id      String   @db.VarChar(20)
+  periode       String   @db.VarChar(20)
+  nominal       Int
+  tanggal_bayar DateTime @db.Date
+  metode        String   @db.VarChar(20)
+  dicatat_oleh  String   @db.VarChar(30)
+  catatan       String?  @db.Text
+  created_at    DateTime @default(now())
+  siswa         Siswa    @relation(fields: [siswa_id], references: [siswa_id])
+  @@index([tanggal_bayar])
+  @@index([siswa_id, tanggal_bayar])
+  @@map("pembayaran")
+}
+
+model AiSummaryHistory {
+  id                String   @id @default(uuid())
+  periode_bulan     String   @db.VarChar(7)
+  filter_tutor_id   String?  @db.VarChar(20)
+  total_pemasukan   Int
+  sesi_hadir        Int
+  murid_aktif       Int      @default(0)
+  top_kategori      String?  @db.VarChar(50)
+  tagihan_pending   Int      @default(0)
+  summary_text      String   @db.Text
+  provider_status   String   @db.VarChar(20)
+  data_fingerprint  String   @db.VarChar(100)
+  created_at        DateTime @default(now())
+  @@index([periode_bulan, created_at(sort: Desc)])
+  @@map("ai_summary_history")
+}
