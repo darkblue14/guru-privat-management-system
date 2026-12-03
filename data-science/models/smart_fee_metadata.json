@@ -1,0 +1,16 @@
+{
+  "model_name": "Random Forest",
+  "scenario": "A. Baseline (3 Fitur)",
+  "metrics": {
+    "mae_rp": 1347.0,
+    "rmse_rp": 3113.0,
+    "r2_score": 0.8176
+  },
+  "features_used": [
+    "jenis_les",
+    "lokasi_les",
+    "area"
+  ],
+  "target": "tarif",
+  "prd_api_alignment_note": "Kontrak API PRD POST /predict-fee mengirim (jenis_les, lokasi_les, wilayah, durasi_menit, jarak_km). Tim AE perlu memetakan wilayah -> (area, desa), durasi_menit -> durasi_mid_menit, dan mempertimbangkan penyesuaian rule-based untuk jarak_km jika di luar Tegalglagah."
+}

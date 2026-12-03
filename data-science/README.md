@@ -24,12 +24,13 @@ data-science/
 ├── requirements.txt              # Dependensi Python
 ├── data/
 │   ├── raw/                      # 7 file CSV mentah (dirty data, delimiter ';')
-│   └── cleaned/                  # 9 file CSV bersih siap olah & seeding database
+│   └── cleaned/                  # 9 file CSV bersih + train/test split Smart Fee Estimator
+├── models/                       # Artefak model ML hasil ekspor notebook modeling (.joblib & metadata)
 ├── notebooks/
 │   ├── 01_data_wrangling.ipynb   # Proses Gathering, Assessing, Cleaning, & Deteksi Anomali
-│   └── 02_eda.ipynb              # Exploratory Data Analysis (6 pertanyaan bisnis + visualisasi)
+│   ├── 02_eda.ipynb              # Exploratory Data Analysis (6 pertanyaan bisnis + visualisasi)
+│   └── 3_data_prep_and_modeling.ipynb # Data Prep Anti-Leakage, Feature Engineering & Modeling Smart Fee
 └── scripts/
-    ├── generate_data.py          # Generator data sintetis realistis + dirty simulation
     ├── verify_data.py            # Verifikasi kualitas & distribusi dataset mentah
     └── wrangling_pipeline.py     # Pipeline pembersihan data versi script Python
 ```
@@ -56,6 +57,16 @@ Temuan kualitas data (*dirty data*) pada `data/raw/` yang berhasil dibersihkan:
 | **4. Hari & Jam Tersibuk** | Hari tersibuk **Jumat (712 sesi Hadir)**, tersepi **Minggu (471 sesi)**. Slot waktu terpadat adalah **Pagi (< 12:00)** dengan **1.631 sesi Hadir**. |
 | **5. Tutor & Wilayah** | **Miss Nellam (`T001`)** berkontribusi terbesar (**Rp 32.290.000**, 85 siswa). Namun secara total wilayah, **Area Luar (Rp 48.150.000)** melampaui **Tegalglagah (Rp 43.500.000)** karena tarif area luar lebih tinggi per sesi. |
 | **6. Segmen Layanan & Tarif** | Segmen **Mapel – Rumah** terbesar (**Rp 33.775.000** dari 50 siswa). Layanan **Rumah** menyumbang **67,7%** pemasukan; variabel `area`, `jenis_les`, dan `lokasi_les` menjadi fitur utama penentu tarif untuk *Smart Fee Estimator*. |
+
+---
+
+## 🤖 Ringkasan Modeling Smart Fee Estimator (`3_data_prep_and_modeling.ipynb`)
+
+- **Anti Data Leakage:** Split `80%` Train / `20%` Test dengan stratifikasi `area + jenis_les` dilakukan **sebelum** encoding dan scaling.
+- **Perbandingan Model:** Membandingkan `LinearRegression` vs `RandomForestRegressor` pada skenario Baseline (3 fitur: `jenis_les`, `lokasi_les`, `area`) dan skenario + Feature Engineering (7 fitur: menambah `desa`, `durasi_mid_menit`, `jumlah_sesi_mingguan`, `is_luar_mapel_rumah`).
+- **Output untuk Tim AI Engineer:**
+  - Dataset split `data/cleaned/train_smart_fee.csv` & `data/cleaned/test_smart_fee.csv`.
+  - Artefak model terbaik `models/smart_fee_estimator.joblib` beserta metadata fitur (`models/smart_fee_metadata.json`).
 
 ---
 
