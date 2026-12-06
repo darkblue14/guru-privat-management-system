@@ -209,6 +209,7 @@ http://localhost:5173
 | `DATABASE_URL` | Connection string PostgreSQL |
 | `FRONTEND_ORIGIN` | Origin frontend yang diizinkan untuk CORS |
 | `AE_API_BASE_URL` | URL dasar layanan AI FastAPI milik Tim AI Engineer |
+| `AI_API_SECRET` | Kunci server-to-server untuk header `X-API-Key` ke layanan AI; simpan hanya di backend |
 | `AI_MOCK_MODE` | Mengaktifkan respons AI tiruan selama pengembangan |
 
 ### Frontend

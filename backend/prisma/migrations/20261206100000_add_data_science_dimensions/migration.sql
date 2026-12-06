@@ -1,0 +1,15 @@
+ALTER TABLE "tutor"
+ADD COLUMN "area" VARCHAR(50),
+ADD COLUMN "desa" VARCHAR(100);
+
+ALTER TABLE "siswa"
+ALTER COLUMN "alamat" DROP NOT NULL,
+ADD COLUMN "area" VARCHAR(50),
+ADD COLUMN "desa" VARCHAR(100);
+
+ALTER TABLE "jadwal"
+ADD COLUMN "slot_waktu" VARCHAR(20);
+
+ALTER TABLE "pembayaran"
+ADD COLUMN "metode_kategori" VARCHAR(20),
+ADD COLUMN "channel_bayar" VARCHAR(30);
