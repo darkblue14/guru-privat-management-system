@@ -27,9 +27,23 @@ export function AuthProvider({ children }) {
     user,
     loading,
     login: async (email, password) => {
-      const response = await axiosClient.post('/auth/login', { email, password });
-      setUser(response.data.data.user);
-      return response.data.data.user;
+      await axiosClient.post('/auth/login', { email, password });
+      let response;
+      try {
+        response = await axiosClient.get('/auth/me');
+      } catch (error) {
+        if (error?.code === 'UNAUTHORIZED') {
+          throw new Error('Login diterima, tetapi sesi tidak terbaca. Periksa cookie sesi dan AUTH_TOKEN_SECRET pada backend.');
+        }
+        throw error;
+      }
+
+      const authenticatedUser = response.data?.data?.user;
+      if (!authenticatedUser) {
+        throw new Error('Server tidak mengembalikan sesi login yang valid.');
+      }
+      setUser(authenticatedUser);
+      return authenticatedUser;
     },
     registerTutor: async (inviteCode, email, password) => {
       const response = await axiosClient.post('/auth/register/tutor', {
