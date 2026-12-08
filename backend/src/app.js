@@ -8,7 +8,7 @@ const notFound = require('./middlewares/notFoundHandler');
 const errorHandler = require('./middlewares/errorHandler');
 const app = express();
 app.use(helmet());
-app.use(cors({ origin: env.frontendOrigins }));
+app.use(cors({ origin: env.frontendOrigins, credentials: true }));
 app.use(express.json({ limit: '1mb' }));
 app.use(morgan('dev'));
 app.use('/api/v1', routes);

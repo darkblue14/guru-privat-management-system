@@ -207,7 +207,9 @@ http://localhost:5173
 | `PORT` | Port yang digunakan oleh backend server |
 | `NODE_ENV` | Lingkungan aplikasi |
 | `DATABASE_URL` | Connection string PostgreSQL |
+| `DIRECT_URL` | Connection URL for Prisma migrations; use a direct or session-pooler URL, not transaction pooler |
 | `FRONTEND_ORIGIN` | Origin frontend yang diizinkan untuk CORS |
+| `AUTH_TOKEN_SECRET` | Secret acak minimal 32 byte untuk menandatangani sesi login; simpan hanya di backend |
 | `AE_API_BASE_URL` | URL dasar layanan AI FastAPI milik Tim AI Engineer |
 | `AI_API_SECRET` | Kunci server-to-server untuk header `X-API-Key` ke layanan AI; simpan hanya di backend |
 | `AI_MOCK_MODE` | Mengaktifkan respons AI tiruan selama pengembangan |
@@ -220,6 +222,21 @@ http://localhost:5173
 
 **Penting:** Jangan pernah mengunggah file `.env`, kredensial database, API key, atau informasi rahasia lainnya ke GitHub. Hanya unggah file `.env.example` yang berisi nilai placeholder.
 
+## Akun Admin dan Tutor
+
+Aplikasi tidak menyediakan pendaftaran admin publik. Admin dibuat oleh pemilik aplikasi. Tutor dapat mendaftar menggunakan kode undangan sekali pakai yang dibuat untuk data tutor aktif yang sudah ada:
+
+1. Pastikan `DATABASE_URL` dan `DIRECT_URL` menunjuk ke database PostgreSQL yang benar. Jangan membagikan connection string atau password database.
+2. Dari folder `backend`, jalankan `npx prisma migrate deploy` untuk membuat tabel akun dan undangan. Jalankan `npx prisma generate` setelah perubahan schema.
+3. Buat secret sesi untuk `AUTH_TOKEN_SECRET` dengan `node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"`. Simpan hanya di environment backend lokal dan hosting.
+4. Buat akun admin dari folder `backend` dengan `npm run auth:create-admin`, lalu ikuti prompt terminal.
+5. Untuk tutor, pastikan admin sudah membuat data master tutor dengan status **Aktif**. Dari folder `backend`, buat kode undangan dengan `npm run auth:create-tutor-invite -- ID_TUTOR`, ganti `ID_TUTOR` dengan ID tutor pada data master.
+6. Sampaikan kode undangan tersebut secara langsung kepada tutor melalui kanal pribadi. Kode hanya berlaku sekali dan kedaluwarsa setelah 7 hari. Membuat kode baru untuk tutor yang sama membatalkan kode sebelumnya.
+7. Tutor membuka `/register/tutor`, mengisi kode undangan, email, dan password minimal 12 karakter. Setelah pendaftaran berhasil, tutor masuk dari halaman `/login`.
+8. Pada hosting, terapkan migrasi database sebelum deploy backend. Atur `AUTH_TOKEN_SECRET`, `DATABASE_URL`, `DIRECT_URL`, dan `FRONTEND_ORIGIN` pada environment backend; deploy backend lalu frontend. Pastikan `VITE_API_BASE_URL` mengarah ke backend API.
+
+Login admin dan tutor menggunakan halaman yang sama. Role membatasi akses: admin dapat membuka seluruh panel operasional; tutor hanya mendapat halaman jadwal dan pencatatan absensi miliknya. API memeriksa role dan kepemilikan jadwal di backend. Sesi memakai cookie `HttpOnly` dan berakhir setelah 8 jam.
+
 ## Gambaran Umum API
 
 Seluruh endpoint backend menggunakan prefix `/api/v1`.
@@ -230,6 +247,8 @@ Seluruh endpoint backend menggunakan prefix `/api/v1`.
 | Dashboard | `GET /api/v1/dashboard/summary` |
 | Notifikasi Dashboard | `GET /api/v1/dashboard/alerts` |
 | Kehadiran | `/api/v1/absensi/*` |
+| Tutor | `GET /api/v1/tutor/schedules`, `GET/POST /api/v1/tutor/attendance` |
+| Pendaftaran Tutor | `POST /api/v1/auth/register/tutor` |
 | Pembayaran | `/api/v1/pembayaran/*` |
 | Riwayat | `/api/v1/riwayat/*` |
 | Data Master | `/api/v1/master/*` |
@@ -289,7 +308,6 @@ Sebelum melakukan deployment, pastikan migrasi database production sudah diterap
 - [x] Repository GitHub dan dokumentasi proyek telah disiapkan.
 - [x] Deployment frontend ke production.
 - [x] Deployment backend ke production.
-- [ ] Integrasi langsung dengan AI microservice.
 - [ ] Pengujian integrasi akhir dan UAT (*User Acceptance Testing*).
 
 ## Kontributor

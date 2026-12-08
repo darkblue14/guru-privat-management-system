@@ -71,6 +71,7 @@ async function saveOne(tx, item, generateSesiId = createIdGenerator('sesi', tx))
     ? tx.sesi.update({ where: { sesi_id: existing.sesi_id }, data })
     : tx.sesi.create({ data: { sesi_id: await generateSesiId(), ...data } });
 }
+exports.saveOne = saveOne;
 
 exports.save = async (payload) => {
   const items = Array.isArray(payload) ? payload : [payload];
