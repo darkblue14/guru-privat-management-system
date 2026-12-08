@@ -288,7 +288,8 @@ Arsitektur deployment yang direncanakan menggunakan layanan dengan paket gratis 
 - Root Directory: `frontend`
 - Build Command: `npm run build`
 - Output Directory: `dist`
-- Environment Variable: `VITE_API_BASE_URL`
+- Local development may set `VITE_API_BASE_URL` to the local backend URL. Production uses the same-origin `/api/v1` path.
+- `frontend/vercel.json` rewrites `/api/v1/*` to the backend deployment. Update its destination if the backend domain changes.
 
 **Backend**
 
