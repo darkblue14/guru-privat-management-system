@@ -1,22 +1,36 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
 :root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #0f172a; font-synthesis: none; }
 * { box-sizing: border-box; }
-body {
-  margin: 0;
-  min-width: 320px;
-  background-color: #f8fafc;
-  background-image:
-    radial-gradient(ellipse at 8% 0%, rgba(147, 197, 253, 0.28), transparent 34rem),
-    radial-gradient(ellipse at 94% 12%, rgba(196, 181, 253, 0.2), transparent 30rem),
-    linear-gradient(145deg, #f8fbff 0%, #f8f7ff 52%, #f8fafc 100%);
-  background-attachment: fixed;
+body { margin: 0; min-width: 320px; background-color: #f1f5f9; }
+button, input, select, textarea { font: inherit; }
+
+/* Kolom input selalu terlihat: latar putih solid + border jelas (berlaku juga untuk input inline) */
+input:not([type='checkbox']):not([type='radio']):not([type='range']),
+select,
+textarea {
+  background-color: #ffffff;
+  border: 1px solid #94a3b8;
+  color: #0f172a;
 }
-button, input, select { font: inherit; }
+input::placeholder, textarea::placeholder { color: #64748b; }
+input:focus, select:focus, textarea:focus { border-color: #1e40af; outline: none; box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.18); }
+input:disabled, select:disabled, textarea:disabled { background-color: #e2e8f0; color: #64748b; }
 
 @layer components {
-  .glass-surface {
-    @apply border border-white/80 bg-white/75 shadow-[0_8px_30px_rgba(30,41,59,0.06)] backdrop-blur-xl;
-  }
+  /* Kartu solid tanpa blur agar ringan di HP */
+  .glass-surface { @apply border border-slate-200 bg-white shadow-sm; }
+  .skeleton { @apply animate-pulse rounded-lg bg-slate-200; }
+}
+
+/* Cegah zoom otomatis iOS saat fokus input & cegah scroll horizontal di HP */
+@media (max-width: 640px) {
+  input, select, textarea { font-size: 16px !important; }
+}
+html, body { overflow-x: hidden; -webkit-text-size-adjust: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }

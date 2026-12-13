@@ -265,22 +265,22 @@ export default function MasterPage() {
     const tone = tutorTone(row.tutor_id);
     const active = row.status === 'Aktif';
     return (
-      <article key={row.tutor_id} className={`min-w-0 rounded-2xl border p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md ${tone.card}`}>
+      <article key={row.tutor_id} className={`min-w-0 rounded-2xl border p-4 shadow-sm transition hover:shadow-md ${tone.card}`}>
         <div className="mb-4 flex items-start justify-between gap-3">
           <div className="flex min-w-0 items-center gap-3">
             <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl ${tone.icon}`}><Users size={20} /></span>
             <div className="min-w-0">
-              <p className="truncate text-xs font-medium text-slate-500">{row.tutor_id}</p>
+              <p className="truncate text-xs font-medium text-slate-600">{row.tutor_id}</p>
               <h3 className="truncate font-bold text-slate-900">{row.nama}</h3>
             </div>
           </div>
           <StatusBadge active={active} />
         </div>
         <dl className="mb-4 grid min-w-0 grid-cols-1 gap-x-3 gap-y-2 text-sm sm:grid-cols-2">
-          <div className="min-w-0"><dt className="text-xs text-slate-500">Wilayah</dt><dd className="break-words font-medium text-slate-800">{row.wilayah || '-'}</dd></div>
-          <div className="min-w-0"><dt className="text-xs text-slate-500">Area</dt><dd className="break-words font-medium text-slate-800">{row.area || '-'}</dd></div>
-          <div className="min-w-0"><dt className="text-xs text-slate-500">Desa</dt><dd className="break-words font-medium text-slate-800">{row.desa || '-'}</dd></div>
-          <div className="min-w-0"><dt className="text-xs text-slate-500">Nomor HP</dt><dd className="break-all font-medium text-slate-800">{row.no_hp || '-'}</dd></div>
+          <div className="min-w-0"><dt className="text-xs text-slate-600">Wilayah</dt><dd className="break-words font-medium text-slate-800">{row.wilayah || '-'}</dd></div>
+          <div className="min-w-0"><dt className="text-xs text-slate-600">Area</dt><dd className="break-words font-medium text-slate-800">{row.area || '-'}</dd></div>
+          <div className="min-w-0"><dt className="text-xs text-slate-600">Desa</dt><dd className="break-words font-medium text-slate-800">{row.desa || '-'}</dd></div>
+          <div className="min-w-0"><dt className="text-xs text-slate-600">Nomor HP</dt><dd className="break-all font-medium text-slate-800">{row.no_hp || '-'}</dd></div>
         </dl>
         {renderCardActions(row, active)}
       </article>
@@ -291,23 +291,23 @@ export default function MasterPage() {
     const tone = tutorTone(row.tutor_id);
     const active = Boolean(row.aktif);
     return (
-      <article key={row.jadwal_id} className={`min-w-0 rounded-2xl border p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md ${tone.card}`}>
+      <article key={row.jadwal_id} className={`min-w-0 rounded-2xl border p-4 shadow-sm transition hover:shadow-md ${tone.card}`}>
         <div className="mb-4 flex items-start justify-between gap-3">
           <div className="flex min-w-0 items-center gap-3">
             <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl ${tone.icon}`}><CalendarDays size={20} /></span>
             <div className="min-w-0">
-              <p className="truncate text-xs font-medium text-slate-500">{row.jadwal_id}</p>
+              <p className="truncate text-xs font-medium text-slate-600">{row.jadwal_id}</p>
               <h3 className="truncate font-bold text-slate-900">{row.siswa?.nama || row.siswa_id}</h3>
             </div>
           </div>
           <StatusBadge active={active} />
         </div>
         <dl className="mb-4 grid min-w-0 grid-cols-1 gap-x-3 gap-y-2 text-sm sm:grid-cols-2">
-          <div className="min-w-0"><dt className="text-xs text-slate-500">Tutor</dt><dd className="break-words font-medium text-slate-800">{row.tutor?.nama || row.tutor_id}</dd></div>
-          <div className="min-w-0"><dt className="text-xs text-slate-500">Hari</dt><dd className="break-words font-medium text-slate-800">{row.hari || '-'}</dd></div>
-          <div className="min-w-0"><dt className="text-xs text-slate-500">Jam Mulai</dt><dd className="break-words font-medium text-slate-800">{row.jam_mulai || '-'}</dd></div>
-          <div className="min-w-0"><dt className="text-xs text-slate-500">Slot Waktu</dt><dd className="break-words font-medium text-slate-800">{row.slot_waktu || '-'}</dd></div>
-          <div className="min-w-0"><dt className="text-xs text-slate-500">Tipe Sesi</dt><dd className="break-words font-medium text-slate-800">{row.tipe_sesi || '-'}</dd></div>
+          <div className="min-w-0"><dt className="text-xs text-slate-600">Tutor</dt><dd className="break-words font-medium text-slate-800">{row.tutor?.nama || row.tutor_id}</dd></div>
+          <div className="min-w-0"><dt className="text-xs text-slate-600">Hari</dt><dd className="break-words font-medium text-slate-800">{row.hari || '-'}</dd></div>
+          <div className="min-w-0"><dt className="text-xs text-slate-600">Jam Mulai</dt><dd className="break-words font-medium text-slate-800">{row.jam_mulai || '-'}</dd></div>
+          <div className="min-w-0"><dt className="text-xs text-slate-600">Slot Waktu</dt><dd className="break-words font-medium text-slate-800">{row.slot_waktu || '-'}</dd></div>
+          <div className="min-w-0"><dt className="text-xs text-slate-600">Tipe Sesi</dt><dd className="break-words font-medium text-slate-800">{row.tipe_sesi || '-'}</dd></div>
         </dl>
         {renderCardActions(row, active)}
       </article>
@@ -327,7 +327,7 @@ export default function MasterPage() {
       <Panel>
         <div className="flex flex-col gap-3 sm:flex-row">
           <div className="relative flex-1">
-            <Search size={16} className="absolute left-3 top-3 text-slate-400" />
+            <Search size={16} className="absolute left-3 top-3 text-slate-500" />
             <input
               className={`${inputClass} pl-9`}
               value={search}
@@ -343,10 +343,10 @@ export default function MasterPage() {
       <Panel className="mt-4 !p-0">
         <div className="border-b border-slate-100 px-5 py-4">
           <b className="text-sm">Daftar {config.title}</b>
-          <p className="mt-1 text-xs text-slate-500">{meta.total || rows.length} data</p>
+          <p className="mt-1 text-xs text-slate-600">{meta.total || rows.length} data</p>
         </div>
         {loading ? (
-          <div className="p-10 text-center text-sm text-slate-400">Memuat data...</div>
+          <div className="p-10 text-center text-sm text-slate-500">Memuat data...</div>
         ) : !rows.length ? (
           <div className="p-4"><Empty /></div>
         ) : showCards ? (
@@ -354,9 +354,31 @@ export default function MasterPage() {
             {kind === 'tutor' ? rows.map(renderTutorCard) : rows.map(renderScheduleCard)}
           </div>
         ) : (
-          <div className="overflow-x-auto">
+          <>
+          <div className="space-y-2 p-3 md:hidden">
+            {rows.map((row, index) => (
+              <article key={row[`${kind}_id`] || index} className="rounded-xl border border-slate-200 p-3">
+                <div className="mb-2 flex items-start justify-between gap-2">
+                  <h3 className="min-w-0 break-words font-bold text-slate-900">{row.nama || row.tarif_id || row.siswa_id}</h3>
+                  {row.status && <StatusBadge active={row.status === 'Aktif'} />}
+                </div>
+                <dl className="mb-3 grid grid-cols-2 gap-x-3 gap-y-2 text-sm">
+                  {columns.filter((column) => !['nama', 'status'].includes(column)).map((column) => (
+                    <div key={column} className="min-w-0"><dt className="text-xs capitalize text-slate-600">{column.replaceAll('_', ' ')}</dt><dd className="break-words font-medium text-slate-800">{cell(row, column)}</dd></div>
+                  ))}
+                </dl>
+                <div className="flex gap-2 border-t border-slate-200 pt-3">
+                  <button type="button" onClick={() => openEdit(row)} className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-blue-200 px-3 text-sm font-semibold text-blue-800"><Edit2 size={15} /> Edit</button>
+                  {kind === 'tarif'
+                    ? <button type="button" onClick={() => deleteTarif(row)} className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-rose-200 bg-rose-50 px-3 text-sm font-semibold text-rose-800"><Trash2 size={15} /> Hapus</button>
+                    : <button type="button" onClick={() => deactivate(row)} className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-rose-200 bg-rose-50 px-3 text-sm font-semibold text-rose-800"><Power size={15} /> Nonaktifkan</button>}
+                </div>
+              </article>
+            ))}
+          </div>
+          <div className="hidden overflow-x-auto md:block">
             <table className="w-full text-left text-sm">
-              <thead className="bg-slate-50 text-xs text-slate-500">
+              <thead className="bg-slate-50 text-xs text-slate-600">
                 <tr>
                   {columns.map((column) => <th key={column} className="whitespace-nowrap px-4 py-3 font-semibold">{column.replaceAll('_', ' ')}</th>)}
                   <th className="px-4 py-3">Aksi</th>
@@ -388,10 +410,11 @@ export default function MasterPage() {
               </tbody>
             </table>
           </div>
+          </>
         )}
         <div className="flex justify-end gap-2 border-t border-slate-100 p-3">
           <Button variant="secondary" disabled={page <= 1} onClick={() => setPage(page - 1)}>Sebelumnya</Button>
-          <span className="self-center px-2 text-xs text-slate-500">Halaman {page}</span>
+          <span className="self-center px-2 text-xs text-slate-600">Halaman {page}</span>
           <Button variant="secondary" disabled={rows.length < 20} onClick={() => setPage(page + 1)}>Berikutnya</Button>
         </div>
       </Panel>
@@ -401,7 +424,7 @@ export default function MasterPage() {
           <form onSubmit={submit} className="my-6 w-full max-w-xl rounded-2xl bg-white p-5 shadow-xl">
             <div className="mb-4 flex items-center justify-between">
               <h2 className="font-bold">{editing ? 'Edit' : 'Tambah'} {config.title}</h2>
-              <button type="button" onClick={() => setModal(false)} className="text-slate-400">✕</button>
+              <button type="button" onClick={() => setModal(false)} className="text-slate-500">✕</button>
             </div>
             {error && <div className="mb-4"><Notice type="error">{error}</Notice></div>}
             <div className="grid gap-3 sm:grid-cols-2">{config.fields.map(renderField)}</div>

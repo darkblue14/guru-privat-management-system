@@ -85,7 +85,7 @@ export default function AiSummaryCard({ month, tutorId = '', tutorName = '', sum
   return (
     <>
       <Panel
-        className="mb-4 border-blue-200 bg-gradient-to-br from-blue-50 to-white"
+        className="mb-4 border-blue-200 bg-blue-50"
         title={<span className="flex items-center gap-2"><span className="grid h-8 w-8 place-items-center rounded-lg bg-blue-800 text-white"><Bot size={17} /></span>Ringkasan Bisnis AI</span>}
         subtitle={`${formatPeriod(period)} • ${currentTutor}`}
         action={<span className="rounded-full bg-blue-100 px-2.5 py-1 text-[11px] font-semibold text-blue-800">Ringkasan Bulanan</span>}
@@ -94,7 +94,7 @@ export default function AiSummaryCard({ month, tutorId = '', tutorName = '', sum
           <div className="space-y-3">
             <div className="flex flex-wrap items-center gap-2">
               <span className="rounded-full bg-blue-100 px-2.5 py-1 text-[11px] font-semibold text-blue-800">{providerLabel(result.provider_status)}</span>
-              <span className="text-xs text-slate-400">{result.metrics?.sesi_hadir ?? 0} sesi · {rupiah(result.metrics?.total_pemasukan)}</span>
+              <span className="text-xs text-slate-500">{result.metrics?.sesi_hadir ?? 0} sesi · {rupiah(result.metrics?.total_pemasukan)}</span>
             </div>
             <p className="text-sm leading-7 text-slate-700">{result.summary_text}</p>
             <div className="flex flex-wrap gap-2">
@@ -104,7 +104,7 @@ export default function AiSummaryCard({ month, tutorId = '', tutorName = '', sum
               <Button variant="secondary" onClick={openHistory}><History size={15} /> Lihat Riwayat AI</Button>
             </div>
             {isCurrent && (
-              <p className="text-xs text-slate-500">
+              <p className="text-xs text-slate-600">
                 Ringkasan sudah sesuai catatan terbaru. Tombol aktif lagi otomatis saat ada absensi atau pembayaran baru.
               </p>
             )}
@@ -125,18 +125,18 @@ export default function AiSummaryCard({ month, tutorId = '', tutorName = '', sum
             <div className="flex items-center justify-between border-b border-slate-100 p-4">
               <div>
                 <h3 className="font-semibold">Riwayat Ringkasan AI</h3>
-                <p className="text-xs text-slate-500">{formatPeriod(period)} • {currentTutor}</p>
+                <p className="text-xs text-slate-600">{formatPeriod(period)} • {currentTutor}</p>
               </div>
               <button onClick={() => setHistoryOpen(false)} className="rounded-lg p-2 hover:bg-slate-100" aria-label="Tutup"><X size={18} /></button>
             </div>
             <div className="max-h-[65vh] space-y-3 overflow-y-auto p-4">
               {historyLoading ? (
-                <p className="py-8 text-center text-sm text-slate-500">Memuat riwayat...</p>
+                <p className="py-8 text-center text-sm text-slate-600">Memuat riwayat...</p>
               ) : history.length ? history.map((item) => (
                 <article key={item.id} className="rounded-xl border border-slate-200 p-3">
                   <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                     <span className="text-xs font-semibold text-blue-800">{providerLabel(item.provider_status)}</span>
-                    <span className="flex items-center gap-1 text-[11px] text-slate-400"><Clock3 size={12} />{new Date(item.created_at).toLocaleString('id-ID')}</span>
+                    <span className="flex items-center gap-1 text-[11px] text-slate-500"><Clock3 size={12} />{new Date(item.created_at).toLocaleString('id-ID')}</span>
                   </div>
                   <p className="text-sm leading-6 text-slate-700">{item.summary_text}</p>
                 </article>

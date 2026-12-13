@@ -1,8 +1,76 @@
 import { Loader2, AlertCircle, CheckCircle2, Info } from 'lucide-react';
-export function PageTitle({eyebrow='Guru Privat',title,description,action}){return <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between"><div><p className="inline-flex rounded-full border border-blue-100/80 bg-white/65 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-blue-700 shadow-sm shadow-blue-900/[0.03] backdrop-blur">{eyebrow}</p><h1 className="mt-2 text-2xl font-bold tracking-tight text-slate-900">{title}</h1>{description&&<p className="mt-1 text-sm text-slate-500">{description}</p>}</div>{action}</div>}
-export function Panel({title,subtitle,action,children,className=''}){return <section className={`glass-surface rounded-2xl p-4 md:p-5 ${className}`}><div className="mb-4 flex items-start justify-between gap-3"><div>{title&&<h2 className="font-semibold text-slate-900">{title}</h2>}{subtitle&&<p className="mt-1 text-xs text-slate-500">{subtitle}</p>}</div>{action}</div>{children}</section>}
-export function Button({children,variant='primary',loading=false,disabled=false,className='',...props}){const styles={primary:'bg-gradient-to-r from-blue-700 to-indigo-700 text-white shadow-md shadow-blue-900/15 hover:-translate-y-0.5 hover:from-blue-800 hover:to-indigo-800 hover:shadow-lg',secondary:'border border-white/80 bg-white/70 text-slate-700 shadow-sm backdrop-blur hover:bg-white',soft:'border border-blue-100/80 bg-gradient-to-r from-blue-50 to-indigo-50 text-blue-800 hover:from-blue-100 hover:to-indigo-100',danger:'border border-rose-100 bg-gradient-to-r from-rose-50 to-pink-50 text-rose-700 hover:from-rose-100 hover:to-pink-100'};return <button disabled={disabled||loading} className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${styles[variant]} ${className}`} {...props}>{loading&&<Loader2 size={16} className="animate-spin"/>}{children}</button>}
-export function Notice({type='info',children}){const cfg={info:[Info,'bg-blue-50 text-blue-800'],error:[AlertCircle,'bg-rose-50 text-rose-700'],success:[CheckCircle2,'bg-emerald-50 text-emerald-800']};const [I,c]=cfg[type];return <div className={`flex items-start gap-2 rounded-xl p-3 text-sm ${c}`}><I size={17} className="mt-0.5 shrink-0"/>{children}</div>}
-export function Field({label,children,required}){return <label className="block"><span className="mb-1.5 block text-xs font-semibold text-slate-600">{label}{required&&<span className="text-rose-500"> *</span>}</span>{children}</label>}
-export const inputClass='min-h-11 w-full rounded-xl border border-white/90 bg-white/75 px-3 text-sm text-slate-800 shadow-sm shadow-slate-900/[0.02] outline-none transition placeholder:text-slate-400 focus:border-blue-300 focus:bg-white focus:ring-4 focus:ring-blue-100/70';
-export function Empty({text='Belum ada data untuk ditampilkan.'}){return <div className="rounded-xl border border-dashed border-blue-200/80 bg-gradient-to-br from-blue-50/50 to-indigo-50/40 px-4 py-10 text-center text-sm text-slate-400">{text}</div>}
+
+export function PageTitle({ title, description, action }) {
+  return <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+    <div>
+      <h1 className="text-2xl font-bold tracking-tight text-slate-900">{title}</h1>
+      {description && <p className="mt-1 text-sm text-slate-600">{description}</p>}
+    </div>
+    {action}
+  </div>;
+}
+
+export function Panel({ title, subtitle, action, children, className = '' }) {
+  return <section className={`glass-surface rounded-2xl p-4 md:p-5 ${className}`}>
+    {(title || subtitle || action) && <div className="mb-4 flex items-start justify-between gap-3">
+      <div>
+        {title && <h2 className="font-semibold text-slate-900">{title}</h2>}
+        {subtitle && <p className="mt-1 text-xs text-slate-600">{subtitle}</p>}
+      </div>
+      {action}
+    </div>}
+    {children}
+  </section>;
+}
+
+const buttonStyles = {
+  primary: 'bg-blue-800 text-white hover:bg-blue-900',
+  secondary: 'border border-slate-300 bg-white text-slate-800 hover:bg-slate-50',
+  soft: 'border border-blue-200 bg-blue-50 text-blue-900 hover:bg-blue-100',
+  danger: 'border border-rose-200 bg-rose-50 text-rose-700 hover:bg-rose-100',
+};
+
+export function Button({ children, variant = 'primary', loading = false, disabled = false, className = '', ...props }) {
+  return <button
+    disabled={disabled || loading}
+    className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${buttonStyles[variant]} ${className}`}
+    {...props}
+  >
+    {loading && <Loader2 size={16} className="animate-spin" />}{children}
+  </button>;
+}
+
+export function Notice({ type = 'info', children }) {
+  const cfg = {
+    info: [Info, 'bg-blue-50 text-blue-900 border-blue-200'],
+    error: [AlertCircle, 'bg-rose-50 text-rose-800 border-rose-200'],
+    success: [CheckCircle2, 'bg-emerald-50 text-emerald-900 border-emerald-200'],
+  };
+  const [I, c] = cfg[type];
+  return <div className={`flex items-start gap-2 rounded-xl border p-3 text-sm ${c}`}><I size={17} className="mt-0.5 shrink-0" />{children}</div>;
+}
+
+export function Field({ label, children, required }) {
+  return <label className="block">
+    <span className="mb-1.5 block text-xs font-semibold text-slate-700">{label}{required && <span className="text-rose-600"> *</span>}</span>
+    {children}
+  </label>;
+}
+
+export const inputClass = 'min-h-11 w-full rounded-xl border border-slate-400 bg-white px-3 text-sm text-slate-900 outline-none transition-colors placeholder:text-slate-600 focus:border-blue-800 focus:ring-2 focus:ring-blue-200';
+
+export function Empty({ text = 'Belum ada data untuk ditampilkan.' }) {
+  return <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50 px-4 py-10 text-center text-sm text-slate-600">{text}</div>;
+}
+
+export function Skeleton({ className = '' }) {
+  return <div className={`skeleton ${className}`} aria-hidden="true" />;
+}
+
+export function PageSkeleton() {
+  return <div role="status" aria-label="Memuat halaman" className="space-y-4">
+    <Skeleton className="h-8 w-56" />
+    <div className="grid grid-cols-2 gap-3 xl:grid-cols-4">{[0, 1, 2, 3].map((i) => <Skeleton key={i} className="h-24" />)}</div>
+    <Skeleton className="h-64" />
+  </div>;
+}

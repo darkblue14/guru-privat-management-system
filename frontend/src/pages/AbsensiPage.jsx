@@ -141,7 +141,7 @@ export default function AbsensiPage() {
         <div className="grid gap-3 sm:grid-cols-2">
           <Field label="Tanggal">
             <div className="relative">
-              <CalendarDays className="absolute left-3 top-3 text-slate-400" size={17} />
+              <CalendarDays className="absolute left-3 top-3 text-slate-500" size={17} />
               <input
                 type="date"
                 value={date}
@@ -175,18 +175,18 @@ export default function AbsensiPage() {
 
       <div className="mt-4 space-y-3">
         {loading ? (
-          <Panel><div className="py-8 text-center text-sm text-slate-400">Memuat jadwal...</div></Panel>
+          <Panel><div className="py-8 text-center text-sm text-slate-500">Memuat jadwal...</div></Panel>
         ) : !rows.length ? (
           <Empty text="Tidak ada jadwal aktif untuk tanggal dan filter ini." />
         ) : rows.map((row) => (
           <Panel key={row.jadwal_id} className="!p-4">
             <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
               <div className="min-w-0 flex-1">
-                <div className="flex items-center gap-2 text-xs text-slate-500">
+                <div className="flex items-center gap-2 text-xs text-slate-600">
                   <Clock size={14} />{row.jam_mulai || '--:--'} <span>·</span>{row.jadwal_id}
                 </div>
                 <h3 className="mt-1 font-semibold text-slate-900">{row.siswa_nama}</h3>
-                <p className="mt-1 text-xs text-slate-500">
+                <p className="mt-1 text-xs text-slate-600">
                   {row.siswa_id} · {row.jenis_les} · Tutor: {row.tutor_nama}
                 </p>
               </div>
@@ -216,9 +216,9 @@ export default function AbsensiPage() {
       </div>
 
       {rows.length > 0 && (
-        <div className="fixed inset-x-0 bottom-[68px] z-20 border-t border-slate-200 bg-white/95 p-3 backdrop-blur lg:static lg:mt-4 lg:rounded-2xl lg:border lg:p-4">
+        <div className="sticky bottom-0 z-10 mt-4 rounded-2xl border border-slate-200 bg-white p-3 shadow-md md:p-4">
           <div className="mx-auto flex max-w-[1500px] items-center justify-between gap-3">
-            <p className="text-xs text-slate-500">{pending} dari {rows.length} status dipilih</p>
+            <p className="text-xs text-slate-600">{pending} dari {rows.length} status dipilih</p>
             <Button onClick={save} loading={saving}><Save size={16} /> Simpan Semua Sekaligus</Button>
           </div>
         </div>
@@ -229,7 +229,7 @@ export default function AbsensiPage() {
           <form onSubmit={saveExtra} className="w-full max-w-md rounded-2xl bg-white p-5 shadow-xl">
             <div className="mb-4 flex items-center justify-between">
               <h2 className="font-bold">Tambah Sesi di Luar Jadwal</h2>
-              <button type="button" onClick={() => setExtraOpen(false)} className="text-slate-400">✕</button>
+              <button type="button" onClick={() => setExtraOpen(false)} className="text-slate-500">✕</button>
             </div>
             <div className="space-y-3">
               <Field label="Siswa" required>

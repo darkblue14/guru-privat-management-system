@@ -138,7 +138,7 @@ export default function EstimasiTarifPage() {
                     className={`min-h-12 rounded-xl border px-3 py-2 text-left transition ${form.lokasi_les === option.value ? 'border-blue-700 bg-blue-50 text-blue-900' : 'border-slate-200 bg-white/70 text-slate-700'}`}
                   >
                     <span className="block text-sm font-semibold">{option.title}</span>
-                    <span className="mt-0.5 block text-xs text-slate-500">{option.detail}</span>
+                    <span className="mt-0.5 block text-xs text-slate-600">{option.detail}</span>
                   </button>
                 ))}
               </div>
@@ -158,12 +158,12 @@ export default function EstimasiTarifPage() {
                 </Field>
                 <Field label="Jarak / Lama Perjalanan Tutor ke Rumah Siswa" required>
                   <div className="relative">
-                    <MapPin size={16} className="pointer-events-none absolute left-3 top-3.5 text-slate-400" />
+                    <MapPin size={16} className="pointer-events-none absolute left-3 top-3.5 text-slate-500" />
                     <select className={`${inputClass} pl-9`} value={form.jarak_km} onChange={(event) => updateValue('jarak_km', Number(event.target.value))}>
                       {travelOptions.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
                     </select>
                   </div>
-                  <span className="mt-1.5 flex items-start gap-1.5 text-xs leading-5 text-slate-500">
+                  <span className="mt-1.5 flex items-start gap-1.5 text-xs leading-5 text-slate-600">
                     <Clock3 size={14} className="mt-0.5 shrink-0" />
                     Hitung perjalanan naik motor sekali jalan dari rumah tutor yang mengajar ke rumah siswa, bukan pulang-pergi.
                   </span>
@@ -193,7 +193,7 @@ export default function EstimasiTarifPage() {
                 </div>
                 {Number(result.range_min) !== Number(result.range_max) ? (
                   <div className="rounded-xl border border-slate-200 p-3">
-                    <p className="text-xs text-slate-500">Kisaran Tarif Umum</p>
+                    <p className="text-xs text-slate-600">Kisaran Tarif Umum</p>
                     <p className="mt-1 font-semibold tabular-nums">{rupiah(result.range_min)} - {rupiah(result.range_max)}</p>
                   </div>
                 ) : (
@@ -204,11 +204,11 @@ export default function EstimasiTarifPage() {
                 )}
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   <div className="rounded-xl bg-slate-50 p-3">
-                    <p className="text-xs text-slate-500">Paket 8x Pertemuan (2x/minggu)</p>
+                    <p className="text-xs text-slate-600">Paket 8x Pertemuan (2x/minggu)</p>
                     <p className="mt-1 font-bold tabular-nums">{rupiah(result.paket_8x)}</p>
                   </div>
                   <div className="rounded-xl bg-slate-50 p-3">
-                    <p className="text-xs text-slate-500">Paket 12x Pertemuan (3x/minggu)</p>
+                    <p className="text-xs text-slate-600">Paket 12x Pertemuan (3x/minggu)</p>
                     <p className="mt-1 font-bold tabular-nums">{rupiah(result.paket_12x)}</p>
                   </div>
                 </div>
@@ -216,14 +216,14 @@ export default function EstimasiTarifPage() {
                 {!fixedLocation && form.jarak_km > 14 && (
                   <Notice type="info">Perjalanan lebih dari 30 menit - silakan bicarakan tambahan uang bensin dengan orang tua siswa.</Notice>
                 )}
-                <p className="text-xs text-slate-500">Hanya simulasi hitung cepat, belum termasuk biaya pendaftaran siswa baru, dan tidak mengubah data tagihan siswa.</p>
-                <p className="text-[11px] text-slate-400">Status layanan: {result.status || 'success'} · Mata uang: IDR</p>
+                <p className="text-xs text-slate-600">Hanya simulasi hitung cepat, belum termasuk biaya pendaftaran siswa baru, dan tidak mengubah data tagihan siswa.</p>
+                <p className="text-[11px] text-slate-500">Status layanan: {result.status || 'success'} · Mata uang: IDR</p>
               </div>
             ) : (
               <div className="py-6 text-center">
                 <div className="mx-auto grid h-12 w-12 place-items-center rounded-2xl bg-blue-50 text-blue-800"><Calculator size={22} /></div>
                 <p className="mt-3 font-semibold text-slate-700">Belum ada hasil estimasi</p>
-                <p className="mx-auto mt-1 max-w-sm text-sm text-slate-500">Pilih detail les, lalu tekan Hitung Estimasi Tarif.</p>
+                <p className="mx-auto mt-1 max-w-sm text-sm text-slate-600">Pilih detail les, lalu tekan Hitung Estimasi Tarif.</p>
               </div>
             )}
           </Panel>

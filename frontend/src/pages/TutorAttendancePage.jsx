@@ -75,21 +75,21 @@ export default function TutorAttendancePage() {
     <Panel className="mb-4">
       <Field label="Tanggal absensi">
         <span className="relative block max-w-sm">
-          <CalendarDays size={17} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
+          <CalendarDays size={17} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500" />
           <input type="date" value={date} onChange={(event) => setDate(event.target.value)} className={`${inputClass} pl-10`} />
         </span>
       </Field>
     </Panel>
 
-    {loading ? <Panel><p className="py-8 text-center text-sm text-slate-400">Memuat jadwal...</p></Panel>
+    {loading ? <Panel><p className="py-8 text-center text-sm text-slate-500">Memuat jadwal...</p></Panel>
       : !rows.length ? <Empty text="Tidak ada jadwal aktif Anda pada tanggal ini." />
         : <div className="space-y-3">
           {rows.map((row) => <Panel key={row.jadwal_id} className="!p-4">
             <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
               <div className="min-w-0 flex-1">
-                <p className="flex items-center gap-1.5 text-xs text-slate-500"><Clock size={14} />{row.jam_mulai || '--:--'}</p>
+                <p className="flex items-center gap-1.5 text-xs text-slate-600"><Clock size={14} />{row.jam_mulai || '--:--'}</p>
                 <h2 className="mt-1 font-semibold text-slate-900">{row.siswa_nama}</h2>
-                <p className="mt-1 text-xs text-slate-500">{row.jenis_les} · {row.jadwal_id}</p>
+                <p className="mt-1 text-xs text-slate-600">{row.jenis_les} · {row.jadwal_id}</p>
               </div>
               <div className="grid grid-cols-3 gap-2 md:w-[330px]">
                 {statuses.map((status) => <button

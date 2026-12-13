@@ -83,13 +83,13 @@ export default function RiwayatPage() {
         <div className="mb-4 flex gap-2 rounded-xl bg-slate-100 p-1">
           <button
             onClick={() => setTab('sesi')}
-            className={`flex-1 rounded-lg py-2.5 text-sm font-semibold ${tab === 'sesi' ? 'bg-white text-blue-800 shadow-sm' : 'text-slate-500'}`}
+            className={`flex-1 rounded-lg py-2.5 text-sm font-semibold ${tab === 'sesi' ? 'bg-white text-blue-800 shadow-sm' : 'text-slate-600'}`}
           >
             Sesi / Absensi
           </button>
           <button
             onClick={() => setTab('pembayaran')}
-            className={`flex-1 rounded-lg py-2.5 text-sm font-semibold ${tab === 'pembayaran' ? 'bg-white text-blue-800 shadow-sm' : 'text-slate-500'}`}
+            className={`flex-1 rounded-lg py-2.5 text-sm font-semibold ${tab === 'pembayaran' ? 'bg-white text-blue-800 shadow-sm' : 'text-slate-600'}`}
           >
             Pembayaran
           </button>
@@ -98,7 +98,7 @@ export default function RiwayatPage() {
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <Field label="Cari Nama Siswa">
             <div className="relative">
-              <Search size={16} className="absolute left-3 top-3 text-slate-400" />
+              <Search size={16} className="absolute left-3 top-3 text-slate-500" />
               <input
                 className={`${inputClass} pl-9`}
                 placeholder="Ketik nama siswa"
@@ -191,20 +191,20 @@ export default function RiwayatPage() {
         <div className="flex items-center justify-between border-b border-slate-100 px-4 py-4 md:px-5">
           <div>
             <h2 className="font-semibold">{tab === 'sesi' ? 'Riwayat Absensi' : 'Riwayat Pembayaran'}</h2>
-            <p className="mt-1 text-xs text-slate-500">{meta.total} catatan ditemukan</p>
+            <p className="mt-1 text-xs text-slate-600">{meta.total} catatan ditemukan</p>
           </div>
-          <History size={19} className="text-slate-400" />
+          <History size={19} className="text-slate-500" />
         </div>
 
         {loading ? (
-          <div className="p-10 text-center text-sm text-slate-400">Memuat data...</div>
+          <div className="p-10 text-center text-sm text-slate-500">Memuat data...</div>
         ) : !data.length ? (
           <div className="p-4"><Empty /></div>
         ) : (
           <>
             <div className="hidden overflow-x-auto md:block">
               <table className="w-full text-left text-sm">
-                <thead className="bg-slate-50 text-xs text-slate-500">
+                <thead className="bg-slate-50 text-xs text-slate-600">
                   <tr>
                     {(tab === 'sesi'
                       ? ['Tanggal', 'Siswa', 'Tutor', 'Jenis Les', 'Status', 'Tarif']
@@ -220,7 +220,7 @@ export default function RiwayatPage() {
                           <td className="px-5 py-3">{new Date(row.tanggal).toLocaleDateString('id-ID')}</td>
                           <td className="px-5 py-3">
                             <b>{row.siswa?.nama || row.siswa_id}</b>
-                            <p className="text-xs text-slate-400">{row.siswa_id}</p>
+                            <p className="text-xs text-slate-500">{row.siswa_id}</p>
                           </td>
                           <td className="px-5 py-3">{row.tutor?.nama || row.tutor_id}</td>
                           <td className="px-5 py-3">{row.siswa?.jenis_les || '-'}</td>
@@ -232,7 +232,7 @@ export default function RiwayatPage() {
                           <td className="px-5 py-3">{new Date(row.tanggal_bayar).toLocaleDateString('id-ID')}</td>
                           <td className="px-5 py-3">
                             <b>{row.siswa?.nama || row.siswa_id}</b>
-                            <p className="text-xs text-slate-400">{row.siswa_id}</p>
+                            <p className="text-xs text-slate-500">{row.siswa_id}</p>
                           </td>
                           <td className="px-5 py-3">{row.periode}</td>
                           <td className="px-5 py-3">{row.metode}</td>
@@ -252,7 +252,7 @@ export default function RiwayatPage() {
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <p className="font-semibold">{row.siswa?.nama || row.siswa_id}</p>
-                      <p className="mt-1 text-xs text-slate-500">
+                      <p className="mt-1 text-xs text-slate-600">
                         {new Date(tab === 'sesi' ? row.tanggal : row.tanggal_bayar).toLocaleDateString('id-ID')}
                       </p>
                     </div>
@@ -262,7 +262,7 @@ export default function RiwayatPage() {
                       <b className="text-sm">{rupiah(row.nominal)}</b>
                     )}
                   </div>
-                  <p className="mt-2 text-xs text-slate-500">
+                  <p className="mt-2 text-xs text-slate-600">
                     {tab === 'sesi'
                       ? `Tutor: ${row.tutor?.nama || row.tutor_id} · ${row.siswa?.jenis_les || '-'}`
                       : `${row.periode} · ${row.metode}`}
@@ -274,7 +274,7 @@ export default function RiwayatPage() {
         )}
 
         <div className="flex flex-col gap-3 border-t border-slate-100 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
-          <span className="text-xs text-slate-500">Halaman {meta.page} dari {pages}</span>
+          <span className="text-xs text-slate-600">Halaman {meta.page} dari {pages}</span>
           <div className="flex flex-wrap justify-end gap-2">
             <Button variant="secondary" disabled={meta.page <= 1} onClick={() => load(meta.page - 1)}>
               <ChevronLeft size={16} /> Sebelumnya

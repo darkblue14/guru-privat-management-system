@@ -19,11 +19,11 @@ export default function TutorLayout() {
   }
 
   return <div className="min-h-screen text-slate-800">
-    <header className="sticky top-0 z-20 border-b border-white/70 bg-white/75 shadow-sm backdrop-blur-xl">
+    <header className="sticky top-0 z-20 border-b border-slate-200 bg-white">
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-4 sm:px-6">
         <div className="flex items-center gap-3">
-          <div className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white"><GraduationCap size={22} /></div>
-          <div><p className="font-bold tracking-tight">Guru Privat</p><p className="text-[11px] text-slate-500">Panel Tutor</p></div>
+          <div className="grid h-10 w-10 place-items-center rounded-xl bg-blue-800 text-white"><GraduationCap size={22} /></div>
+          <div><p className="font-bold tracking-tight">Guru Privat</p><p className="text-[11px] text-slate-600">Panel Tutor</p></div>
         </div>
         <div className="flex items-center gap-3">
           <span className="hidden text-sm text-slate-600 sm:block">{user?.name}</span>
@@ -36,7 +36,7 @@ export default function TutorLayout() {
         {links.map(([path, label, Icon]) => <NavLink
           key={path}
           to={path}
-          className={({ isActive }) => `inline-flex min-h-10 items-center gap-2 rounded-xl px-4 text-sm font-semibold ${isActive ? 'bg-blue-700 text-white' : 'text-slate-600 hover:bg-blue-50'}`}
+          className={({ isActive }) => `inline-flex min-h-10 items-center gap-2 rounded-xl px-4 text-sm font-semibold ${isActive ? 'bg-blue-800 text-white' : 'text-slate-700 hover:bg-slate-100'}`}
         >
           <Icon size={17} />{label}
         </NavLink>)}
