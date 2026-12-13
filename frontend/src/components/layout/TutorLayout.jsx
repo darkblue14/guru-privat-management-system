@@ -22,7 +22,7 @@ export default function TutorLayout() {
     <header className="sticky top-0 z-20 border-b border-slate-200 bg-white">
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-4 sm:px-6">
         <div className="flex items-center gap-3">
-          <div className="grid h-10 w-10 place-items-center rounded-xl bg-blue-800 text-white"><GraduationCap size={22} /></div>
+          <div className="grid h-10 w-10 place-items-center rounded-xl bg-brand-800 text-white"><GraduationCap size={22} /></div>
           <div><p className="font-bold tracking-tight">Guru Privat</p><p className="text-[11px] text-slate-600">Panel Tutor</p></div>
         </div>
         <div className="flex items-center gap-3">
@@ -36,7 +36,7 @@ export default function TutorLayout() {
         {links.map(([path, label, Icon]) => <NavLink
           key={path}
           to={path}
-          className={({ isActive }) => `inline-flex min-h-10 items-center gap-2 rounded-xl px-4 text-sm font-semibold ${isActive ? 'bg-blue-800 text-white' : 'text-slate-700 hover:bg-slate-100'}`}
+          className={({ isActive }) => `inline-flex min-h-10 items-center gap-2 rounded-xl px-4 text-sm font-semibold ${isActive ? 'bg-brand-800 text-white' : 'text-slate-700 hover:bg-slate-100'}`}
         >
           <Icon size={17} />{label}
         </NavLink>)}

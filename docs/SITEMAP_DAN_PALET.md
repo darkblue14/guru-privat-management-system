@@ -1,20 +1,37 @@
-# Sitemap & Palet Warna — Guru Privat
+# Panduan UI/UX — Sitemap, Palet Warna & Design System
+Guru Privat · versi 2.0 (gaya referensi "Donezo": hijau hutan, kartu putih membulat, lembut & bersih)
 
-## 1. Sitemap
+## 1. Prinsip Desain
+1. **Mobile-first** — dirancang untuk layar 360–430 px dulu; desktop hanya memperluas grid.
+2. **Smooth & clean** — latar abu-hijau lembut, kartu putih berlengkung besar, ruang napas lega, satu warna utama.
+3. **Ringan** — tanpa blur/backdrop-filter, hanya 1 gradient (kartu hero), animasi grafik dimatikan, halaman dimuat per kebutuhan, skeleton saat memuat.
+4. **Aksi utama paling awal** — aksi yang sering dipakai selalu di atas halaman.
+5. **Terbaca di luar ruangan** — kontras teks ≥ 4.5:1, input putih solid dengan border jelas.
 
-Navigasi: **hamburger** di semua ukuran layar (tidak ada dock/sidebar). Menu dikelompokkan agar tidak terlalu banyak (9 item admin, 2 item tutor).
+## 2. Sitemap
+Navigasi: **hamburger** (drawer kiri) di semua ukuran layar; header berbentuk pil melayang.
 
 ```
 Login (/login)
 └── Daftar Tutor dengan kode undangan (/register/tutor)
 
-ADMIN (hamburger)
+ADMIN
 ├── Ringkasan
-│   └── Dashboard (/)            ← Aksi Cepat · KPI · Ringkasan AI · Grafik (+Refresh) · Perlu Dicek
+│   └── Dashboard (/)
+│        1. Aksi Cepat (Catat Absensi · Pembayaran Baru · Estimasi Tarif)
+│        2. KPI (hero hijau + 3 kartu putih, tombol panah ke halaman terkait)
+│        3. Ringkasan AI
+│        4. Grafik Data  [⟳ Refresh] + filter
+│           ├ Kepadatan Les per Hari (pil vertikal, arsir untuk nilai rendah)
+│           ├ Tren Pemasukan (area)
+│           ├ Rasio Kehadiran (gauge setengah lingkaran)
+│           ├ Jenis Les & Lokasi Les (donut)
+│           └ Breakdown tutor / area / slot waktu (bar pil)
+│        5. Perlu Dicek (anomali)
 ├── Operasional
 │   ├── Absensi (/absensi)
 │   ├── Pembayaran (/pembayaran)
-│   ├── Riwayat (/riwayat)       ← tab Sesi & Pembayaran, Export CSV
+│   ├── Riwayat (/riwayat) — tab Sesi/Pembayaran, Export CSV
 │   └── Estimasi Tarif (/estimasi-tarif)
 └── Data Master
     ├── Tutor (/master/tutor)
@@ -27,22 +44,43 @@ TUTOR (tab sederhana)
 └── Absensi (/tutor/absensi)
 ```
 
-Urutan Dashboard (atas → bawah): Aksi Cepat → KPI → Ringkasan AI → Grafik Data (tombol **Refresh** ⟳ di header grafik) → Komposisi → Breakdown → Perlu Dicek.
+## 3. Palet Warna
+| Peran | Token | Hex |
+|---|---|---|
+| Primary | `brand-700` | `#18633F` |
+| Primary aksi/hover | `brand-800` | `#145032` |
+| Hijau hutan gelap (hero, nilai tertinggi) | `brand-900` | `#0F3D27` |
+| Primary terang (grafik, aktif) | `brand-600` / `brand-500` | `#1F7A4D` / `#2A9460` |
+| Aksen lembut | `brand-300` / `brand-100` | `#7FCB9F` / `#D8F1E1` |
+| Tint menu aktif | `brand-50` | `#EFFAF3` |
+| Latar halaman | `canvas` | `#EEF1EF` |
+| Kartu | putih | `#FFFFFF` |
+| Teks utama | — | `#10231A` (slate-900) |
+| Teks sekunder | — | slate-600 `#475569` |
+| Border input | — | `#A9B8AF`, fokus `#1F7A4D` + ring |
+| Peringatan / Izin | amber 100/700/800 | `#FEF3C7` / `#B45309` / `#92400E` |
+| Bahaya | rose 50/700 | `#FFF1F2` / `#BE123C` |
+| Arsir (data rendah) | `.hatch` | garis diagonal `#B6C4BB` |
 
-## 2. Palet Warna
+Gradient hero: `150deg  #1F7A4D → #14532D → #0F3D27`.
 
-| Peran | Nama | Hex | Pemakaian |
-|---|---|---|---|
-| Primary | Blue 800 | `#1E40AF` | Tombol utama, menu aktif, tren pemasukan |
-| Primary hover | Blue 900 | `#1E3A8A` | Hover tombol |
-| Sukses / Hadir | Emerald 600/700 | `#059669` / `#047857` | Aksi pembayaran, status Hadir |
-| Peringatan / Izin | Amber 600 | `#D97706` | Perlu Dicek, status Izin |
-| Bahaya | Rose 600 | `#E11D48` | Hapus, error, Libur |
-| Aksen data | Violet 600 | `#7C3AED` | Grafik pendukung |
-| Latar halaman | Slate 100 | `#F1F5F9` | Background (flat, tanpa gradient) |
-| Kartu | White | `#FFFFFF` | Kartu + border Slate 200 `#E2E8F0` |
-| Teks utama | Slate 900 | `#0F172A` | Judul, nilai |
-| Teks sekunder | Slate 600 | `#475569` | Deskripsi (kontras ≥ 7:1) |
-| Input | Border Slate 400 | `#94A3B8` | Border input di atas latar putih solid; fokus Blue 800 + ring |
+## 4. Komponen & Bentuk
+| Elemen | Aturan |
+|---|---|
+| Kartu | putih, `rounded-3xl`, padding 16 (mobile) / 20 (≥ md), tanpa bayangan berat |
+| Tombol | pil (`rounded-full`), tinggi ≥ 44 px; primary = hijau solid, secondary = outline hijau |
+| Input | `rounded-2xl`, putih, border jelas, font 16 px di HP (cegah zoom iOS) |
+| Header | pil putih melayang, tombol hamburger bulat di kiri, avatar di kanan |
+| Menu aktif | latar `brand-50` + garis hijau di kiri |
+| KPI | kartu pertama hero hijau gradient; lainnya putih; tombol panah bulat ke halaman terkait |
+| Grafik | pil (bar membulat penuh), donut dengan sudut membulat, gauge setengah lingkaran, arsir untuk data kosong |
+| Loading | skeleton (`animate-pulse`) mengikuti bentuk kartu |
+| Tipografi | Plus Jakarta Sans 400–800; judul halaman 24/30 px extrabold |
 
-Aturan: maksimal 1 warna utama + 3 warna status; tanpa gradient, blur, atau bayangan besar (hemat GPU di HP).
+## 5. Aturan Responsif
+| Breakpoint | Layout |
+|---|---|
+| < 640 px | 1 kolom; KPI 2×2; Aksi Cepat = baris pil yang bisa digeser; tabel master → kartu; tombol simpan selebar layar |
+| 640–1023 px | Aksi Cepat 3 kolom; form 2 kolom |
+| ≥ 1280 px | KPI 4 kolom; grafik 2–3 kolom; tabel penuh |
+Tidak boleh ada scroll horizontal di halaman; target sentuh ≥ 44 px.

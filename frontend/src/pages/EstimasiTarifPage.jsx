@@ -135,7 +135,7 @@ export default function EstimasiTarifPage() {
                     type="button"
                     aria-pressed={form.lokasi_les === option.value}
                     onClick={() => updateLocation(option.value)}
-                    className={`min-h-12 rounded-xl border px-3 py-2 text-left transition ${form.lokasi_les === option.value ? 'border-blue-700 bg-blue-50 text-blue-900' : 'border-slate-200 bg-white/70 text-slate-700'}`}
+                    className={`min-h-12 rounded-xl border px-3 py-2 text-left transition ${form.lokasi_les === option.value ? 'border-brand-700 bg-brand-50 text-brand-900' : 'border-slate-200 bg-white/70 text-slate-700'}`}
                   >
                     <span className="block text-sm font-semibold">{option.title}</span>
                     <span className="mt-0.5 block text-xs text-slate-600">{option.detail}</span>
@@ -145,7 +145,7 @@ export default function EstimasiTarifPage() {
             </div>
 
             {fixedLocation ? (
-              <div className="flex items-start gap-2 rounded-xl border border-blue-100 bg-blue-50 p-3 text-sm text-blue-900">
+              <div className="flex items-start gap-2 rounded-xl border border-brand-100 bg-brand-50 p-3 text-sm text-brand-900">
                 <Info size={18} className="mt-0.5 shrink-0" />
                 <p>Tarif les di tempat tetap Rp 15.000 per pertemuan (durasi standar {durationLabel}). Lama belajar dan perjalanan otomatis.</p>
               </div>
@@ -183,10 +183,10 @@ export default function EstimasiTarifPage() {
           <Panel title="Hasil Estimasi" subtitle="Saran tarif dan simulasi paket les.">
             {result ? (
               <div className="space-y-4">
-                <div className="rounded-2xl bg-blue-900 p-5 text-white">
-                  <p className="text-xs text-blue-200">Saran Tarif per Pertemuan</p>
+                <div className="rounded-3xl bg-brand-900 p-5 text-white">
+                  <p className="text-xs text-brand-200">Saran Tarif per Pertemuan</p>
                   <p className="mt-2 text-3xl font-bold tracking-tight tabular-nums">{rupiah(result.recommended_fee)}</p>
-                  <p className="mt-2 text-xs text-blue-200">
+                  <p className="mt-2 text-xs text-brand-200">
                     {form.lokasi_les === 'Tempat' ? 'Siswa datang ke tempat les / rumah tutor' : 'Tutor datang ke rumah siswa'}
                     {!fixedLocation && ` · ${form.durasi_menit} menit · ${form.jarak_km} km sekali jalan`}
                   </p>
@@ -221,7 +221,7 @@ export default function EstimasiTarifPage() {
               </div>
             ) : (
               <div className="py-6 text-center">
-                <div className="mx-auto grid h-12 w-12 place-items-center rounded-2xl bg-blue-50 text-blue-800"><Calculator size={22} /></div>
+                <div className="mx-auto grid h-12 w-12 place-items-center rounded-3xl bg-brand-50 text-brand-800"><Calculator size={22} /></div>
                 <p className="mt-3 font-semibold text-slate-700">Belum ada hasil estimasi</p>
                 <p className="mx-auto mt-1 max-w-sm text-sm text-slate-600">Pilih detail les, lalu tekan Hitung Estimasi Tarif.</p>
               </div>

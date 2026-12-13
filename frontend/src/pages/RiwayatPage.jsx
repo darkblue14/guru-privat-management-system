@@ -8,7 +8,7 @@ const sessionStatusClass = (status) => {
   const colors = {
     Hadir: 'bg-green-50 text-green-700',
     Izin: 'bg-yellow-50 text-yellow-800',
-    Libur: 'bg-blue-50 text-blue-700',
+    Libur: 'bg-brand-50 text-brand-700',
   };
   return `inline-flex rounded-lg px-2 py-1 text-xs font-semibold ${colors[status] || 'bg-slate-100 text-slate-600'}`;
 };
@@ -83,13 +83,13 @@ export default function RiwayatPage() {
         <div className="mb-4 flex gap-2 rounded-xl bg-slate-100 p-1">
           <button
             onClick={() => setTab('sesi')}
-            className={`flex-1 rounded-lg py-2.5 text-sm font-semibold ${tab === 'sesi' ? 'bg-white text-blue-800 shadow-sm' : 'text-slate-600'}`}
+            className={`flex-1 rounded-lg py-2.5 text-sm font-semibold ${tab === 'sesi' ? 'bg-white text-brand-800 shadow-sm' : 'text-slate-600'}`}
           >
             Sesi / Absensi
           </button>
           <button
             onClick={() => setTab('pembayaran')}
-            className={`flex-1 rounded-lg py-2.5 text-sm font-semibold ${tab === 'pembayaran' ? 'bg-white text-blue-800 shadow-sm' : 'text-slate-600'}`}
+            className={`flex-1 rounded-lg py-2.5 text-sm font-semibold ${tab === 'pembayaran' ? 'bg-white text-brand-800 shadow-sm' : 'text-slate-600'}`}
           >
             Pembayaran
           </button>

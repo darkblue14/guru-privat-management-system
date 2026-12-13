@@ -85,15 +85,15 @@ export default function AiSummaryCard({ month, tutorId = '', tutorName = '', sum
   return (
     <>
       <Panel
-        className="mb-4 border-blue-200 bg-blue-50"
-        title={<span className="flex items-center gap-2"><span className="grid h-8 w-8 place-items-center rounded-lg bg-blue-800 text-white"><Bot size={17} /></span>Ringkasan Bisnis AI</span>}
+        className="mb-4 border-brand-200 bg-brand-50"
+        title={<span className="flex items-center gap-2"><span className="grid h-8 w-8 place-items-center rounded-lg bg-brand-800 text-white"><Bot size={17} /></span>Ringkasan Bisnis AI</span>}
         subtitle={`${formatPeriod(period)} • ${currentTutor}`}
-        action={<span className="rounded-full bg-blue-100 px-2.5 py-1 text-[11px] font-semibold text-blue-800">Ringkasan Bulanan</span>}
+        action={<span className="rounded-full bg-brand-100 px-2.5 py-1 text-[11px] font-semibold text-brand-800">Ringkasan Bulanan</span>}
       >
         {result ? (
           <div className="space-y-3">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-blue-100 px-2.5 py-1 text-[11px] font-semibold text-blue-800">{providerLabel(result.provider_status)}</span>
+              <span className="rounded-full bg-brand-100 px-2.5 py-1 text-[11px] font-semibold text-brand-800">{providerLabel(result.provider_status)}</span>
               <span className="text-xs text-slate-500">{result.metrics?.sesi_hadir ?? 0} sesi · {rupiah(result.metrics?.total_pemasukan)}</span>
             </div>
             <p className="text-sm leading-7 text-slate-700">{result.summary_text}</p>
@@ -121,7 +121,7 @@ export default function AiSummaryCard({ month, tutorId = '', tutorName = '', sum
 
       {historyOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/40 p-3" onClick={() => setHistoryOpen(false)}>
-          <div className="max-h-[85vh] w-full max-w-2xl overflow-hidden rounded-2xl bg-white shadow-xl" onClick={(event) => event.stopPropagation()}>
+          <div className="max-h-[85vh] w-full max-w-2xl overflow-hidden rounded-3xl bg-white shadow-xl" onClick={(event) => event.stopPropagation()}>
             <div className="flex items-center justify-between border-b border-slate-100 p-4">
               <div>
                 <h3 className="font-semibold">Riwayat Ringkasan AI</h3>
@@ -135,7 +135,7 @@ export default function AiSummaryCard({ month, tutorId = '', tutorName = '', sum
               ) : history.length ? history.map((item) => (
                 <article key={item.id} className="rounded-xl border border-slate-200 p-3">
                   <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-xs font-semibold text-blue-800">{providerLabel(item.provider_status)}</span>
+                    <span className="text-xs font-semibold text-brand-800">{providerLabel(item.provider_status)}</span>
                     <span className="flex items-center gap-1 text-[11px] text-slate-500"><Clock3 size={12} />{new Date(item.created_at).toLocaleString('id-ID')}</span>
                   </div>
                   <p className="text-sm leading-6 text-slate-700">{item.summary_text}</p>

@@ -37,7 +37,7 @@ export default function TutorSchedulePage() {
           {orderedSchedules.map((schedule) => <Panel key={schedule.jadwal_id} className="!p-4 sm:!p-5">
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="inline-flex items-center gap-1.5 rounded-lg bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700"><CalendarDays size={14} />{schedule.hari}</p>
+                <p className="inline-flex items-center gap-1.5 rounded-lg bg-brand-50 px-2.5 py-1 text-xs font-semibold text-brand-700"><CalendarDays size={14} />{schedule.hari}</p>
                 <h2 className="mt-3 font-semibold text-slate-900">{schedule.siswa?.nama || 'Siswa'}</h2>
                 <p className="mt-1 text-sm text-slate-600">{schedule.siswa?.jenis_les || 'Jenis les tidak tersedia'}</p>
               </div>

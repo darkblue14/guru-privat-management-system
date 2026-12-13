@@ -14,8 +14,8 @@ const attendanceButtonStyles = {
     idle: 'border-yellow-200 bg-yellow-50 text-yellow-700 hover:bg-yellow-100',
   },
   Libur: {
-    selected: 'border-blue-600 bg-blue-600 text-white shadow-sm',
-    idle: 'border-blue-200 bg-blue-50 text-blue-700 hover:bg-blue-100',
+    selected: 'border-brand-600 bg-brand-600 text-white shadow-sm',
+    idle: 'border-brand-200 bg-brand-50 text-brand-700 hover:bg-brand-100',
   },
 };
 
@@ -216,7 +216,7 @@ export default function AbsensiPage() {
       </div>
 
       {rows.length > 0 && (
-        <div className="sticky bottom-0 z-10 mt-4 rounded-2xl border border-slate-200 bg-white p-3 shadow-md md:p-4">
+        <div className="sticky bottom-0 z-10 mt-4 rounded-3xl border border-slate-200 bg-white p-3 shadow-md md:p-4">
           <div className="mx-auto flex max-w-[1500px] items-center justify-between gap-3">
             <p className="text-xs text-slate-600">{pending} dari {rows.length} status dipilih</p>
             <Button onClick={save} loading={saving}><Save size={16} /> Simpan Semua Sekaligus</Button>
@@ -226,7 +226,7 @@ export default function AbsensiPage() {
 
       {extraOpen && (
         <div className="fixed inset-0 z-50 grid place-items-center bg-slate-900/40 p-4">
-          <form onSubmit={saveExtra} className="w-full max-w-md rounded-2xl bg-white p-5 shadow-xl">
+          <form onSubmit={saveExtra} className="w-full max-w-md rounded-3xl bg-white p-5 shadow-xl">
             <div className="mb-4 flex items-center justify-between">
               <h2 className="font-bold">Tambah Sesi di Luar Jadwal</h2>
               <button type="button" onClick={() => setExtraOpen(false)} className="text-slate-500">✕</button>

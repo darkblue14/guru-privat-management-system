@@ -1,16 +1,13 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  Wallet,
-  TrendingUp,
-  BookOpenCheck,
-  Users,
-  CalendarDays,
   AlertTriangle,
-  RefreshCw,
+  ArrowUpRight,
+  CalendarDays,
+  Calculator,
   ClipboardCheck,
   PlusCircle,
-  Calculator,
+  RefreshCw,
 } from 'lucide-react';
 import { Area, AreaChart, CartesianGrid, Cell, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import axiosClient from '../api/axiosClient';
@@ -18,9 +15,8 @@ import { rupiah, monthNow, errorMessage } from '../utils/format';
 import { PageTitle, Panel, Button, Notice, Empty, Skeleton, inputClass } from '../components/ui';
 import AiSummaryCard from '../components/AiSummaryCard';
 
-const kpiIcons = [Wallet, TrendingUp, BookOpenCheck, Users];
-const kpiTones = ['bg-blue-100 text-blue-800', 'bg-violet-100 text-violet-800', 'bg-emerald-100 text-emerald-800', 'bg-amber-100 text-amber-800'];
-const donutColors = ['#1e40af', '#059669', '#d97706', '#7c3aed', '#e11d48'];
+const donutColors = ['#14532d', '#2a9460', '#7fcb9f', '#d97706', '#9aa8a0'];
+const statusColors = { Hadir: '#1f7a4d', Izin: '#7fcb9f', Libur: '#c3cfc7' };
 
 const formatAxis = (value) => (value >= 1000000 ? `${Number((value / 1000000).toFixed(1))}jt` : value >= 1000 ? `${Number((value / 1000).toFixed(1))}rb` : value);
 
@@ -33,16 +29,16 @@ function Donut({ data, nameKey, valueKey = 'jumlah', labelFor = (x) => x, empty 
       <div className="relative h-32 w-32 shrink-0">
         <ResponsiveContainer width="100%" height="100%">
           <PieChart>
-            <Pie data={rows} dataKey={valueKey} nameKey={nameKey} innerRadius={38} outerRadius={60} paddingAngle={2} strokeWidth={0} isAnimationActive={false}>
+            <Pie data={rows} dataKey={valueKey} nameKey={nameKey} innerRadius={40} outerRadius={60} paddingAngle={3} cornerRadius={6} strokeWidth={0} isAnimationActive={false}>
               {rows.map((item, index) => <Cell key={item[nameKey]} fill={donutColors[index % donutColors.length]} />)}
             </Pie>
           </PieChart>
         </ResponsiveContainer>
         <div className="pointer-events-none absolute inset-0 grid place-items-center text-center">
-          <div><p className="text-lg font-bold leading-none text-slate-900">{total}</p><p className="text-[10px] text-slate-600">total</p></div>
+          <div><p className="text-lg font-extrabold leading-none text-slate-900">{total}</p><p className="text-[10px] text-slate-600">total</p></div>
         </div>
       </div>
-      <ul className="min-w-0 flex-1 space-y-1.5 text-xs">
+      <ul className="min-w-0 flex-1 space-y-2 text-xs">
         {rows.map((item, index) => (
           <li key={item[nameKey]} className="flex items-center justify-between gap-2">
             <span className="flex min-w-0 items-center gap-2 text-slate-700"><span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: donutColors[index % donutColors.length] }} /><span className="truncate">{labelFor(item[nameKey])}</span></span>
@@ -54,39 +50,85 @@ function Donut({ data, nameKey, valueKey = 'jumlah', labelFor = (x) => x, empty 
   );
 }
 
-function DayHeat({ rows }) {
+// Pil vertikal per hari; nilai rendah/kosong diarsir
+function DayPills({ rows }) {
   const max = Math.max(1, ...rows.map((item) => item.jumlah));
   const busiest = rows.reduce((best, item) => (item.jumlah > best.jumlah ? item : best), rows[0]);
   return (
     <div>
-      <div className="grid grid-cols-7 gap-1.5 sm:gap-2">
+      <div className="flex h-44 items-end gap-2 sm:gap-3">
         {rows.map((item) => {
           const level = item.jumlah / max;
+          const tone = level >= 0.99 ? 'bg-brand-900' : level > 0.66 ? 'bg-brand-600' : level > 0.33 ? 'bg-brand-300' : 'hatch border border-slate-300';
           return (
-            <div key={item.hari} className="text-center">
-              <div
-                className="grid h-20 place-items-center rounded-xl text-sm font-bold sm:h-24"
-                style={{ backgroundColor: `rgba(30, 64, 175, ${0.08 + level * 0.85})`, color: level > 0.45 ? '#fff' : '#1e3a8a' }}
-                title={`${item.hari}: ${item.jumlah} sesi`}
-              >{item.jumlah}</div>
-              <p className="mt-1.5 text-[11px] font-medium text-slate-700">{String(item.hari).slice(0, 3)}</p>
+            <div key={item.hari} className="flex h-full flex-1 flex-col items-center justify-end gap-1.5" title={`${item.hari}: ${item.jumlah} sesi`}>
+              <span className="text-[11px] font-bold text-slate-700">{item.jumlah}</span>
+              <div className={`w-full rounded-full ${tone}`} style={{ height: `${Math.max(14, level * 78)}%` }} />
             </div>
           );
         })}
+      </div>
+      <div className="mt-2 flex gap-2 sm:gap-3">
+        {rows.map((item) => <p key={item.hari} className="flex-1 text-center text-[11px] font-medium text-slate-600">{String(item.hari).slice(0, 3)}</p>)}
       </div>
       {busiest?.jumlah > 0 && <p className="mt-3 text-xs text-slate-600">Hari tersibuk: <b className="text-slate-900">{busiest.hari}</b> ({busiest.jumlah} sesi)</p>}
     </div>
   );
 }
 
-function BarList({ rows, labelKey, valueKey, format = (v) => v, color = 'bg-blue-700' }) {
+// Gauge setengah lingkaran: persentase sesi Hadir
+function AttendanceGauge({ data }) {
+  const rows = (data || []).filter((item) => item.jumlah > 0);
+  if (!rows.length) return <Empty text="Belum ada data kehadiran." />;
+  const hadir = rows.find((item) => item.status === 'Hadir');
+  const total = rows.reduce((sum, item) => sum + item.jumlah, 0);
+  const pct = Math.round(((hadir?.jumlah || 0) / total) * 100);
+  return (
+    <div>
+      <div className="relative mx-auto h-40 w-full max-w-[280px]">
+        <ResponsiveContainer width="100%" height="100%">
+          <PieChart>
+            <Pie data={rows} dataKey="jumlah" nameKey="status" startAngle={180} endAngle={0} cx="50%" cy="88%" innerRadius="95%" outerRadius="130%" paddingAngle={2} cornerRadius={8} strokeWidth={0} isAnimationActive={false}>
+              {rows.map((item) => <Cell key={item.status} fill={statusColors[item.status] || '#9aa8a0'} />)}
+            </Pie>
+          </PieChart>
+        </ResponsiveContainer>
+        <div className="pointer-events-none absolute inset-x-0 bottom-1 text-center">
+          <p className="text-4xl font-extrabold leading-none text-slate-900">{pct}%</p>
+          <p className="mt-1 text-xs text-slate-600">Sesi Hadir</p>
+        </div>
+      </div>
+      <ul className="mt-3 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-slate-700">
+        {rows.map((item) => <li key={item.status} className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-full" style={{ background: statusColors[item.status] || '#9aa8a0' }} />{item.status} ({item.jumlah})</li>)}
+      </ul>
+    </div>
+  );
+}
+
+function BarList({ rows, labelKey, valueKey, format = (v) => v, color = 'bg-brand-600' }) {
   const max = Math.max(1, ...rows.map((item) => item[valueKey]));
   return rows.map((item) => (
-    <div key={item[labelKey]} className="mb-3">
+    <div key={item[labelKey]} className="mb-3 last:mb-0">
       <div className="mb-1 flex justify-between gap-2 text-xs"><span className="truncate text-slate-700">{item[labelKey]}</span><b className="text-slate-900">{format(item[valueKey])}</b></div>
-      <div className="h-2 overflow-hidden rounded-full bg-slate-200"><div className={`h-full rounded-full ${color}`} style={{ width: `${Math.max(2, (item[valueKey] / max) * 100)}%` }} /></div>
+      <div className="h-2.5 overflow-hidden rounded-full bg-brand-50"><div className={`h-full rounded-full ${color}`} style={{ width: `${Math.max(3, (item[valueKey] / max) * 100)}%` }} /></div>
     </div>
   ));
+}
+
+function KpiCard({ label, value, sub, to, hero, loading }) {
+  if (loading) return <Skeleton className="h-36" />;
+  return (
+    <div className={`relative overflow-hidden rounded-3xl p-4 md:p-5 ${hero ? 'hero-card text-white' : 'border border-white bg-white text-slate-900'}`}>
+      <div className="flex items-start justify-between gap-2">
+        <span className={`text-xs font-semibold md:text-sm ${hero ? 'text-brand-100' : 'text-slate-700'}`}>{label}</span>
+        <Link to={to} aria-label={`Buka ${label}`} className={`grid h-8 w-8 shrink-0 place-items-center rounded-full border ${hero ? 'border-white bg-white text-brand-800' : 'border-slate-300 text-slate-700 hover:bg-brand-50'}`}>
+          <ArrowUpRight size={16} />
+        </Link>
+      </div>
+      <p className="mt-3 text-2xl font-extrabold tracking-tight md:text-3xl">{value}</p>
+      <p className={`mt-2 text-[11px] font-medium ${hero ? 'text-brand-200' : 'text-brand-700'}`}>{sub}</p>
+    </div>
+  );
 }
 
 export default function DashboardPage() {
@@ -133,7 +175,6 @@ export default function DashboardPage() {
   }, []);
 
   const kpi = data?.kpi || {};
-  const hasData = Boolean(data);
   const selectedTutorName = tutors.find((tutor) => tutor.tutor_id === filter.tutor_id)?.nama || '';
   const summaryVersion = JSON.stringify({
     month,
@@ -144,37 +185,30 @@ export default function DashboardPage() {
     kategori: data?.breakdown?.per_jenis_les,
   });
   const cards = [
-    ['Pemasukan Bulan Ini', rupiah(kpi.pemasukan_bulan_ini), kpi.delta_pemasukan_vs_bulan_lalu == null ? 'Belum ada pembanding' : `${kpi.delta_pemasukan_vs_bulan_lalu >= 0 ? '+' : ''}${kpi.delta_pemasukan_vs_bulan_lalu}% dari bulan lalu`],
-    ['Estimasi Pemasukan', rupiah(kpi.estimasi_pemasukan), `Selisih ${rupiah(kpi.selisih_estimasi)}`],
-    ['Les Terlaksana', `${kpi.les_terlaksana || 0} sesi`, 'Sesi berstatus Hadir'],
-    ['Murid Minggu Ini', `${kpi.murid_minggu_ini || 0} murid`, 'Siswa unik dalam 7 hari'],
+    ['Pemasukan Bulan Ini', rupiah(kpi.pemasukan_bulan_ini), kpi.delta_pemasukan_vs_bulan_lalu == null ? 'Belum ada pembanding' : `${kpi.delta_pemasukan_vs_bulan_lalu >= 0 ? '+' : ''}${kpi.delta_pemasukan_vs_bulan_lalu}% dari bulan lalu`, '/riwayat'],
+    ['Estimasi Pemasukan', rupiah(kpi.estimasi_pemasukan), `Selisih ${rupiah(kpi.selisih_estimasi)}`, '/riwayat'],
+    ['Les Terlaksana', `${kpi.les_terlaksana || 0} sesi`, 'Sesi berstatus Hadir', '/absensi'],
+    ['Murid Minggu Ini', `${kpi.murid_minggu_ini || 0} murid`, 'Siswa unik dalam 7 hari', '/master/siswa'],
   ];
-  const showSkeleton = loading && !hasData;
-  const quickActions = [
-    ['/absensi', ClipboardCheck, 'Catat Absensi', 'bg-blue-800 text-white hover:bg-blue-900'],
-    ['/pembayaran', PlusCircle, 'Pembayaran Baru', 'bg-emerald-700 text-white hover:bg-emerald-800'],
-    ['/estimasi-tarif', Calculator, 'Estimasi Tarif', 'border border-slate-300 bg-white text-slate-800 hover:bg-slate-50'],
-  ];
+  const showSkeleton = loading && !data;
 
   return (
     <div>
       <PageTitle
         title="Dashboard"
-        description="Pantau aktivitas belajar dan kondisi keuangan."
+        description="Pantau aktivitas belajar dan keuangan dengan mudah."
         action={
-          <div className="flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-3">
-            <CalendarDays size={16} className="text-blue-800" />
-            <input aria-label="Pilih bulan" type="month" value={month} onChange={(event) => setMonth(event.target.value)} className="h-11 border-0 bg-transparent text-sm outline-none" style={{ border: 0, boxShadow: 'none' }} />
+          <div className="flex w-full items-center gap-2 rounded-full border border-white bg-white px-4 sm:w-auto">
+            <CalendarDays size={16} className="text-brand-700" />
+            <input aria-label="Pilih bulan" type="month" value={month} onChange={(event) => setMonth(event.target.value)} className="h-11 flex-1 bg-transparent text-sm outline-none" style={{ border: 0, boxShadow: 'none', background: 'transparent' }} />
           </div>
         }
       />
 
-      <div className="mb-4 grid grid-cols-1 gap-2 sm:grid-cols-3" aria-label="Aksi cepat">
-        {quickActions.map(([to, Icon, label, style]) => (
-          <Link key={to} to={to} className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 text-sm font-semibold transition-colors ${style}`}>
-            <Icon size={18} /> {label}
-          </Link>
-        ))}
+      <div className="-mx-3 mb-4 flex gap-2 overflow-x-auto px-3 pb-1 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0" aria-label="Aksi cepat">
+        <Link to="/absensi" className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-brand-700 px-5 text-sm font-semibold text-white transition-colors hover:bg-brand-800"><ClipboardCheck size={18} /> Catat Absensi</Link>
+        <Link to="/pembayaran" className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-full border border-brand-700 bg-white px-5 text-sm font-semibold text-brand-800 transition-colors hover:bg-brand-50"><PlusCircle size={18} /> Pembayaran Baru</Link>
+        <Link to="/estimasi-tarif" className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-full border border-brand-700 bg-white px-5 text-sm font-semibold text-brand-800 transition-colors hover:bg-brand-50"><Calculator size={18} /> Estimasi Tarif</Link>
       </div>
 
       {error && <div className="mb-4"><Notice type="error">{error}</Notice></div>}
@@ -189,26 +223,14 @@ export default function DashboardPage() {
       )}
 
       <div className="mb-4 grid grid-cols-2 gap-3 xl:grid-cols-4">
-        {cards.map(([label, value, sub], index) => {
-          const Icon = kpiIcons[index];
-          return showSkeleton ? <Skeleton key={label} className="h-28" /> : (
-            <div key={label} className="rounded-2xl border border-slate-200 bg-white p-4 md:p-5">
-              <div className="flex items-center justify-between gap-2">
-                <span className="text-xs font-medium text-slate-700">{label}</span>
-                <div className={`rounded-lg p-2 ${kpiTones[index]}`}><Icon size={17} /></div>
-              </div>
-              <p className="mt-3 text-xl font-bold tracking-tight text-slate-900 md:text-2xl">{value}</p>
-              <p className="mt-1 text-[11px] text-slate-600">{sub}</p>
-            </div>
-          );
-        })}
+        {cards.map(([label, value, sub, to], index) => <KpiCard key={label} label={label} value={value} sub={sub} to={to} hero={index === 0} loading={showSkeleton} />)}
       </div>
 
       <AiSummaryCard month={month} tutorId={filter.tutor_id} tutorName={selectedTutorName} summaryVersion={summaryVersion} />
 
-      <div className="mb-3 flex flex-wrap items-end justify-between gap-3">
+      <div className="mb-3 mt-6 flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h2 className="text-lg font-bold text-slate-900">Grafik Data</h2>
+          <h2 className="text-lg font-extrabold text-slate-900">Grafik Data</h2>
           {updatedAt && <p className="text-xs text-slate-600">Diperbarui {updatedAt.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}</p>}
         </div>
         <Button variant="secondary" onClick={load} disabled={loading} aria-label="Refresh data">
@@ -237,41 +259,41 @@ export default function DashboardPage() {
       </Panel>
 
       <div className="grid gap-4 xl:grid-cols-2">
+        <Panel title="Kepadatan Les per Hari" subtitle="Semakin pekat, semakin banyak sesi Hadir.">
+          {showSkeleton ? <Skeleton className="h-44 w-full" /> : data?.grafik?.les_per_hari?.length ? <DayPills rows={data.grafik.les_per_hari} /> : <Empty />}
+        </Panel>
         <Panel title="Tren Pemasukan" subtitle="Pembayaran per rentang minggu (W1–W5).">
-          <div className="h-64">
+          <div className="h-56">
             {showSkeleton ? <Skeleton className="h-full w-full" /> : data?.grafik?.pemasukan_per_minggu?.length ? (
               <ResponsiveContainer width="100%" height="100%">
                 <AreaChart data={data.grafik.pemasukan_per_minggu} margin={{ top: 10, right: 10, left: 0, bottom: 0 }}>
                   <defs>
                     <linearGradient id="incomeFill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stopColor="#1e40af" stopOpacity={0.35} />
-                      <stop offset="100%" stopColor="#1e40af" stopOpacity={0.02} />
+                      <stop offset="0%" stopColor="#1f7a4d" stopOpacity={0.35} />
+                      <stop offset="100%" stopColor="#1f7a4d" stopOpacity={0.02} />
                     </linearGradient>
                   </defs>
-                  <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#cbd5e1" />
-                  <XAxis dataKey="minggu" tickLine={false} axisLine={false} tick={{ fill: '#475569', fontSize: 12 }} />
-                  <YAxis tickFormatter={formatAxis} tickLine={false} axisLine={false} width={44} tick={{ fill: '#475569', fontSize: 12 }} />
+                  <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#d5ded8" />
+                  <XAxis dataKey="minggu" tickLine={false} axisLine={false} tick={{ fill: '#47594f', fontSize: 12 }} />
+                  <YAxis tickFormatter={formatAxis} tickLine={false} axisLine={false} width={44} tick={{ fill: '#47594f', fontSize: 12 }} />
                   <Tooltip formatter={(value) => rupiah(value)} />
-                  <Area type="monotone" dataKey="pemasukan" stroke="#1e40af" strokeWidth={2.5} fill="url(#incomeFill)" dot={{ r: 3, fill: '#1e40af' }} isAnimationActive={false} />
+                  <Area type="monotone" dataKey="pemasukan" stroke="#1f7a4d" strokeWidth={3} fill="url(#incomeFill)" dot={{ r: 3.5, fill: '#14532d', strokeWidth: 0 }} isAnimationActive={false} />
                 </AreaChart>
               </ResponsiveContainer>
             ) : <Empty text="Belum ada data pemasukan pada periode ini." />}
           </div>
         </Panel>
-        <Panel title="Kepadatan Les per Hari" subtitle="Semakin pekat, semakin banyak sesi Hadir.">
-          {showSkeleton ? <Skeleton className="h-40 w-full" /> : data?.grafik?.les_per_hari?.length ? <DayHeat rows={data.grafik.les_per_hari} /> : <Empty />}
-        </Panel>
       </div>
 
       <div className="mt-4 grid gap-4 xl:grid-cols-3">
+        <Panel title="Rasio Kehadiran" subtitle="Status dari seluruh sesi bulan ini.">
+          {showSkeleton ? <Skeleton className="h-40 w-full" /> : <AttendanceGauge data={data?.breakdown?.per_kehadiran} />}
+        </Panel>
         <Panel title="Jenis Les" subtitle="Proporsi sesi per kategori.">
           {showSkeleton ? <Skeleton className="h-32 w-full" /> : <Donut data={data?.breakdown?.per_jenis_les} nameKey="jenis_les" />}
         </Panel>
         <Panel title="Lokasi Les" subtitle="Di tempat vs privat rumah.">
           {showSkeleton ? <Skeleton className="h-32 w-full" /> : <Donut data={data?.breakdown?.per_lokasi} nameKey="lokasi_les" labelFor={(x) => (x === 'Rumah' ? 'Privat Rumah' : 'Di Tempat')} />}
-        </Panel>
-        <Panel title="Rasio Kehadiran" subtitle="Status dari seluruh sesi bulan ini.">
-          {showSkeleton ? <Skeleton className="h-32 w-full" /> : <Donut data={data?.breakdown?.per_kehadiran} nameKey="status" />}
         </Panel>
       </div>
 
@@ -280,10 +302,10 @@ export default function DashboardPage() {
           {showSkeleton ? <Skeleton className="h-32 w-full" /> : data?.breakdown?.per_tutor?.length ? <BarList rows={data.breakdown.per_tutor.map((t) => ({ ...t, label: t.nama }))} labelKey="label" valueKey="pemasukan" format={rupiah} /> : <Empty />}
         </Panel>
         <Panel title="Pemasukan per Area" subtitle="Dari transaksi pembayaran.">
-          {showSkeleton ? <Skeleton className="h-32 w-full" /> : data?.breakdown?.per_area?.length ? <BarList rows={data.breakdown.per_area} labelKey="area" valueKey="pemasukan" format={rupiah} color="bg-emerald-600" /> : <Empty />}
+          {showSkeleton ? <Skeleton className="h-32 w-full" /> : data?.breakdown?.per_area?.length ? <BarList rows={data.breakdown.per_area} labelKey="area" valueKey="pemasukan" format={rupiah} color="bg-brand-800" /> : <Empty />}
         </Panel>
         <Panel title="Sesi per Slot Waktu" subtitle="Distribusi menurut jam jadwal.">
-          {showSkeleton ? <Skeleton className="h-32 w-full" /> : data?.breakdown?.per_slot_waktu?.length ? <BarList rows={data.breakdown.per_slot_waktu} labelKey="slot_waktu" valueKey="jumlah" format={(v) => `${v} sesi`} color="bg-violet-600" /> : <Empty />}
+          {showSkeleton ? <Skeleton className="h-32 w-full" /> : data?.breakdown?.per_slot_waktu?.length ? <BarList rows={data.breakdown.per_slot_waktu} labelKey="slot_waktu" valueKey="jumlah" format={(v) => `${v} sesi`} color="bg-brand-400" /> : <Empty />}
         </Panel>
       </div>
 
@@ -291,17 +313,17 @@ export default function DashboardPage() {
         title="Perlu Dicek"
         subtitle="Peringatan anomali yang terdeteksi oleh sistem."
         className="mt-4"
-        action={<span className="rounded-full border border-amber-300 bg-amber-50 px-3 py-1 text-xs font-semibold text-amber-800">{data?.meta?.total_peringatan || 0} peringatan</span>}
+        action={<span className="shrink-0 rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-800">{data?.meta?.total_peringatan || 0} peringatan</span>}
       >
         {showSkeleton ? <Skeleton className="h-16 w-full" /> : data?.peringatan?.length ? data.peringatan.map((alert, index) => (
-          <div key={index} className="mb-2 flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50 p-3">
+          <div key={index} className="mb-2 flex items-start gap-3 rounded-2xl bg-amber-50 p-3">
             <AlertTriangle size={17} className="mt-0.5 shrink-0 text-amber-700" />
             <div>
               <p className="text-sm font-medium text-slate-900">{alert.message}</p>
               <p className="mt-1 text-[11px] text-slate-600">{alert.type === 'SELISIH_TAGIHAN' ? alert.status : alert.type === 'PEMBAYARAN_GANDA' ? 'Transaksi duplikat' : alert.type === 'JADWAL_TANPA_ABSENSI' ? 'Jadwal tanpa absensi' : 'Nominal di luar rentang tarif'}</p>
             </div>
           </div>
-        )) : <p className="text-sm text-emerald-800">Tidak ada peringatan untuk periode ini.</p>}
+        )) : <p className="text-sm font-medium text-brand-800">Tidak ada peringatan untuk periode ini.</p>}
         {data?.meta?.total_peringatan > (data?.peringatan?.length || 0) && <p className="mt-2 text-xs text-slate-600">Menampilkan {data.peringatan.length} dari {data.meta.total_peringatan} peringatan. Peringatan keuangan diprioritaskan.</p>}
       </Panel>
     </div>

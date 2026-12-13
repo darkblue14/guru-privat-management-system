@@ -33,13 +33,13 @@ const configs = {
 };
 
 const tutorCardTones = [
-  { card: 'border-sky-200 bg-sky-50/70', icon: 'bg-sky-100 text-sky-800' },
+  { card: 'border-brand-200 bg-brand-50/70', icon: 'bg-brand-100 text-brand-800' },
   { card: 'border-violet-200 bg-violet-50/70', icon: 'bg-violet-100 text-violet-800' },
   { card: 'border-emerald-200 bg-emerald-50/70', icon: 'bg-emerald-100 text-emerald-800' },
   { card: 'border-amber-200 bg-amber-50/70', icon: 'bg-amber-100 text-amber-800' },
   { card: 'border-rose-200 bg-rose-50/70', icon: 'bg-rose-100 text-rose-800' },
   { card: 'border-cyan-200 bg-cyan-50/70', icon: 'bg-cyan-100 text-cyan-800' },
-  { card: 'border-indigo-200 bg-indigo-50/70', icon: 'bg-indigo-100 text-indigo-800' },
+  { card: 'border-brand-200 bg-brand-50/70', icon: 'bg-brand-100 text-brand-800' },
   { card: 'border-lime-200 bg-lime-50/70', icon: 'bg-lime-100 text-lime-800' },
 ];
 
@@ -244,7 +244,7 @@ export default function MasterPage() {
         type="button"
         onClick={() => openEdit(row)}
         aria-label={`Edit ${kind === 'tutor' ? row.nama : row.jadwal_id}`}
-        className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-blue-200 bg-white/80 px-3 text-sm font-semibold text-blue-800 transition hover:bg-blue-50"
+        className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-brand-200 bg-white/80 px-3 text-sm font-semibold text-brand-800 transition hover:bg-brand-50"
       >
         <Edit2 size={15} /> Edit
       </button>
@@ -265,7 +265,7 @@ export default function MasterPage() {
     const tone = tutorTone(row.tutor_id);
     const active = row.status === 'Aktif';
     return (
-      <article key={row.tutor_id} className={`min-w-0 rounded-2xl border p-4 shadow-sm transition hover:shadow-md ${tone.card}`}>
+      <article key={row.tutor_id} className={`min-w-0 rounded-3xl border p-4 shadow-sm transition hover:shadow-md ${tone.card}`}>
         <div className="mb-4 flex items-start justify-between gap-3">
           <div className="flex min-w-0 items-center gap-3">
             <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl ${tone.icon}`}><Users size={20} /></span>
@@ -291,7 +291,7 @@ export default function MasterPage() {
     const tone = tutorTone(row.tutor_id);
     const active = Boolean(row.aktif);
     return (
-      <article key={row.jadwal_id} className={`min-w-0 rounded-2xl border p-4 shadow-sm transition hover:shadow-md ${tone.card}`}>
+      <article key={row.jadwal_id} className={`min-w-0 rounded-3xl border p-4 shadow-sm transition hover:shadow-md ${tone.card}`}>
         <div className="mb-4 flex items-start justify-between gap-3">
           <div className="flex min-w-0 items-center gap-3">
             <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl ${tone.icon}`}><CalendarDays size={20} /></span>
@@ -368,7 +368,7 @@ export default function MasterPage() {
                   ))}
                 </dl>
                 <div className="flex gap-2 border-t border-slate-200 pt-3">
-                  <button type="button" onClick={() => openEdit(row)} className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-blue-200 px-3 text-sm font-semibold text-blue-800"><Edit2 size={15} /> Edit</button>
+                  <button type="button" onClick={() => openEdit(row)} className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-brand-200 px-3 text-sm font-semibold text-brand-800"><Edit2 size={15} /> Edit</button>
                   {kind === 'tarif'
                     ? <button type="button" onClick={() => deleteTarif(row)} className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-rose-200 bg-rose-50 px-3 text-sm font-semibold text-rose-800"><Trash2 size={15} /> Hapus</button>
                     : <button type="button" onClick={() => deactivate(row)} className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-rose-200 bg-rose-50 px-3 text-sm font-semibold text-rose-800"><Power size={15} /> Nonaktifkan</button>}
@@ -390,7 +390,7 @@ export default function MasterPage() {
                     {columns.map((column) => <td key={column} className="whitespace-nowrap px-4 py-3 text-slate-700">{cell(row, column)}</td>)}
                     <td className="whitespace-nowrap px-4 py-3">
                       <div className="flex gap-1">
-                        <button onClick={() => openEdit(row)} className="rounded-lg p-2 text-blue-700 hover:bg-blue-50" title="Edit"><Edit2 size={16} /></button>
+                        <button onClick={() => openEdit(row)} className="rounded-lg p-2 text-brand-700 hover:bg-brand-50" title="Edit"><Edit2 size={16} /></button>
                         {kind === 'tarif' ? (
                           <button
                             onClick={() => deleteTarif(row)}
@@ -421,7 +421,7 @@ export default function MasterPage() {
 
       {modal && (
         <div className="fixed inset-0 z-50 grid place-items-center overflow-y-auto bg-slate-900/40 p-4">
-          <form onSubmit={submit} className="my-6 w-full max-w-xl rounded-2xl bg-white p-5 shadow-xl">
+          <form onSubmit={submit} className="my-6 w-full max-w-xl rounded-3xl bg-white p-5 shadow-xl">
             <div className="mb-4 flex items-center justify-between">
               <h2 className="font-bold">{editing ? 'Edit' : 'Tambah'} {config.title}</h2>
               <button type="button" onClick={() => setModal(false)} className="text-slate-500">✕</button>

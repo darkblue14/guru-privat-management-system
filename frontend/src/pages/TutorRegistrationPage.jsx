@@ -40,8 +40,8 @@ export default function TutorRegistrationPage() {
   return <main className="grid min-h-screen place-items-center px-4 py-8">
     <section className="glass-surface w-full max-w-md rounded-3xl p-6 sm:p-8">
       <div className="mb-6 text-center">
-        <div className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-blue-800 text-white"><GraduationCap size={28} /></div>
-        <p className="mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-blue-700">Guru Privat</p>
+        <div className="mx-auto grid h-14 w-14 place-items-center rounded-3xl bg-brand-800 text-white"><GraduationCap size={28} /></div>
+        <p className="mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-brand-700">Guru Privat</p>
         <h1 className="mt-2 text-2xl font-bold tracking-tight text-slate-900">Daftar akun tutor</h1>
         <p className="mt-2 text-sm text-slate-600">Gunakan kode undangan sekali pakai dari admin.</p>
       </div>
@@ -64,7 +64,7 @@ export default function TutorRegistrationPage() {
           <span className="relative block">
             <LockKeyhole size={17} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500" />
             <input className={`${inputClass} pl-10 pr-12`} type={showPassword ? 'text' : 'password'} autoComplete="new-password" value={password} onChange={(event) => setPassword(event.target.value)} minLength={12} maxLength={72} required />
-            <button type="button" onClick={() => setShowPassword((visible) => !visible)} className="absolute right-3 top-1/2 -translate-y-1/2 rounded p-1 text-slate-500 hover:text-blue-700" aria-label={showPassword ? 'Sembunyikan password' : 'Tampilkan password'}>
+            <button type="button" onClick={() => setShowPassword((visible) => !visible)} className="absolute right-3 top-1/2 -translate-y-1/2 rounded p-1 text-slate-500 hover:text-brand-700" aria-label={showPassword ? 'Sembunyikan password' : 'Tampilkan password'}>
               {showPassword ? <EyeOff size={17} /> : <Eye size={17} />}
             </button>
           </span>
@@ -75,7 +75,7 @@ export default function TutorRegistrationPage() {
         <Button type="submit" className="w-full" loading={submitting}>Buat akun</Button>
       </form>
 
-      <p className="mt-5 text-center text-sm text-slate-600">Sudah punya akun? <Link to="/login" className="font-semibold text-blue-700 hover:underline">Masuk</Link></p>
+      <p className="mt-5 text-center text-sm text-slate-600">Sudah punya akun? <Link to="/login" className="font-semibold text-brand-700 hover:underline">Masuk</Link></p>
     </section>
   </main>;
 }

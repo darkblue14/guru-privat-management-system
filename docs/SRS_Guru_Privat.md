@@ -59,7 +59,19 @@ Catatan: Tutor tidak boleh melihat data keuangan (pembayaran, dashboard) — dij
 | NFR-05 Kompatibilitas | Chrome/Edge/Safari 2 versi terakhir, layar 320 px ke atas |
 | NFR-06 Bahasa | Semua label, pesan error, format Rp, nama hari berbahasa Indonesia |
 
-## 5. Antarmuka
+## 5. Kebutuhan Antarmuka (UI/UX)
+| ID | Kebutuhan |
+|---|---|
+| UI-01 | Gaya visual: hijau hutan, latar `#EEF1EF`, kartu putih `rounded-3xl`, tombol pil — rinci di `docs/SITEMAP_DAN_PALET.md` |
+| UI-02 | Navigasi hamburger (drawer) di semua ukuran layar; header pil melayang |
+| UI-03 | Dashboard berurutan: Aksi Cepat → KPI → Ringkasan AI → Grafik (tombol Refresh) → Perlu Dicek |
+| UI-04 | Grafik: pil per hari, area tren, gauge kehadiran, donut komposisi; data kosong memakai arsir |
+| UI-05 | Skeleton loading pada semua area data; halaman dimuat per kebutuhan |
+| UI-06 | Mobile-first: 1 kolom < 640 px, tabel master tampil sebagai kartu, tanpa scroll horizontal |
+| UI-07 | Input putih solid + border jelas; font input 16 px di HP |
+| UI-08 | Tidak menggunakan blur/backdrop-filter dan animasi berat |
+
+## 5.1 Antarmuka Sistem
 - UI: lihat `docs/SITEMAP_DAN_PALET.md`.
 - API: `/api/v1` — auth, tutor, absensi, pembayaran, riwayat, dashboard, ai, master (`tutors`, `siswa`, `tarif`, `jadwal`), health.
 

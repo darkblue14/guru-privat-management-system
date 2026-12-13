@@ -2,34 +2,38 @@
 @tailwind components;
 @tailwind utilities;
 
-:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #0f172a; font-synthesis: none; }
+:root { font-family: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif; color: #10231a; font-synthesis: none; }
 * { box-sizing: border-box; }
-body { margin: 0; min-width: 320px; background-color: #f1f5f9; }
+body { margin: 0; min-width: 320px; background-color: #eef1ef; }
 button, input, select, textarea { font: inherit; }
+html, body { overflow-x: hidden; -webkit-text-size-adjust: 100%; }
 
-/* Kolom input selalu terlihat: latar putih solid + border jelas (berlaku juga untuk input inline) */
+/* Kolom input selalu terlihat: latar putih solid + border jelas */
 input:not([type='checkbox']):not([type='radio']):not([type='range']),
 select,
 textarea {
   background-color: #ffffff;
-  border: 1px solid #94a3b8;
-  color: #0f172a;
+  border: 1px solid #a9b8af;
+  color: #10231a;
 }
-input::placeholder, textarea::placeholder { color: #64748b; }
-input:focus, select:focus, textarea:focus { border-color: #1e40af; outline: none; box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.18); }
-input:disabled, select:disabled, textarea:disabled { background-color: #e2e8f0; color: #64748b; }
+input::placeholder, textarea::placeholder { color: #5f7368; }
+input:focus, select:focus, textarea:focus { border-color: #1f7a4d; outline: none; box-shadow: 0 0 0 3px rgba(31, 122, 77, 0.18); }
+input:disabled, select:disabled, textarea:disabled { background-color: #e6ebe8; color: #5f7368; }
 
 @layer components {
-  /* Kartu solid tanpa blur agar ringan di HP */
-  .glass-surface { @apply border border-slate-200 bg-white shadow-sm; }
-  .skeleton { @apply animate-pulse rounded-lg bg-slate-200; }
+  /* Kartu putih membulat lembut, tanpa blur (ringan di HP) */
+  .glass-surface { @apply border border-white bg-white shadow-[0_1px_2px_rgba(16,35,26,0.04)]; }
+  .skeleton { @apply animate-pulse rounded-2xl bg-slate-200/80; }
+  /* Pola arsir khas gaya Donezo untuk data kosong/rendah */
+  .hatch { background-image: repeating-linear-gradient(135deg, #b6c4bb 0 1.5px, transparent 1.5px 6px); background-color: #eef1ef; }
+  /* Kartu hero hijau tua */
+  .hero-card { background: linear-gradient(150deg, #1f7a4d 0%, #14532d 55%, #0f3d27 100%); }
 }
 
-/* Cegah zoom otomatis iOS saat fokus input & cegah scroll horizontal di HP */
+/* Cegah zoom otomatis iOS saat fokus input */
 @media (max-width: 640px) {
   input, select, textarea { font-size: 16px !important; }
 }
-html, body { overflow-x: hidden; -webkit-text-size-adjust: 100%; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

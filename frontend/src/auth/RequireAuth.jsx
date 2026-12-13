@@ -7,7 +7,7 @@ export default function RequireAuth({ roles }) {
   const location = useLocation();
 
   if (loading) {
-    return <div className="grid min-h-screen place-items-center text-blue-700" role="status" aria-label="Memeriksa sesi">
+    return <div className="grid min-h-screen place-items-center text-brand-700" role="status" aria-label="Memeriksa sesi">
       <LoaderCircle className="animate-spin" size={32} />
     </div>;
   }

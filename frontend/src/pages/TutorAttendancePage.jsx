@@ -8,7 +8,7 @@ const statuses = ['Hadir', 'Izin', 'Libur'];
 const statusStyles = {
   Hadir: { selected: 'border-green-600 bg-green-600 text-white', idle: 'border-green-200 bg-green-50 text-green-700 hover:bg-green-100' },
   Izin: { selected: 'border-yellow-600 bg-yellow-600 text-white', idle: 'border-yellow-200 bg-yellow-50 text-yellow-700 hover:bg-yellow-100' },
-  Libur: { selected: 'border-blue-600 bg-blue-600 text-white', idle: 'border-blue-200 bg-blue-50 text-blue-700 hover:bg-blue-100' },
+  Libur: { selected: 'border-brand-600 bg-brand-600 text-white', idle: 'border-brand-200 bg-brand-50 text-brand-700 hover:bg-brand-100' },
 };
 
 export default function TutorAttendancePage() {
