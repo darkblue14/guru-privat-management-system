@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Download, Search, History, ChevronLeft, ChevronRight } from 'lucide-react';
 import axiosClient from '../api/axiosClient';
 import { rupiah, errorMessage } from '../utils/format';
-import { PageTitle, Panel, Button, Field, inputClass, Notice, Empty } from '../components/ui';
+import { PageTitle, Panel, Button, Field, inputClass, Notice, Empty, Select } from '../components/ui';
 
 const sessionStatusClass = (status) => {
   const colors = {
@@ -125,7 +125,7 @@ export default function RiwayatPage() {
           </Field>
           {tab === 'sesi' ? (
             <Field label="Status">
-              <select
+              <Select
                 className={inputClass}
                 value={filters.status}
                 onChange={(event) => setFilters({ ...filters, status: event.target.value })}
@@ -134,11 +134,11 @@ export default function RiwayatPage() {
                 <option>Hadir</option>
                 <option>Izin</option>
                 <option>Libur</option>
-              </select>
+              </Select>
             </Field>
           ) : (
             <Field label="Metode">
-              <select
+              <Select
                 className={inputClass}
                 value={filters.metode}
                 onChange={(event) => setFilters({ ...filters, metode: event.target.value })}
@@ -146,13 +146,13 @@ export default function RiwayatPage() {
                 <option value="">Semua metode</option>
                 <option>Transfer</option>
                 <option>Cash</option>
-              </select>
+              </Select>
             </Field>
           )}
         </div>
 
         <div className="mt-3 flex flex-wrap items-center gap-2">
-          <select
+          <Select
             aria-label="Jenis les"
             className={`${inputClass} max-w-[170px]`}
             value={filters.jenis_les}
@@ -161,9 +161,9 @@ export default function RiwayatPage() {
             <option value="">Semua jenis les</option>
             <option>Calistung</option>
             <option>Mapel</option>
-          </select>
+          </Select>
           {tab === 'pembayaran' && (
-            <select
+            <Select
               aria-label="Periode"
               className={`${inputClass} max-w-[170px]`}
               value={filters.periode}
@@ -172,7 +172,7 @@ export default function RiwayatPage() {
               <option value="">Semua periode</option>
               <option>Bulanan</option>
               <option>Harian</option>
-            </select>
+            </Select>
           )}
           <Button onClick={() => load(1)}><Search size={16} /> Terapkan Filter</Button>
           <Button

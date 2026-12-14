@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Calculator, Clock3, Info, MapPin } from 'lucide-react';
 import axiosClient from '../api/axiosClient';
 import { rupiah, errorMessage } from '../utils/format';
-import { PageTitle, Panel, Button, Field, Notice, Segmented, locationOptions, lokasiLabel, inputClass } from '../components/ui';
+import { PageTitle, Panel, Button, Field, Notice, Segmented, locationOptions, lokasiLabel, inputClass, Select } from '../components/ui';
 
 const jenisOptions = [
   { value: 'Calistung', label: 'Calistung - Baca, Tulis, Hitung (PAUD / TK / SD Kelas 1-2)' },
@@ -116,9 +116,9 @@ export default function EstimasiTarifPage() {
         <Panel title="Detail Les" subtitle="Lengkapi pilihan untuk melihat saran tarif.">
           <div className="space-y-4">
             <Field label="Jenis Les" required>
-              <select className={inputClass} value={form.jenis_les} onChange={(event) => updateJenis(event.target.value)}>
+              <Select className={inputClass} value={form.jenis_les} onChange={(event) => updateJenis(event.target.value)}>
                 {jenisOptions.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
-              </select>
+              </Select>
             </Field>
 
             <div>
@@ -136,16 +136,16 @@ export default function EstimasiTarifPage() {
             ) : (
               <>
                 <Field label="Lama Belajar" required>
-                  <select className={inputClass} value={form.durasi_menit} onChange={(event) => updateValue('durasi_menit', Number(event.target.value))}>
+                  <Select className={inputClass} value={form.durasi_menit} onChange={(event) => updateValue('durasi_menit', Number(event.target.value))}>
                     {durations.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
-                  </select>
+                  </Select>
                 </Field>
                 <Field label="Jarak / Lama Perjalanan Tutor ke Rumah Siswa" required>
                   <div className="relative">
                     <MapPin size={16} className="pointer-events-none absolute left-3 top-3.5 text-slate-500" />
-                    <select className={`${inputClass} pl-9`} value={form.jarak_km} onChange={(event) => updateValue('jarak_km', Number(event.target.value))}>
+                    <Select className={`${inputClass} pl-9`} value={form.jarak_km} onChange={(event) => updateValue('jarak_km', Number(event.target.value))}>
                       {travelOptions.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
-                    </select>
+                    </Select>
                   </div>
                   <span className="mt-1.5 flex items-start gap-1.5 text-xs leading-5 text-slate-600">
                     <Clock3 size={14} className="mt-0.5 shrink-0" />

@@ -1,4 +1,5 @@
-import { Loader2, AlertCircle, CheckCircle2, Info } from 'lucide-react';
+import { Children, isValidElement, useEffect, useRef, useState } from 'react';
+import { Loader2, AlertCircle, CheckCircle2, Info, Check, ChevronDown } from 'lucide-react';
 
 export function PageTitle({ title, description, action }) {
   return <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
@@ -88,4 +89,91 @@ export function Segmented({ options, value, onChange, labelledBy, ariaLabel, cla
       return <button key={item.value} type="button" aria-pressed={active} onClick={() => onChange(item.value)} className={`min-h-11 rounded-full px-3 text-sm font-semibold transition-colors ${active ? 'bg-brand-50 text-slate-900 shadow-sm' : 'text-brand-950 hover:bg-brand-200'}`}>{item.label}</button>;
     })}
   </div>;
+}
+
+// Dropdown kustom (pengganti <select>): API sama, children berupa <option>.
+// Hover & klik berwarna, panah tidak mepet kanan dan berputar saat terbuka.
+export function Select({ value, onChange, children, className = '', required = false, disabled = false, id, ...rest }) {
+  const [open, setOpen] = useState(false);
+  const [cursor, setCursor] = useState(-1);
+  const box = useRef(null);
+  const options = Children.toArray(children).filter(isValidElement).map((el) => ({
+    value: String(el.props.value ?? (typeof el.props.children === 'string' ? el.props.children : Children.toArray(el.props.children).join(''))),
+    label: el.props.children,
+    disabled: el.props.disabled,
+  }));
+  const current = String(value ?? '');
+  const selected = options.find((o) => o.value === current);
+  const wrapperClass = (className.match(/(?:^|\s)(flex-1|max-w-\S+|w-\S+)/g) || []).join(' ');
+  const triggerClass = className.split(/\s+/).filter((token) => /^pl-\d+$/.test(token)).join(' ');
+
+  useEffect(() => {
+    if (!open) return undefined;
+    const onDown = (e) => { if (box.current && !box.current.contains(e.target)) setOpen(false); };
+    document.addEventListener('mousedown', onDown);
+    document.addEventListener('touchstart', onDown);
+    return () => { document.removeEventListener('mousedown', onDown); document.removeEventListener('touchstart', onDown); };
+  }, [open]);
+
+  const pick = (o) => {
+    if (o.disabled) return;
+    onChange?.({ target: { value: o.value } });
+    setOpen(false);
+  };
+
+  const onKeyDown = (e) => {
+    if (disabled) return;
+    if (e.key === 'Escape') { setOpen(false); return; }
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      if (!open) { setOpen(true); setCursor(options.findIndex((o) => o.value === current)); return; }
+      const step = e.key === 'ArrowDown' ? 1 : -1;
+      setCursor((c) => (c + step + options.length) % options.length);
+    } else if ((e.key === 'Enter' || e.key === ' ') && open && cursor >= 0) {
+      e.preventDefault();
+      pick(options[cursor]);
+    }
+  };
+
+  return (
+    <div ref={box} className={`relative min-w-0 ${wrapperClass}`}>
+      <button
+        type="button"
+        id={id}
+        disabled={disabled}
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        onClick={() => { setOpen((v) => !v); setCursor(options.findIndex((o) => o.value === current)); }}
+        onKeyDown={onKeyDown}
+        className={`flex min-h-11 w-full items-center justify-between gap-3 rounded-2xl border bg-white pl-3 pr-4 text-left text-sm transition-colors disabled:cursor-not-allowed disabled:bg-slate-100 ${open ? 'border-brand-600 bg-brand-50 ring-2 ring-brand-200' : 'border-slate-400 hover:bg-brand-50 active:bg-brand-100'} ${selected && selected.value !== '' ? 'text-slate-900' : 'text-slate-600'} ${triggerClass}`}
+        {...rest}
+      >
+        <span className="min-w-0 flex-1 truncate">{selected ? selected.label : '\u00a0'}</span>
+        <ChevronDown size={18} className={`shrink-0 text-brand-700 transition-transform ${open ? 'rotate-180' : ''}`} />
+      </button>
+      {required && <input tabIndex={-1} aria-hidden="true" required value={current} onChange={() => {}} className="pointer-events-none absolute inset-x-0 bottom-0 h-px opacity-0" style={{ border: 0 }} />}
+      {open && (
+        <div role="listbox" className="absolute left-0 right-0 top-full z-30 mt-2 max-h-64 overflow-y-auto rounded-2xl border border-slate-100 bg-white p-1.5 shadow-[0_12px_32px_rgba(16,35,26,0.16)]">
+          {options.map((o, index) => {
+            const active = o.value === current;
+            return (
+              <button
+                key={o.value + index}
+                type="button"
+                role="option"
+                aria-selected={active}
+                disabled={o.disabled}
+                onClick={() => pick(o)}
+                onMouseEnter={() => setCursor(index)}
+                className={`flex min-h-11 w-full items-center justify-between gap-2 rounded-xl px-3 py-2 text-left text-sm transition-colors active:bg-brand-200 disabled:opacity-40 ${active ? 'bg-brand-100 font-semibold text-brand-900' : cursor === index ? 'bg-brand-50 text-slate-900' : 'text-slate-700 hover:bg-brand-50'}`}
+              >
+                <span className="min-w-0 break-words">{o.label}</span>
+                {active && <Check size={16} className="shrink-0 text-brand-700" />}
+              </button>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
 }

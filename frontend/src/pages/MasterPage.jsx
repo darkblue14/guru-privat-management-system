@@ -3,7 +3,7 @@ import { useParams } from 'react-router-dom';
 import { Plus, Search, Edit2, Power, Trash2, Users, GraduationCap, Tags, CalendarDays } from 'lucide-react';
 import axiosClient from '../api/axiosClient';
 import { rupiah, errorMessage } from '../utils/format';
-import { PageTitle, Panel, Button, Field, Segmented, locationOptions, lokasiLabel, inputClass, Notice, Empty } from '../components/ui';
+import { PageTitle, Panel, Button, Field, Segmented, locationOptions, lokasiLabel, inputClass, Notice, Empty, Select } from '../components/ui';
 
 const configs = {
   tutor: {
@@ -167,46 +167,46 @@ export default function MasterPage() {
   const renderField = ([key, label, type]) => (
     <Field key={key} label={label} required group={type === 'lokasi'}>
       {type === 'jenis' ? (
-        <select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
+        <Select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
           <option value="">Pilih jenis</option><option>Calistung</option><option>Mapel</option>
-        </select>
+        </Select>
       ) : type === 'lokasi' ? (
         <Segmented ariaLabel={label} value={form[key]} onChange={(value) => setForm({ ...form, [key]: value })} options={locationOptions} />
       ) : type === 'status' ? (
-        <select className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
+        <Select className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
           <option>Aktif</option><option>Nonaktif</option>
-        </select>
+        </Select>
       ) : type === 'area' ? (
-        <select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
+        <Select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
           <option value="">Pilih area</option><option>Tegalglagah</option><option>Luar</option>
-        </select>
+        </Select>
       ) : type === 'durasi' ? (
-        <select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
+        <Select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
           <option value="">Pilih durasi</option><option>30-45</option><option>45-90</option>
-        </select>
+        </Select>
       ) : type === 'hari' ? (
-        <select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
+        <Select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
           <option value="">Pilih hari</option>
           {['Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu', 'Minggu'].map((day) => <option key={day}>{day}</option>)}
-        </select>
+        </Select>
       ) : type === 'tipe' ? (
-        <select className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
+        <Select className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
           <option>Individual</option><option>Kelompok</option>
-        </select>
+        </Select>
       ) : type === 'aktif' ? (
-        <select className={inputClass} value={String(form[key])} onChange={(event) => setForm({ ...form, [key]: event.target.value === 'true' })}>
+        <Select className={inputClass} value={String(form[key])} onChange={(event) => setForm({ ...form, [key]: event.target.value === 'true' })}>
           <option value="true">Aktif</option><option value="false">Nonaktif</option>
-        </select>
+        </Select>
       ) : type === 'tutor' ? (
-        <select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
+        <Select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
           <option value="">Pilih tutor</option>
           {tutors.map((tutor) => <option key={tutor.tutor_id} value={tutor.tutor_id}>{tutor.tutor_id} - {tutor.nama}</option>)}
-        </select>
+        </Select>
       ) : type === 'siswa' ? (
-        <select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
+        <Select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
           <option value="">Pilih siswa</option>
           {students.map((student) => <option key={student.siswa_id} value={student.siswa_id}>{student.siswa_id} - {student.nama}</option>)}
-        </select>
+        </Select>
       ) : (
         <input
           required={type !== 'text' || ['nama', 'alamat', 'wilayah'].includes(key)}

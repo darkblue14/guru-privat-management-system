@@ -12,7 +12,7 @@ import {
 import { Area, AreaChart, CartesianGrid, Cell, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import axiosClient from '../api/axiosClient';
 import { rupiah, monthNow, errorMessage } from '../utils/format';
-import { PageTitle, Panel, Button, Notice, Empty, Skeleton, inputClass } from '../components/ui';
+import { PageTitle, Panel, Button, Notice, Empty, Skeleton, inputClass, Select } from '../components/ui';
 import AiSummaryCard from '../components/AiSummaryCard';
 
 const donutColors = ['#14532d', '#2a9460', '#7fcb9f', '#d97706', '#9aa8a0'];
@@ -240,20 +240,20 @@ export default function DashboardPage() {
 
       <Panel className="mb-4">
         <div className="grid gap-3 sm:grid-cols-4">
-          <select aria-label="Filter tutor" className={inputClass} value={filter.tutor_id} onChange={(event) => setFilter({ ...filter, tutor_id: event.target.value })}>
+          <Select aria-label="Filter tutor" className={inputClass} value={filter.tutor_id} onChange={(event) => setFilter({ ...filter, tutor_id: event.target.value })}>
             <option value="">Semua tutor</option>
             {tutors.map((tutor) => <option key={tutor.tutor_id} value={tutor.tutor_id}>{tutor.nama}</option>)}
-          </select>
-          <select aria-label="Filter jenis les" className={inputClass} value={filter.jenis_les} onChange={(event) => setFilter({ ...filter, jenis_les: event.target.value })}>
+          </Select>
+          <Select aria-label="Filter jenis les" className={inputClass} value={filter.jenis_les} onChange={(event) => setFilter({ ...filter, jenis_les: event.target.value })}>
             <option value="">Semua jenis les</option>
             <option>Calistung</option>
             <option>Mapel</option>
-          </select>
-          <select aria-label="Filter area" className={inputClass} value={filter.area} onChange={(event) => setFilter({ ...filter, area: event.target.value })}>
+          </Select>
+          <Select aria-label="Filter area" className={inputClass} value={filter.area} onChange={(event) => setFilter({ ...filter, area: event.target.value })}>
             <option value="">Semua area</option>
             <option>Tegalglagah</option>
             <option>Luar</option>
-          </select>
+          </Select>
           <Button onClick={load}>Terapkan</Button>
         </div>
       </Panel>

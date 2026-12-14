@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Plus, Save, CalendarDays, Clock } from 'lucide-react';
 import axiosClient from '../api/axiosClient';
 import { today, errorMessage } from '../utils/format';
-import { PageTitle, Panel, Button, Field, inputClass, Notice, Empty } from '../components/ui';
+import { PageTitle, Panel, Button, Field, inputClass, Notice, Empty, Select } from '../components/ui';
 
 const attendanceButtonStyles = {
   Hadir: {
@@ -151,12 +151,12 @@ export default function AbsensiPage() {
             </div>
           </Field>
           <Field label="Filter Tutor">
-            <select value={tutor} onChange={(event) => setTutor(event.target.value)} className={inputClass}>
+            <Select value={tutor} onChange={(event) => setTutor(event.target.value)} className={inputClass}>
               <option value="">Semua tutor</option>
               {tutors.map((item) => (
                 <option key={item.tutor_id} value={item.tutor_id}>{item.nama}</option>
               ))}
-            </select>
+            </Select>
           </Field>
         </div>
         <div className="mt-4 flex flex-wrap gap-2 text-xs">
@@ -233,7 +233,7 @@ export default function AbsensiPage() {
             </div>
             <div className="space-y-3">
               <Field label="Siswa" required>
-                <select
+                <Select
                   required
                   className={inputClass}
                   value={extra.siswa_id}
@@ -243,10 +243,10 @@ export default function AbsensiPage() {
                   {students.map((item) => (
                     <option key={item.siswa_id} value={item.siswa_id}>{item.siswa_id} - {item.nama}</option>
                   ))}
-                </select>
+                </Select>
               </Field>
               <Field label="Tutor" required>
-                <select
+                <Select
                   required
                   className={inputClass}
                   value={extra.tutor_id}
@@ -256,10 +256,10 @@ export default function AbsensiPage() {
                   {tutors.filter((item) => item.status === 'Aktif').map((item) => (
                     <option key={item.tutor_id} value={item.tutor_id}>{item.nama}</option>
                   ))}
-                </select>
+                </Select>
               </Field>
               <Field label="Status">
-                <select
+                <Select
                   className={inputClass}
                   value={extra.status}
                   onChange={(event) => setExtra({ ...extra, status: event.target.value })}
@@ -267,7 +267,7 @@ export default function AbsensiPage() {
                   <option>Hadir</option>
                   <option>Izin</option>
                   <option>Libur</option>
-                </select>
+                </Select>
               </Field>
               <Field label="Catatan">
                 <input
