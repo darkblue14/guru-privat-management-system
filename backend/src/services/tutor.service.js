@@ -13,7 +13,7 @@ exports.schedules = async (tutorId) => prisma.jadwal.findMany({
     jam_mulai: true,
     slot_waktu: true,
     tipe_sesi: true,
-    siswa: { select: { siswa_id: true, nama: true, jenis_les: true } },
+    siswa: { select: { siswa_id: true, nama: true, jenis_les: true, lokasi_les: true, tarif: true } },
   },
   orderBy: [{ hari: 'asc' }, { jam_mulai: 'asc' }],
 });
@@ -32,7 +32,7 @@ exports.attendanceForDate = async (tutorId, dateString) => {
         jadwal_id: true,
         siswa_id: true,
         jam_mulai: true,
-        siswa: { select: { nama: true, jenis_les: true } },
+        siswa: { select: { nama: true, jenis_les: true, lokasi_les: true, tarif: true } },
       },
       orderBy: { jam_mulai: 'asc' },
     }),
@@ -47,9 +47,13 @@ exports.attendanceForDate = async (tutorId, dateString) => {
       jadwal_id: schedule.jadwal_id,
       siswa_id: schedule.siswa_id,
       siswa_nama: schedule.siswa.nama,
-      jenis_les: schedule.siswa.jenis_les,
+      jenis_les: session?.jenis_les || schedule.siswa.jenis_les,
+      lokasi_les: session?.lokasi_les || schedule.siswa.lokasi_les,
+      tarif: session?.tarif_dipakai ?? schedule.siswa.tarif,
+      tarif_default: schedule.siswa.tarif,
       jam_mulai: schedule.jam_mulai,
       sesi_id: session?.sesi_id || null,
+      bayar_id: session?.bayar_id || null,
       status: session?.status || '',
       catatan: session?.catatan || '',
     };
@@ -80,4 +84,22 @@ exports.saveAttendance = async (tutorId, payload) => {
 
     return results;
   }, { timeout: 30000 });
+};
+
+exports.saveExtraAttendance = async (tutorId, item) => {
+  const student = await prisma.siswa.findUnique({
+    where: { siswa_id: item.siswa_id },
+    select: { siswa_id: true, tutor_id: true, status: true },
+  });
+  if (!student || student.status !== 'Aktif') {
+    throw new AppError('Siswa tidak ditemukan atau sudah nonaktif.', 404, 'STUDENT_NOT_FOUND');
+  }
+  if (student.tutor_id !== tutorId) {
+    throw new AppError('Siswa ini bukan binaan akun tutor Anda.', 403, 'FORBIDDEN');
+  }
+  return saveOne(prisma, {
+    ...item,
+    jadwal_id: null,
+    tutor_id: tutorId,
+  });
 };

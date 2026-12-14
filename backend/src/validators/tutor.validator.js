@@ -7,11 +7,16 @@ const isoDate = Joi.string().pattern(/^\d{4}-\d{2}-\d{2}$/).custom((value, helpe
   }
   return value;
 }).messages({ 'date.format': 'Tanggal tidak valid.' });
+
 const date = isoDate.required();
+
 const attendanceItem = Joi.object({
   jadwal_id: Joi.string().trim().max(20).required(),
   tanggal: date,
   status: Joi.string().valid('Hadir', 'Izin', 'Libur').required(),
+  tarif_dipakai: Joi.number().integer().min(1000).max(10000000).optional(),
+  jenis_les: Joi.string().valid('Calistung', 'Mapel').optional(),
+  lokasi_les: Joi.string().valid('Tempat', 'Rumah').optional(),
   catatan: Joi.string().allow('', null).max(500).optional(),
 });
 
@@ -20,3 +25,12 @@ exports.saveAttendance = Joi.alternatives().try(
   attendanceItem,
   Joi.array().items(attendanceItem).min(1).max(100),
 );
+exports.extraAttendance = Joi.object({
+  siswa_id: Joi.string().trim().max(20).required(),
+  tanggal: date,
+  status: Joi.string().valid('Hadir', 'Izin', 'Libur').required(),
+  tarif_dipakai: Joi.number().integer().min(1000).max(10000000).optional(),
+  jenis_les: Joi.string().valid('Calistung', 'Mapel').optional(),
+  lokasi_les: Joi.string().valid('Tempat', 'Rumah').optional(),
+  catatan: Joi.string().allow('', null).max(500).optional(),
+});

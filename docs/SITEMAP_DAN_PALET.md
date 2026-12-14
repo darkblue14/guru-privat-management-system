@@ -29,19 +29,20 @@ ADMIN
 │           └ Breakdown tutor / area / slot waktu (bar pil)
 │        5. Perlu Dicek (anomali)
 ├── Operasional
-│   ├── Absensi (/absensi)
-│   ├── Pembayaran (/pembayaran)
-│   ├── Riwayat (/riwayat) — tab Sesi/Pembayaran, Export CSV
-│   └── Estimasi Tarif (/estimasi-tarif)
+│   ├── Absensi (/absensi)               ← hadir + tarif sesi + tombol Estimasi AI inline + Tambah Sesi
+│   ├── Pembayaran (/pembayaran)         ← pilih siswa → pilih sesi (sheet) → total otomatis
+│   ├── Riwayat (/riwayat)               ← tab Sesi (status Lunas/Belum) & Pembayaran, Export CSV
+│   └── Estimasi Tarif (/estimasi-tarif) ← kalkulator cepat 4 parameter ML AE
 └── Data Master
     ├── Tutor (/master/tutor)
     ├── Siswa (/master/siswa)
     ├── Tarif (/master/tarif)
     └── Jadwal (/master/jadwal)
 
-TUTOR (tab sederhana)
+TUTOR (3 tab pil sederhana)
 ├── Jadwal (/tutor/jadwal)
-└── Absensi (/tutor/absensi)
+├── Absensi (/tutor/absensi)             ← hadir + atur tarif sesi + Estimasi AI inline + Tambah Sesi
+└── Pembayaran (/tutor/pembayaran)       ← pilih siswa binaan → pilih sesi (sheet) → total otomatis
 ```
 
 ## 3. Palet Warna
@@ -71,7 +72,10 @@ Gradient hero: `150deg  #1F7A4D → #14532D → #0F3D27`.
 | Tombol | pil (`rounded-full`), tinggi ≥ 44 px; primary = hijau solid, secondary = outline hijau |
 | Input | `rounded-2xl`, putih, border jelas, font 16 px di HP (cegah zoom iOS) |
 | Header | pil putih melayang, tombol hamburger bulat di kiri, avatar di kanan |
-| Menu aktif | latar `brand-50` + garis hijau di kiri |
+| Menu aktif | solid hijau (`brand-700`, teks putih); hover solid hijau muda (`brand-100`), tanpa garis kiri |
+| Switch pilihan | pil hijau (`Segmented`) untuk Periode/Metode (`Transfer`/`Cash`) & Tempat Belajar (`Di Tempat Les` / `Di Tempat Pelajar`) |
+| Dropdown | kustom (`Select`): daftar kartu putih berbayangan lembut, hover/klik berwarna, ikon panah tidak mepet kanan |
+| Pemilih sesi / modal | `Sheet`: bottom sheet (naik dari bawah) di HP, dialog overlay di tengah pada desktop (≥ md) |
 | KPI | kartu pertama hero hijau gradient; lainnya putih; tombol panah bulat ke halaman terkait |
 | Grafik | pil (bar membulat penuh), donut dengan sudut membulat, gauge setengah lingkaran, arsir untuk data kosong |
 | Loading | skeleton (`animate-pulse`) mengikuti bentuk kartu |

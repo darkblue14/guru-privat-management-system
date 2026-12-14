@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Download, Search, History, ChevronLeft, ChevronRight } from 'lucide-react';
 import axiosClient from '../api/axiosClient';
 import { rupiah, errorMessage } from '../utils/format';
-import { PageTitle, Panel, Button, Field, inputClass, Notice, Empty, Select } from '../components/ui';
+import { PageTitle, Panel, Button, Field, inputClass, Notice, Empty, Select, Skeleton, lokasiLabel } from '../components/ui';
 
 const sessionStatusClass = (status) => {
   const colors = {
@@ -23,7 +23,6 @@ export default function RiwayatPage() {
     selesai: '',
     status: '',
     metode: '',
-    periode: '',
     jenis_les: '',
   });
   const [loading, setLoading] = useState(false);
@@ -162,23 +161,11 @@ export default function RiwayatPage() {
             <option>Calistung</option>
             <option>Mapel</option>
           </Select>
-          {tab === 'pembayaran' && (
-            <Select
-              aria-label="Periode"
-              className={`${inputClass} max-w-[170px]`}
-              value={filters.periode}
-              onChange={(event) => setFilters({ ...filters, periode: event.target.value })}
-            >
-              <option value="">Semua periode</option>
-              <option>Bulanan</option>
-              <option>Harian</option>
-            </Select>
-          )}
           <Button onClick={() => load(1)}><Search size={16} /> Terapkan Filter</Button>
           <Button
             variant="secondary"
             onClick={() => {
-              setFilters({ search: '', mulai: '', selesai: '', status: '', metode: '', periode: '', jenis_les: '' });
+              setFilters({ search: '', mulai: '', selesai: '', status: '', metode: '', jenis_les: '' });
               setTimeout(() => load(1), 0);
             }}
           >
@@ -197,7 +184,7 @@ export default function RiwayatPage() {
         </div>
 
         {loading ? (
-          <div className="p-10 text-center text-sm text-slate-500">Memuat data...</div>
+          <div className="space-y-2 p-4">{[0, 1, 2, 3].map((i) => <Skeleton key={i} className="h-14" />)}</div>
         ) : !data.length ? (
           <div className="p-4"><Empty /></div>
         ) : (
@@ -207,8 +194,8 @@ export default function RiwayatPage() {
                 <thead className="bg-slate-50 text-xs text-slate-600">
                   <tr>
                     {(tab === 'sesi'
-                      ? ['Tanggal', 'Siswa', 'Tutor', 'Jenis Les', 'Status', 'Tarif']
-                      : ['Tanggal Bayar', 'Siswa', 'Periode', 'Metode', 'Nominal', 'Dicatat Oleh']
+                      ? ['Tanggal', 'Siswa', 'Tutor', 'Detail Sesi', 'Status', 'Tarif', 'Pembayaran']
+                      : ['Tanggal Bayar', 'Siswa', 'Cakupan', 'Metode', 'Nominal', 'Dicatat Oleh']
                     ).map((column) => <th key={column} className="px-5 py-3 font-semibold">{column}</th>)}
                   </tr>
                 </thead>
@@ -223,9 +210,21 @@ export default function RiwayatPage() {
                             <p className="text-xs text-slate-500">{row.siswa_id}</p>
                           </td>
                           <td className="px-5 py-3">{row.tutor?.nama || row.tutor_id}</td>
-                          <td className="px-5 py-3">{row.siswa?.jenis_les || '-'}</td>
+                          <td className="px-5 py-3">
+                            <span>{row.jenis_les || row.siswa?.jenis_les || '-'}</span>
+                            <p className="text-xs text-slate-500">{lokasiLabel(row.lokasi_les || row.siswa?.lokasi_les || '-')}</p>
+                          </td>
                           <td className="px-5 py-3"><span className={sessionStatusClass(row.status)}>{row.status}</span></td>
-                          <td className="px-5 py-3">{rupiah(row.tarif_dipakai)}</td>
+                          <td className="px-5 py-3 tabular-nums">{rupiah(row.tarif_dipakai)}</td>
+                          <td className="px-5 py-3">
+                            {row.status !== 'Hadir' ? (
+                              <span className="text-xs text-slate-500">-</span>
+                            ) : row.bayar_id ? (
+                              <span className="inline-flex rounded-full bg-brand-100 px-2.5 py-0.5 text-xs font-semibold text-brand-900">Lunas</span>
+                            ) : (
+                              <span className="inline-flex rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-semibold text-amber-800">Belum bayar</span>
+                            )}
+                          </td>
                         </>
                       ) : (
                         <>
@@ -234,7 +233,7 @@ export default function RiwayatPage() {
                             <b>{row.siswa?.nama || row.siswa_id}</b>
                             <p className="text-xs text-slate-500">{row.siswa_id}</p>
                           </td>
-                          <td className="px-5 py-3">{row.periode}</td>
+                          <td className="px-5 py-3">{row._count?.sesi ? `${row._count.sesi} sesi` : row.periode}</td>
                           <td className="px-5 py-3">{row.metode}</td>
                           <td className="px-5 py-3 font-semibold tabular-nums">{rupiah(row.nominal)}</td>
                           <td className="px-5 py-3">{row.dicatat_oleh}</td>
@@ -248,24 +247,31 @@ export default function RiwayatPage() {
 
             <div className="space-y-2 p-3 md:hidden">
               {data.map((row, index) => (
-                <div key={row.sesi_id || row.bayar_id || index} className="rounded-xl border border-slate-100 p-3">
+                <div key={row.sesi_id || row.bayar_id || index} className="rounded-2xl border border-slate-200 p-3">
                   <div className="flex items-start justify-between gap-2">
-                    <div>
-                      <p className="font-semibold">{row.siswa?.nama || row.siswa_id}</p>
-                      <p className="mt-1 text-xs text-slate-600">
+                    <div className="min-w-0">
+                      <p className="truncate font-semibold text-slate-900">{row.siswa?.nama || row.siswa_id}</p>
+                      <p className="mt-0.5 text-xs text-slate-600">
                         {new Date(tab === 'sesi' ? row.tanggal : row.tanggal_bayar).toLocaleDateString('id-ID')}
                       </p>
                     </div>
                     {tab === 'sesi' ? (
-                      <span className={sessionStatusClass(row.status)}>{row.status}</span>
+                      <div className="flex shrink-0 items-center gap-1.5">
+                        <span className={sessionStatusClass(row.status)}>{row.status}</span>
+                        {row.status === 'Hadir' && (
+                          <span className={`inline-flex rounded-full px-2 py-0.5 text-[11px] font-semibold ${row.bayar_id ? 'bg-brand-100 text-brand-900' : 'bg-amber-100 text-amber-800'}`}>
+                            {row.bayar_id ? 'Lunas' : 'Belum'}
+                          </span>
+                        )}
+                      </div>
                     ) : (
-                      <b className="text-sm">{rupiah(row.nominal)}</b>
+                      <b className="shrink-0 text-sm tabular-nums text-slate-900">{rupiah(row.nominal)}</b>
                     )}
                   </div>
                   <p className="mt-2 text-xs text-slate-600">
                     {tab === 'sesi'
-                      ? `Tutor: ${row.tutor?.nama || row.tutor_id} · ${row.siswa?.jenis_les || '-'}`
-                      : `${row.periode} · ${row.metode}`}
+                      ? `${row.jenis_les || row.siswa?.jenis_les || '-'} · ${lokasiLabel(row.lokasi_les || row.siswa?.lokasi_les || '-')} · ${rupiah(row.tarif_dipakai)} · ${row.tutor?.nama || row.tutor_id}`
+                      : `${row._count?.sesi ? `${row._count.sesi} sesi` : row.periode} · ${row.metode}`}
                   </p>
                 </div>
               ))}

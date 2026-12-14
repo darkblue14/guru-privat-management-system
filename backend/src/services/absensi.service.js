@@ -57,13 +57,18 @@ async function saveOne(tx, item, generateSesiId = createIdGenerator('sesi', tx))
     : await tx.sesi.findFirst({
       where: { tanggal, siswa_id: item.siswa_id, jadwal_id: item.jadwal_id || null },
     });
+  if (existing?.bayar_id) {
+    throw new AppError('Sesi ini sudah dibayar sehingga absensinya tidak dapat diubah.', 409, 'SESSION_ALREADY_PAID');
+  }
   const data = {
     jadwal_id: item.jadwal_id || null,
     siswa_id: item.siswa_id,
     tutor_id: item.tutor_id,
     tanggal,
     status: item.status,
-    tarif_dipakai: student.tarif,
+    tarif_dipakai: item.tarif_dipakai ?? existing?.tarif_dipakai ?? student.tarif,
+    jenis_les: item.jenis_les ?? existing?.jenis_les ?? student.jenis_les,
+    lokasi_les: item.lokasi_les ?? existing?.lokasi_les ?? student.lokasi_les,
     catatan: item.catatan || null,
   };
 

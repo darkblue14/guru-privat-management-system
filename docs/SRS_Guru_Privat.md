@@ -11,7 +11,7 @@
 | Aktor | Hak akses |
 |---|---|
 | Admin | Seluruh modul |
-| Tutor | Jadwal & absensi miliknya sendiri (lihat bagian 3.2) |
+| Tutor | Jadwal, absensi (termasuk sesi tambahan & tarif sesi), estimasi tarif, dan catat pembayaran khusus siswa binaannya sendiri (lihat bagian 3.2) |
 Asumsi: autentikasi berbasis cookie sesi; tutor mendaftar dengan kode undangan; semua teks UI berbahasa Indonesia.
 
 ## 3. Kebutuhan Fungsional
@@ -28,22 +28,25 @@ Asumsi: autentikasi berbasis cookie sesi; tutor mendaftar dengan kode undangan; 
 | ID | Kebutuhan | Status |
 |---|---|---|
 | FR-T01 | Tutor melihat daftar jadwal aktif miliknya (`GET /tutor/schedules`) | ✅ Ada |
-| FR-T02 | Tutor mencatat absensi (Hadir/Izin/Libur + catatan) hanya untuk jadwal miliknya (`GET/POST /tutor/attendance`) | ✅ Ada |
+| FR-T02 | Tutor mencatat absensi (Hadir/Izin/Libur + tarif sesi + tipe/tempat belajar + catatan) hanya untuk jadwal miliknya (`GET/POST /tutor/attendance`) | ✅ Ada |
 | FR-T03 | Tutor melihat riwayat absensinya sendiri | ❌ Belum |
-| FR-T04 | Tutor melihat daftar siswa binaannya (read-only) | ❌ Belum |
-| FR-T05 | Tutor mencatat sesi tambahan di luar jadwal | ❌ Belum |
+| FR-T04 | Tutor melihat daftar siswa binaannya (read-only) | ✅ Ada (dipakai di alur pembayaran & sesi tambahan via `GET /tutor/students`) |
+| FR-T05 | Tutor mencatat sesi tambahan di luar jadwal (`POST /tutor/attendance/extra`) | ✅ Ada |
 | FR-T06 | Tutor melihat rekap sesi bulan berjalan (jumlah Hadir/Izin) | ❌ Belum |
 | FR-T07 | Tutor mengubah password / profil | ❌ Belum |
 | FR-T08 | Admin menyetujui/menonaktifkan akun tutor & membuat kode undangan dari UI | ❌ Belum (via data master) |
-Catatan: Tutor tidak boleh melihat data keuangan (pembayaran, dashboard) — dijaga di backend.
+| FR-T09 | Tutor mencatat pembayaran siswa binaannya (`GET /tutor/payments/unpaid-sessions`, `POST /tutor/payments`) dengan alur pilih sesi (bottom sheet di HP / overlay di desktop) | ✅ Ada |
+| FR-T10 | Tutor menghitung estimasi tarif sesi via ML AE (`POST /tutor/predict-fee`) langsung di alur absensi | ✅ Ada |
+Catatan: Tutor tidak boleh melihat Dashboard keuangan/rekap keseluruhan maupun data siswa/pembayaran tutor lain — dijaga ketat di backend.
 
 ### 3.3 Modul Admin
 | ID | Kebutuhan | Status |
 |---|---|---|
 | FR-A01 | Dashboard: 4 KPI, grafik tren pemasukan, kepadatan hari, komposisi, breakdown, peringatan anomali, filter tutor/jenis/area, refresh data | ✅ Ada |
 | FR-A02 | Aksi cepat (absensi, pembayaran, estimasi tarif) di awal Dashboard | ✅ Ada |
-| FR-A03 | Absensi harian: per jadwal, massal, sesi tambahan | ✅ Ada |
-| FR-A04 | Pembayaran Bulanan/Harian, nominal otomatis (dapat diedit), metode Transfer/Cash | ✅ Ada |
+| FR-A03 | Absensi harian: per jadwal, massal, sesi tambahan; setiap sesi menyimpan tarif (`tarif_dipakai`), tipe (`jenis_les`), dan tempat belajar (`lokasi_les`) sendiri serta dapat dibantu Estimasi AI inline | ✅ Ada |
+| FR-A04 | Pembayaran per sesi: pilih siswa → pilih sesi Hadir yang belum dibayar (filter tipe pembelajaran & rentang tanggal, filter langsung memilih otomatis) → nominal = jumlah tarif tiap sesi → metode Transfer/Cash. Tipe Harian/Bulanan dihapus; tanpa keringanan | ✅ Ada |
+| FR-A09 | Satu sesi hanya dapat dibayar sekali; sesi yang sudah dibayar tidak dapat diubah absensinya | ✅ Ada |
 | FR-A05 | Riwayat sesi & pembayaran + filter + Export CSV | ✅ Ada |
 | FR-A06 | CRUD master Tutor, Siswa, Tarif, Jadwal (nonaktifkan, bukan hapus) | ✅ Ada |
 | FR-A07 | Estimasi tarif (ML) + paket 8x/12x | ✅ Ada |
@@ -70,17 +73,28 @@ Catatan: Tutor tidak boleh melihat data keuangan (pembayaran, dashboard) — dij
 | UI-06 | Mobile-first: 1 kolom < 640 px, tabel master tampil sebagai kartu, tanpa scroll horizontal |
 | UI-07 | Input putih solid + border jelas; font input 16 px di HP |
 | UI-08 | Tidak menggunakan blur/backdrop-filter dan animasi berat |
+| UI-09 | Pemilih sesi pembayaran: bottom sheet (naik dari bawah) di HP, overlay dialog di tengah pada desktop (≥ md); berisi filter tipe pembelajaran + rentang tanggal yang langsung memilih otomatis seluruh sesi hasil filter |
 
 ## 5.1 Antarmuka Sistem
 - UI: lihat `docs/SITEMAP_DAN_PALET.md`.
 - API: `/api/v1` — auth, tutor, absensi, pembayaran, riwayat, dashboard, ai, master (`tutors`, `siswa`, `tarif`, `jadwal`), health.
 
 ## 6. Prioritas Pengembangan Berikutnya (usulan)
-1. FR-T03 + FR-T06 (riwayat & rekap tutor) — paling sering dibutuhkan tutor.
-2. FR-T05 (sesi tambahan) dan FR-T04 (daftar siswa).
-3. FR-T07, FR-T08.
+1. FR-T03 + FR-T06 (riwayat & rekap sesi bulanan khusus tutor).
+2. FR-T07 (ubah password / profil tutor) dan FR-T08 (kelola undangan tutor dari UI).
 
 ## 7. Kriteria Penerimaan
 - Tutor A tidak dapat melihat/mengubah absensi tutor B (uji 403).
 - Admin menyimpan 1 absensi + 1 pembayaran → KPI Dashboard berubah setelah Refresh.
 - Dashboard di viewport 390 px: tanpa scroll horizontal; skeleton tampil saat loading.
+
+## 8. Perubahan Basis Data (Tarif per Sesi & Pembayaran Berbasis Sesi)
+| Perubahan | Rincian |
+|---|---|
+| `sesi.bayar_id` (baru, nullable, FK → `pembayaran.bayar_id`, indeks) | `NULL` = belum dibayar; terisi otomatis saat sesi dibayar dalam satu transaksi |
+| `sesi.jenis_les` & `sesi.lokasi_les` (baru, nullable) | Menyimpan tipe & tempat belajar khusus sesi tersebut jika berbeda dari profil siswa; data lama DS tetap valid (fallback ke profil siswa) |
+| `sesi.tarif_dipakai` (kolom lama) | Kini dapat diisi/diubah saat catat sesi (termasuk dari hasil Estimasi AI), default tetap `siswa.tarif` |
+| `pembayaran.periode` | Kolom dipertahankan demi kompatibilitas data historis & DS; pembayaran baru otomatis bernilai `'Sesi'` (default) |
+| `pembayaran.nominal` | Dihitung penuh di server = `Σ sesi.tarif_dipakai` dari `sesi_ids` terpilih (asumsi tanpa keringanan) |
+| Endpoint baru | Admin: `GET /pembayaran/sesi-belum-bayar`, `POST /pembayaran` (`sesi_ids[]`). Tutor: `GET /tutor/students`, `POST /tutor/attendance/extra`, `POST /tutor/predict-fee`, `GET /tutor/payments/unpaid-sessions`, `POST /tutor/payments` |
+| Migrasi & backfill | `backend/prisma/migrations/20261214100000_link_sesi_to_pembayaran/migration.sql` + skrip opsional `backend/scripts/backfill-sesi-bayar.js` |

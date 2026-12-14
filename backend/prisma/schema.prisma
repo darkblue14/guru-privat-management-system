@@ -108,12 +108,17 @@ model Sesi {
   tanggal       DateTime @db.Date
   status        String   @db.VarChar(20)
   tarif_dipakai Int
+  jenis_les     String?  @db.VarChar(30)
+  lokasi_les    String?  @db.VarChar(30)
   catatan       String?  @db.Text
+  bayar_id      String?  @db.VarChar(20)
   created_at    DateTime @default(now())
   jadwal        Jadwal?  @relation(fields: [jadwal_id], references: [jadwal_id])
   siswa         Siswa    @relation(fields: [siswa_id], references: [siswa_id])
   tutor         Tutor    @relation(fields: [tutor_id], references: [tutor_id])
+  pembayaran    Pembayaran? @relation(fields: [bayar_id], references: [bayar_id])
 
+  @@index([bayar_id])
   @@index([tanggal])
   @@index([tutor_id, tanggal])
   @@map("sesi")
@@ -122,7 +127,7 @@ model Sesi {
 model Pembayaran {
   bayar_id        String   @id @db.VarChar(20)
   siswa_id        String   @db.VarChar(20)
-  periode         String   @db.VarChar(20)
+  periode         String   @default("Sesi") @db.VarChar(20)
   nominal         Int
   tanggal_bayar   DateTime @db.Date
   metode          String   @db.VarChar(20)
@@ -132,6 +137,7 @@ model Pembayaran {
   catatan         String?  @db.Text
   created_at      DateTime @default(now())
   siswa           Siswa    @relation(fields: [siswa_id], references: [siswa_id])
+  sesi            Sesi[]
 
   @@index([tanggal_bayar])
   @@index([siswa_id, tanggal_bayar])

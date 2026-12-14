@@ -45,8 +45,8 @@ async function getSummary(filters = {}) {
   const dailyMap = Object.fromEntries(['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'].map(d => [d, 0]));
   sessions.forEach(s => { const d = weekdays[new Date(s.tanggal).getUTCDay()]; dailyMap[d] += 1; });
   const byTutor = tutors.map(t => ({ tutor_id: t.tutor_id, nama: t.nama, pemasukan: sessions.filter(s => s.tutor_id === t.tutor_id).reduce((n, s) => n + s.tarif_dipakai, 0) })).sort((a,b) => b.pemasukan-a.pemasukan);
-  const typeBreakdown = ['Calistung','Mapel'].map(jenis => ({ jenis_les: jenis, jumlah: sessions.filter(s => s.siswa.jenis_les === jenis).length }));
-  const locationBreakdown = ['Tempat','Rumah'].map(lokasi => ({ lokasi_les: lokasi, jumlah: sessions.filter(s => s.siswa.lokasi_les === lokasi).length }));
+  const typeBreakdown = ['Calistung','Mapel'].map(jenis => ({ jenis_les: jenis, jumlah: sessions.filter(s => (s.jenis_les || s.siswa.jenis_les) === jenis).length }));
+  const locationBreakdown = ['Tempat','Rumah'].map(lokasi => ({ lokasi_les: lokasi, jumlah: sessions.filter(s => (s.lokasi_les || s.siswa.lokasi_les) === lokasi).length }));
   const attendanceBreakdown = ['Hadir', 'Izin', 'Libur'].map((status) => {
     const jumlah = monthSessions.filter((session) => session.status === status).length;
     return { status, jumlah, persentase: monthSessions.length ? Number(((jumlah / monthSessions.length) * 100).toFixed(1)) : 0 };
