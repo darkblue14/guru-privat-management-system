@@ -50,11 +50,12 @@ export function Notice({ type = 'info', children }) {
   return <div className={`flex items-start gap-2 rounded-2xl border p-3 text-sm ${c}`}><I size={17} className="mt-0.5 shrink-0" />{children}</div>;
 }
 
-export function Field({ label, children, required }) {
-  return <label className="block">
+export function Field({ label, children, required, group = false }) {
+  const Tag = group ? 'div' : 'label';
+  return <Tag className="block">
     <span className="mb-1.5 block text-xs font-semibold text-slate-700">{label}{required && <span className="text-rose-600"> *</span>}</span>
     {children}
-  </label>;
+  </Tag>;
 }
 
 export const inputClass = 'min-h-11 w-full rounded-2xl border border-slate-400 bg-white px-3 text-sm text-slate-900 outline-none transition-colors placeholder:text-slate-600 focus:border-brand-600 focus:ring-2 focus:ring-brand-200';
@@ -72,5 +73,19 @@ export function PageSkeleton() {
     <Skeleton className="h-8 w-56" />
     <div className="grid grid-cols-2 gap-3 xl:grid-cols-4">{[0, 1, 2, 3].map((i) => <Skeleton key={i} className="h-24" />)}</div>
     <Skeleton className="h-64" />
+  </div>;
+}
+
+export const locationOptions = [{ value: 'Tempat', label: 'Di Tempat Les' }, { value: 'Rumah', label: 'Di Tempat Pelajar' }];
+export const lokasiLabel = (value) => locationOptions.find((item) => item.value === value)?.label || value;
+
+// Saklar pilihan (segmented switch) berbentuk pil
+export function Segmented({ options, value, onChange, labelledBy, ariaLabel, className = '' }) {
+  return <div role="group" aria-labelledby={labelledBy} aria-label={ariaLabel} className={`grid auto-cols-fr grid-flow-col gap-1 rounded-full bg-brand-300 p-1.5 ${className}`}>
+    {options.map((option) => {
+      const item = typeof option === 'string' ? { value: option, label: option } : option;
+      const active = item.value === value;
+      return <button key={item.value} type="button" aria-pressed={active} onClick={() => onChange(item.value)} className={`min-h-11 rounded-full px-3 text-sm font-semibold transition-colors ${active ? 'bg-brand-50 text-slate-900 shadow-sm' : 'text-brand-950 hover:bg-brand-200'}`}>{item.label}</button>;
+    })}
   </div>;
 }

@@ -3,7 +3,7 @@ import { useParams } from 'react-router-dom';
 import { Plus, Search, Edit2, Power, Trash2, Users, GraduationCap, Tags, CalendarDays } from 'lucide-react';
 import axiosClient from '../api/axiosClient';
 import { rupiah, errorMessage } from '../utils/format';
-import { PageTitle, Panel, Button, Field, inputClass, Notice, Empty } from '../components/ui';
+import { PageTitle, Panel, Button, Field, Segmented, locationOptions, lokasiLabel, inputClass, Notice, Empty } from '../components/ui';
 
 const configs = {
   tutor: {
@@ -16,13 +16,13 @@ const configs = {
     title: 'Data Siswa',
     endpoint: '/siswa',
     icon: GraduationCap,
-    fields: [['nama', 'Nama Siswa', 'text'], ['alamat', 'Alamat', 'text'], ['area', 'Area', 'area'], ['desa', 'Desa', 'text'], ['jenis_les', 'Jenis Les', 'jenis'], ['lokasi_les', 'Lokasi Les', 'lokasi'], ['tutor_id', 'Tutor', 'tutor'], ['tarif', 'Tarif per Sesi', 'number'], ['status', 'Status', 'status']],
+    fields: [['nama', 'Nama Siswa', 'text'], ['alamat', 'Alamat', 'text'], ['area', 'Area', 'area'], ['desa', 'Desa', 'text'], ['jenis_les', 'Jenis Les', 'jenis'], ['lokasi_les', 'Tempat Belajar', 'lokasi'], ['tutor_id', 'Tutor', 'tutor'], ['tarif', 'Tarif per Sesi', 'number'], ['status', 'Status', 'status']],
   },
   tarif: {
     title: 'Master Tarif',
     endpoint: '/tarif',
     icon: Tags,
-    fields: [['jenis_les', 'Jenis Les', 'jenis'], ['lokasi_les', 'Lokasi Les', 'lokasi'], ['area', 'Area', 'area'], ['harga_min', 'Harga Minimum', 'number'], ['harga_max', 'Harga Maksimum', 'number'], ['durasi_menit', 'Rentang Durasi', 'durasi']],
+    fields: [['jenis_les', 'Jenis Les', 'jenis'], ['lokasi_les', 'Tempat Belajar', 'lokasi'], ['area', 'Area', 'area'], ['harga_min', 'Harga Minimum', 'number'], ['harga_max', 'Harga Maksimum', 'number'], ['durasi_menit', 'Rentang Durasi', 'durasi']],
   },
   jadwal: {
     title: 'Data Jadwal',
@@ -52,7 +52,7 @@ const tutorTone = (tutorId) => {
 
 const empty = (config) => Object.fromEntries(config.fields.map(([key, , type]) => [
   key,
-  type === 'status' ? 'Aktif' : type === 'aktif' ? true : type === 'tipe' ? 'Individual' : '',
+  type === 'status' ? 'Aktif' : type === 'aktif' ? true : type === 'tipe' ? 'Individual' : type === 'lokasi' ? 'Tempat' : '',
 ]));
 
 function StatusBadge({ active }) {
@@ -165,15 +165,13 @@ export default function MasterPage() {
   };
 
   const renderField = ([key, label, type]) => (
-    <Field key={key} label={label} required>
+    <Field key={key} label={label} required group={type === 'lokasi'}>
       {type === 'jenis' ? (
         <select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
           <option value="">Pilih jenis</option><option>Calistung</option><option>Mapel</option>
         </select>
       ) : type === 'lokasi' ? (
-        <select required className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
-          <option value="">Pilih lokasi</option><option>Tempat</option><option>Rumah</option>
-        </select>
+        <Segmented ariaLabel={label} value={form[key]} onChange={(value) => setForm({ ...form, [key]: value })} options={locationOptions} />
       ) : type === 'status' ? (
         <select className={inputClass} value={form[key]} onChange={(event) => setForm({ ...form, [key]: event.target.value })}>
           <option>Aktif</option><option>Nonaktif</option>
@@ -231,7 +229,8 @@ export default function MasterPage() {
         : ['jadwal_id', 'siswa', 'tutor', 'hari', 'jam_mulai', 'slot_waktu', 'tipe_sesi', 'aktif'];
 
   const cell = (row, key) => (
-    key === 'tutor' ? row.tutor?.nama || row.tutor_id
+    key === 'lokasi_les' ? lokasiLabel(row[key])
+      : key === 'tutor' ? row.tutor?.nama || row.tutor_id
       : key === 'siswa' ? row.siswa?.nama || row.siswa_id
         : ['tarif', 'harga_min', 'harga_max'].includes(key) ? rupiah(row[key])
           : key === 'aktif' ? (row[key] ? 'Aktif' : 'Nonaktif')

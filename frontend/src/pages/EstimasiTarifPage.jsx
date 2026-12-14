@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Calculator, Clock3, Info, MapPin } from 'lucide-react';
 import axiosClient from '../api/axiosClient';
 import { rupiah, errorMessage } from '../utils/format';
-import { PageTitle, Panel, Button, Field, Notice, inputClass } from '../components/ui';
+import { PageTitle, Panel, Button, Field, Notice, Segmented, locationOptions, lokasiLabel, inputClass } from '../components/ui';
 
 const jenisOptions = [
   { value: 'Calistung', label: 'Calistung - Baca, Tulis, Hitung (PAUD / TK / SD Kelas 1-2)' },
@@ -125,23 +125,7 @@ export default function EstimasiTarifPage() {
               <p id="location-label" className="mb-1.5 block text-xs font-semibold text-slate-600">
                 Tempat Belajar<span className="text-rose-500"> *</span>
               </p>
-              <div role="group" aria-labelledby="location-label" className="grid gap-2">
-                {[
-                  { value: 'Tempat', title: 'Siswa datang ke tempat les', detail: 'Rumah tutor · tarif tetap Rp 15.000' },
-                  { value: 'Rumah', title: 'Tutor datang ke rumah siswa', detail: 'Privat ke rumah' },
-                ].map((option) => (
-                  <button
-                    key={option.value}
-                    type="button"
-                    aria-pressed={form.lokasi_les === option.value}
-                    onClick={() => updateLocation(option.value)}
-                    className={`min-h-12 rounded-xl border px-3 py-2 text-left transition ${form.lokasi_les === option.value ? 'border-brand-700 bg-brand-50 text-brand-900' : 'border-slate-200 bg-white/70 text-slate-700'}`}
-                  >
-                    <span className="block text-sm font-semibold">{option.title}</span>
-                    <span className="mt-0.5 block text-xs text-slate-600">{option.detail}</span>
-                  </button>
-                ))}
-              </div>
+              <Segmented labelledBy="location-label" value={form.lokasi_les} onChange={updateLocation} options={locationOptions} />
             </div>
 
             {fixedLocation ? (
@@ -187,7 +171,7 @@ export default function EstimasiTarifPage() {
                   <p className="text-xs text-brand-200">Saran Tarif per Pertemuan</p>
                   <p className="mt-2 text-3xl font-bold tracking-tight tabular-nums">{rupiah(result.recommended_fee)}</p>
                   <p className="mt-2 text-xs text-brand-200">
-                    {form.lokasi_les === 'Tempat' ? 'Siswa datang ke tempat les / rumah tutor' : 'Tutor datang ke rumah siswa'}
+                    {lokasiLabel(form.lokasi_les)}
                     {!fixedLocation && ` · ${form.durasi_menit} menit · ${form.jarak_km} km sekali jalan`}
                   </p>
                 </div>

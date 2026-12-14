@@ -118,14 +118,14 @@ function BarList({ rows, labelKey, valueKey, format = (v) => v, color = 'bg-bran
 function KpiCard({ label, value, sub, to, hero, loading }) {
   if (loading) return <Skeleton className="h-36" />;
   return (
-    <div className={`relative overflow-hidden rounded-3xl p-4 md:p-5 ${hero ? 'hero-card text-white' : 'border border-white bg-white text-slate-900'}`}>
+    <div className={`relative min-w-0 overflow-hidden rounded-3xl p-4 md:p-5 ${hero ? 'hero-card text-white' : 'border border-white bg-white text-slate-900'}`}>
       <div className="flex items-start justify-between gap-2">
         <span className={`text-xs font-semibold md:text-sm ${hero ? 'text-brand-100' : 'text-slate-700'}`}>{label}</span>
         <Link to={to} aria-label={`Buka ${label}`} className={`grid h-8 w-8 shrink-0 place-items-center rounded-full border ${hero ? 'border-white bg-white text-brand-800' : 'border-slate-300 text-slate-700 hover:bg-brand-50'}`}>
           <ArrowUpRight size={16} />
         </Link>
       </div>
-      <p className="mt-3 text-2xl font-extrabold tracking-tight md:text-3xl">{value}</p>
+      <p className="mt-3 whitespace-nowrap text-[clamp(1rem,4.6vw,1.5rem)] font-extrabold leading-tight tracking-tight md:text-2xl xl:text-[1.65rem]">{value}</p>
       <p className={`mt-2 text-[11px] font-medium ${hero ? 'text-brand-200' : 'text-brand-700'}`}>{sub}</p>
     </div>
   );
@@ -292,8 +292,8 @@ export default function DashboardPage() {
         <Panel title="Jenis Les" subtitle="Proporsi sesi per kategori.">
           {showSkeleton ? <Skeleton className="h-32 w-full" /> : <Donut data={data?.breakdown?.per_jenis_les} nameKey="jenis_les" />}
         </Panel>
-        <Panel title="Lokasi Les" subtitle="Di tempat vs privat rumah.">
-          {showSkeleton ? <Skeleton className="h-32 w-full" /> : <Donut data={data?.breakdown?.per_lokasi} nameKey="lokasi_les" labelFor={(x) => (x === 'Rumah' ? 'Privat Rumah' : 'Di Tempat')} />}
+        <Panel title="Tempat Belajar" subtitle="Di tempat les vs di tempat pelajar.">
+          {showSkeleton ? <Skeleton className="h-32 w-full" /> : <Donut data={data?.breakdown?.per_lokasi} nameKey="lokasi_les" labelFor={(x) => (x === 'Rumah' ? 'Di Tempat Pelajar' : 'Di Tempat Les')} />}
         </Panel>
       </div>
 

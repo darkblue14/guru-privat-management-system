@@ -65,7 +65,7 @@ export default function AppLayout() {
     }
   }
 
-  const navClass = (isActive) => `flex min-h-11 items-center gap-3 rounded-2xl px-4 text-sm font-medium ${isActive ? 'bg-brand-50 font-semibold text-brand-800 shadow-[inset_4px_0_0_#1f7a4d]' : 'text-slate-600 hover:bg-slate-100'}`;
+  const navClass = (isActive) => `flex min-h-11 items-center gap-3 rounded-2xl px-4 text-sm font-medium ${isActive ? 'bg-brand-700 font-semibold text-white' : 'text-slate-700 hover:bg-brand-100'}`;
 
   return <div className="min-h-screen text-slate-800">
     <header className="sticky top-3 z-20 mx-3 mt-3 flex h-16 max-w-[1280px] items-center justify-between rounded-full border border-white bg-white px-2 pr-3 md:mx-4 md:px-3 md:pr-4 min-[1312px]:mx-auto">
