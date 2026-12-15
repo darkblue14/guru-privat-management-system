@@ -9,7 +9,7 @@ Guru Privat · versi 2.0 (gaya referensi "Donezo": hijau hutan, kartu putih memb
 5. **Terbaca di luar ruangan** — kontras teks ≥ 4.5:1, input putih solid dengan border jelas.
 
 ## 2. Sitemap
-Navigasi: **hamburger** (drawer kiri) di semua ukuran layar; header berbentuk pil melayang.
+Navigasi: **sidebar tetap** di desktop (≥ lg) untuk memanfaatkan ruang horizontal, dan **hamburger drawer** di mobile/tablet (< lg) tanpa bottom dock.
 
 ```
 Login (/login)
@@ -17,17 +17,17 @@ Login (/login)
 
 ADMIN
 ├── Ringkasan
-│   └── Dashboard (/)
-│        1. Aksi Cepat (Catat Absensi · Pembayaran Baru · Estimasi Tarif)
-│        2. KPI (hero hijau + 3 kartu putih, tombol panah ke halaman terkait)
-│        3. Ringkasan AI
-│        4. Grafik Data  [⟳ Refresh] + filter
-│           ├ Kepadatan Les per Hari (pil vertikal, arsir untuk nilai rendah)
-│           ├ Tren Pemasukan (area)
-│           ├ Rasio Kehadiran (gauge setengah lingkaran)
-│           ├ Jenis Les & Lokasi Les (donut)
-│           └ Breakdown tutor / area / slot waktu (bar pil)
-│        5. Perlu Dicek (anomali)
+│   ├── Dashboard (/)                    ← hanya bulan ini tanpa filter; layout horizontal di desktop, stacking di mobile
+│   │    1. Aksi Cepat (Catat Absensi · Pembayaran Baru · Estimasi Tarif)
+│   │    2. 4 KPI (Pemasukan · Sesi terlaksana · Kehadiran · Murid aktif)
+│   │    3. Pemasukan per Minggu (W1–W5 + puncak + Refresh) │ Perlu Dicek (Warning)
+│   │    4. Tutor Teratas │ Jenis Les (donut) │ Tempat Belajar (donut)
+│   │    5. Ringkasan Bisnis AI │ Kepadatan Les per Hari
+│   └── Laporan (/laporan)               ← semua filter (Periode, Tutor, Jenis Les, Lokasi, Status)
+│        1. Filter Bar + Terapkan/Reset
+│        2. 3 KPI (Total pemasukan · Total sesi · Kehadiran)
+│        3. Grafik Pemasukan per bulan (3/6/12 bulan atau bulan tertentu)
+│        4. Detail sesi + Export CSV + paginasi bernomor
 ├── Operasional
 │   ├── Absensi (/absensi)               ← hadir + tarif sesi + tombol Estimasi AI inline + Tambah Sesi
 │   ├── Pembayaran (/pembayaran)         ← pilih siswa → pilih sesi (sheet) → total otomatis

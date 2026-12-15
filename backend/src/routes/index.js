@@ -10,5 +10,6 @@ router.use('/absensi',require('./absensi.routes'));
 router.use('/pembayaran',require('./pembayaran.routes'));
 router.use('/riwayat',require('./riwayat.routes'));
 router.use('/dashboard',require('./dashboard.routes'));
+router.use('/laporan',require('./laporan.routes'));
 router.use('/ai',require('./ai.routes'));
 module.exports=router;

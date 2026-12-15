@@ -10,6 +10,7 @@ import LoginPage from './pages/LoginPage';
 // Halaman dimuat per kebutuhan (code-splitting) agar muatan awal lebih ringan di HP
 const AbsensiPage = lazy(() => import('./pages/AbsensiPage'));
 const DashboardPage = lazy(() => import('./pages/DashboardPage'));
+const LaporanPage = lazy(() => import('./pages/LaporanPage'));
 const EstimasiTarifPage = lazy(() => import('./pages/EstimasiTarifPage'));
 const MasterPage = lazy(() => import('./pages/MasterPage'));
 const PembayaranPage = lazy(() => import('./pages/PembayaranPage'));
@@ -29,6 +30,7 @@ export default function App() {
           <Route element={<RequireAuth roles={['ADMIN']} />}>
             <Route element={<AppLayout />}>
               <Route index element={<DashboardPage />} />
+              <Route path="laporan" element={<LaporanPage />} />
               <Route path="absensi" element={<AbsensiPage />} />
               <Route path="pembayaran" element={<PembayaranPage />} />
               <Route path="riwayat" element={<RiwayatPage />} />

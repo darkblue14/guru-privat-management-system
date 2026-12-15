@@ -42,7 +42,8 @@ Catatan: Tutor tidak boleh melihat Dashboard keuangan/rekap keseluruhan maupun d
 ### 3.3 Modul Admin
 | ID | Kebutuhan | Status |
 |---|---|---|
-| FR-A01 | Dashboard: 4 KPI, grafik tren pemasukan, kepadatan hari, komposisi, breakdown, peringatan anomali, filter tutor/jenis/area, refresh data | ✅ Ada |
+| FR-A01 | Dashboard bulan berjalan (tanpa filter): Aksi Cepat, 4 KPI (Pemasukan, Sesi terlaksana, Kehadiran, Murid aktif), Pemasukan per Minggu (W1–W5 + puncak), Perlu Dicek (peringatan anomali), Tutor Teratas, Donut Jenis Les & Tempat Belajar, Ringkasan AI, dan Kepadatan Hari. Memanfaatkan ruang horizontal di desktop dan stacking di mobile | ✅ Ada |
+| FR-A10 | Halaman Laporan (`/laporan`): filter lengkap (Periode 3/6/12 bulan atau bulan tertentu, Tutor, Jenis Les, Lokasi, Status), 3 KPI, grafik Pemasukan per bulan, tabel/kartu Detail sesi berpaginasi, dan Export CSV (`GET /laporan`, `GET /laporan/export`) | ✅ Ada |
 | FR-A02 | Aksi cepat (absensi, pembayaran, estimasi tarif) di awal Dashboard | ✅ Ada |
 | FR-A03 | Absensi harian: per jadwal, massal, sesi tambahan; setiap sesi menyimpan tarif (`tarif_dipakai`), tipe (`jenis_les`), dan tempat belajar (`lokasi_les`) sendiri serta dapat dibantu Estimasi AI inline | ✅ Ada |
 | FR-A04 | Pembayaran per sesi: pilih siswa → pilih sesi Hadir yang belum dibayar (filter tipe pembelajaran & rentang tanggal, filter langsung memilih otomatis) → nominal = jumlah tarif tiap sesi → metode Transfer/Cash. Tipe Harian/Bulanan dihapus; tanpa keringanan | ✅ Ada |
@@ -66,8 +67,8 @@ Catatan: Tutor tidak boleh melihat Dashboard keuangan/rekap keseluruhan maupun d
 | ID | Kebutuhan |
 |---|---|
 | UI-01 | Gaya visual: hijau hutan, latar `#EEF1EF`, kartu putih `rounded-3xl`, tombol pil — rinci di `docs/SITEMAP_DAN_PALET.md` |
-| UI-02 | Navigasi hamburger (drawer) di semua ukuran layar; header pil melayang |
-| UI-03 | Dashboard berurutan: Aksi Cepat → KPI → Ringkasan AI → Grafik (tombol Refresh) → Perlu Dicek |
+| UI-02 | Navigasi sidebar tetap di desktop (≥ lg) dan hamburger drawer di mobile/tablet (< lg) tanpa bottom dock |
+| UI-03 | Dashboard hanya menampilkan bulan berjalan tanpa filter dengan tata letak horizontal multi-kolom di desktop (stacking 1 kolom di mobile); seluruh filter periode/tutor/jenis/lokasi/status berada di menu Laporan |
 | UI-04 | Grafik: pil per hari, area tren, gauge kehadiran, donut komposisi; data kosong memakai arsir |
 | UI-05 | Skeleton loading pada semua area data; halaman dimuat per kebutuhan |
 | UI-06 | Mobile-first: 1 kolom < 640 px, tabel master tampil sebagai kartu, tanpa scroll horizontal |
