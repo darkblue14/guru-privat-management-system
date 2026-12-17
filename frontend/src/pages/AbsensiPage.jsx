@@ -251,7 +251,7 @@ export default function AbsensiPage() {
                       disabled={locked}
                       aria-pressed={row.status === status}
                       onClick={() => change(row.jadwal_id, { status })}
-                      className={`min-h-11 rounded-full border px-2 text-xs font-semibold transition disabled:cursor-not-allowed disabled:opacity-60 ${
+                      className={`min-h-11 rounded-xl border px-2 text-xs font-semibold transition disabled:cursor-not-allowed disabled:opacity-60 ${
                         attendanceButtonStyles[status][row.status === status ? 'selected' : 'idle']
                       }`}
                     >
@@ -272,7 +272,7 @@ export default function AbsensiPage() {
                   </button>
 
                   {isOpen && (
-                    <div className="mt-3 grid gap-3 rounded-2xl bg-canvas/70 p-3 sm:grid-cols-2">
+                    <div className="mt-3 grid gap-3 rounded-xl bg-canvas/70 p-3 sm:grid-cols-2">
                       <Field label="Tipe Pembelajaran" group>
                         <Segmented ariaLabel="Tipe Pembelajaran" value={row.jenis_les} onChange={(v) => change(row.jadwal_id, { jenis_les: v })} options={['Calistung', 'Mapel']} />
                       </Field>
@@ -324,7 +324,7 @@ export default function AbsensiPage() {
       </div>
 
       {rows.length > 0 && (
-        <div className="sticky bottom-2 z-10 mt-4 rounded-3xl border border-slate-200 bg-white p-3 shadow-md md:p-4">
+        <div className="sticky bottom-2 z-10 mt-4 rounded-2xl border border-slate-200 bg-white p-3 shadow-md md:p-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="text-xs text-slate-600">{editableSelected.length} dari {rows.length} sesi siap disimpan</p>
             <Button className="w-full sm:w-auto" onClick={save} loading={saving} disabled={!editableSelected.length}>

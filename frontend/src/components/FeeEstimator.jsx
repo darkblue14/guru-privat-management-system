@@ -139,7 +139,7 @@ export function FeeEstimator({
       </Field>
 
       {fixedLocation ? (
-        <div className="flex min-w-0 items-start gap-2 rounded-2xl border border-brand-100 bg-brand-50 p-3 text-xs leading-5 text-brand-900 sm:text-sm">
+        <div className="flex min-w-0 items-start gap-2 rounded-xl border border-brand-100 bg-brand-50 p-3 text-xs leading-5 text-brand-900 sm:text-sm">
           <Info size={18} className="mt-0.5 shrink-0" />
           <p className="min-w-0 break-words">Tarif les di tempat tetap Rp 15.000 per pertemuan (durasi standar {durationLabel}). Lama belajar dan perjalanan otomatis.</p>
         </div>
@@ -175,7 +175,7 @@ export function FeeEstimator({
 
   const resultContent = result ? (
     <div className="min-w-0 space-y-3.5">
-      <div className="hero-card min-w-0 overflow-hidden rounded-3xl p-4 text-white sm:p-5">
+      <div className="hero-card min-w-0 overflow-hidden rounded-2xl p-4 text-white sm:p-5">
         <p className="text-xs font-medium text-brand-100">Saran Tarif per Pertemuan</p>
         <p className="mt-2 whitespace-nowrap text-[clamp(1.6rem,8vw,2.25rem)] font-extrabold leading-tight tracking-tight tabular-nums">
           {rupiah(result.recommended_fee)}
@@ -201,12 +201,12 @@ export function FeeEstimator({
       )}
 
       {Number(result.range_min) !== Number(result.range_max) ? (
-        <div className="min-w-0 rounded-2xl border border-slate-200 p-3">
+        <div className="min-w-0 rounded-xl border border-slate-200 p-3">
           <p className="text-xs text-slate-600">Kisaran Tarif Umum</p>
           <p className="mt-1 break-words font-semibold tabular-nums text-slate-900">{rupiah(result.range_min)} – {rupiah(result.range_max)}</p>
         </div>
       ) : (
-        <div className="min-w-0 rounded-2xl border border-brand-200 bg-brand-50 p-3">
+        <div className="min-w-0 rounded-xl border border-brand-200 bg-brand-50 p-3">
           <p className="text-xs font-semibold text-brand-800">Tarif Tetap Standar</p>
           <p className="mt-1 text-lg font-bold tabular-nums text-brand-900">{rupiah(result.recommended_fee)}</p>
         </div>
@@ -214,11 +214,11 @@ export function FeeEstimator({
 
       {!compact && (
         <div className="grid grid-cols-1 gap-2.5 min-[360px]:grid-cols-2">
-          <div className="min-w-0 rounded-2xl bg-brand-50 p-3">
+          <div className="min-w-0 rounded-xl bg-brand-50 p-3">
             <p className="text-xs text-slate-600">Paket 8x (2x/mgg)</p>
             <p className="mt-1 truncate text-base font-bold tabular-nums text-slate-900">{rupiah(result.paket_8x)}</p>
           </div>
-          <div className="min-w-0 rounded-2xl bg-brand-50 p-3">
+          <div className="min-w-0 rounded-xl bg-brand-50 p-3">
             <p className="text-xs text-slate-600">Paket 12x (3x/mgg)</p>
             <p className="mt-1 truncate text-base font-bold tabular-nums text-slate-900">{rupiah(result.paket_12x)}</p>
           </div>
@@ -238,7 +238,7 @@ export function FeeEstimator({
     </div>
   ) : (
     <div className="py-6 text-center">
-      <div className="mx-auto grid h-12 w-12 place-items-center rounded-3xl bg-brand-50 text-brand-800"><Calculator size={22} /></div>
+      <div className="mx-auto grid h-12 w-12 place-items-center rounded-xl bg-brand-50 text-brand-800"><Calculator size={22} /></div>
       <p className="mt-3 font-semibold text-slate-700">Belum ada hasil estimasi</p>
       <p className="mx-auto mt-1 max-w-sm text-sm text-slate-600">Pilih detail les, lalu tekan Hitung Estimasi Tarif.</p>
     </div>

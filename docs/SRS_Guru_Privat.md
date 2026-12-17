@@ -22,7 +22,8 @@ Asumsi: autentikasi berbasis cookie sesi; tutor mendaftar dengan kode undangan; 
 | FR-01 | Login email+password, logout, sesi cookie | ✅ Ada |
 | FR-02 | Pembatasan akses per peran (ADMIN/TUTOR) | ✅ Ada |
 | FR-03 | Registrasi tutor via kode undangan | ✅ Ada |
-| FR-04 | Navigasi hamburger responsif | ✅ Ada |
+| FR-04 | Navigasi sidebar persisten di desktop & hamburger drawer di mobile | ✅ Ada |
+| FR-05 | Pengaturan profil mandiri (ubah nama, email login dengan konfirmasi password, dan ganti password minimal 12 karakter) untuk Admin & Tutor (`PATCH /auth/profile`, `PATCH /auth/password`) | ✅ Ada |
 
 ### 3.2 Modul Tutor
 | ID | Kebutuhan | Status |
@@ -33,7 +34,7 @@ Asumsi: autentikasi berbasis cookie sesi; tutor mendaftar dengan kode undangan; 
 | FR-T04 | Tutor melihat daftar siswa binaannya (read-only) | ✅ Ada (dipakai di alur pembayaran & sesi tambahan via `GET /tutor/students`) |
 | FR-T05 | Tutor mencatat sesi tambahan di luar jadwal (`POST /tutor/attendance/extra`) | ✅ Ada |
 | FR-T06 | Tutor melihat rekap sesi bulan berjalan (jumlah Hadir/Izin) | ❌ Belum |
-| FR-T07 | Tutor mengubah password / profil | ❌ Belum |
+| FR-T07 | Tutor mengubah nama, email login, dan password sendiri (`/tutor/profil`) | ✅ Ada |
 | FR-T08 | Admin menyetujui/menonaktifkan akun tutor & membuat kode undangan dari UI | ❌ Belum (via data master) |
 | FR-T09 | Tutor mencatat pembayaran siswa binaannya (`GET /tutor/payments/unpaid-sessions`, `POST /tutor/payments`) dengan alur pilih sesi (bottom sheet di HP / overlay di desktop) | ✅ Ada |
 | FR-T10 | Tutor menghitung estimasi tarif sesi via ML AE (`POST /tutor/predict-fee`) langsung di alur absensi | ✅ Ada |
@@ -66,9 +67,9 @@ Catatan: Tutor tidak boleh melihat Dashboard keuangan/rekap keseluruhan maupun d
 ## 5. Kebutuhan Antarmuka (UI/UX)
 | ID | Kebutuhan |
 |---|---|
-| UI-01 | Gaya visual: hijau hutan, latar `#EEF1EF`, kartu putih `rounded-3xl`, tombol pil — rinci di `docs/SITEMAP_DAN_PALET.md` |
-| UI-02 | Navigasi sidebar tetap di desktop (≥ lg) dan hamburger drawer di mobile/tablet (< lg) tanpa bottom dock |
-| UI-03 | Dashboard hanya menampilkan bulan berjalan tanpa filter dengan tata letak horizontal multi-kolom di desktop (stacking 1 kolom di mobile); seluruh filter periode/tutor/jenis/lokasi/status berada di menu Laporan |
+| UI-01 | Gaya visual: hijau hutan, latar `#EEF1EF`, skala sudut seragam (`rounded-2xl` kartu/modal, `rounded-xl` tombol/input/select/nav, `rounded-full` badge/avatar/switch) — rinci di `docs/SITEMAP_DAN_PALET.md` |
+| UI-02 | Navigasi sidebar tetap di desktop (≥ lg) tanpa header bar atas; hamburger drawer + header ringkas di mobile/tablet (< lg) tanpa bottom dock |
+| UI-03 | Dashboard menampilkan bulan berjalan tanpa filter (urutan: Aksi Cepat → Ringkasan AI → 4 KPI → Pemasukan/Minggu + Perlu Dicek → Tutor/Jenis/Lokasi → Kepadatan Hari), horizontal di desktop & stacking di mobile; seluruh filter berada di menu Laporan |
 | UI-04 | Grafik: pil per hari, area tren, gauge kehadiran, donut komposisi; data kosong memakai arsir |
 | UI-05 | Skeleton loading pada semua area data; halaman dimuat per kebutuhan |
 | UI-06 | Mobile-first: 1 kolom < 640 px, tabel master tampil sebagai kartu, tanpa scroll horizontal |
@@ -82,7 +83,7 @@ Catatan: Tutor tidak boleh melihat Dashboard keuangan/rekap keseluruhan maupun d
 
 ## 6. Prioritas Pengembangan Berikutnya (usulan)
 1. FR-T03 + FR-T06 (riwayat & rekap sesi bulanan khusus tutor).
-2. FR-T07 (ubah password / profil tutor) dan FR-T08 (kelola undangan tutor dari UI).
+2. FR-T08 (kelola undangan tutor dari UI Admin).
 
 ## 7. Kriteria Penerimaan
 - Tutor A tidak dapat melihat/mengubah absensi tutor B (uji 403).

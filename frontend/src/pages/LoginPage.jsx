@@ -33,9 +33,9 @@ export default function LoginPage() {
   }
 
   return <main className="grid min-h-screen place-items-center px-4 py-10">
-    <section className="glass-surface w-full max-w-md rounded-3xl p-6 sm:p-8">
+    <section className="glass-surface w-full max-w-md rounded-2xl p-6 sm:p-8">
       <div className="mb-7 text-center">
-        <div className="mx-auto grid h-14 w-14 place-items-center rounded-3xl bg-brand-800 text-white">
+        <div className="mx-auto grid h-14 w-14 place-items-center rounded-xl bg-brand-700 text-white">
           <GraduationCap size={28} />
         </div>
         <p className="mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-brand-700">Guru Privat</p>

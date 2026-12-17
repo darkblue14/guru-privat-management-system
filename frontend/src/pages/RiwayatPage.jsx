@@ -6,11 +6,11 @@ import { PageTitle, Panel, Button, Field, inputClass, Notice, Empty, Select, Ske
 
 const sessionStatusClass = (status) => {
   const colors = {
-    Hadir: 'bg-green-50 text-green-700',
-    Izin: 'bg-yellow-50 text-yellow-800',
-    Libur: 'bg-brand-50 text-brand-700',
+    Hadir: 'bg-brand-100 text-brand-900',
+    Izin: 'bg-amber-100 text-amber-800',
+    Libur: 'bg-slate-200 text-slate-700',
   };
-  return `inline-flex rounded-lg px-2 py-1 text-xs font-semibold ${colors[status] || 'bg-slate-100 text-slate-600'}`;
+  return `inline-flex rounded-full px-2.5 py-0.5 text-xs font-semibold ${colors[status] || 'bg-slate-100 text-slate-600'}`;
 };
 
 export default function RiwayatPage() {
@@ -247,7 +247,7 @@ export default function RiwayatPage() {
 
             <div className="space-y-2 p-3 md:hidden">
               {data.map((row, index) => (
-                <div key={row.sesi_id || row.bayar_id || index} className="rounded-2xl border border-slate-200 p-3">
+                <div key={row.sesi_id || row.bayar_id || index} className="rounded-xl border border-slate-200 p-3">
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0">
                       <p className="truncate font-semibold text-slate-900">{row.siswa?.nama || row.siswa_id}</p>

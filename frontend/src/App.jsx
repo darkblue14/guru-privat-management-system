@@ -14,6 +14,7 @@ const LaporanPage = lazy(() => import('./pages/LaporanPage'));
 const EstimasiTarifPage = lazy(() => import('./pages/EstimasiTarifPage'));
 const MasterPage = lazy(() => import('./pages/MasterPage'));
 const PembayaranPage = lazy(() => import('./pages/PembayaranPage'));
+const ProfilePage = lazy(() => import('./pages/ProfilePage'));
 const RiwayatPage = lazy(() => import('./pages/RiwayatPage'));
 const TutorAttendancePage = lazy(() => import('./pages/TutorAttendancePage'));
 const TutorRegistrationPage = lazy(() => import('./pages/TutorRegistrationPage'));
@@ -37,6 +38,7 @@ export default function App() {
               <Route path="master/:kind" element={<MasterPage />} />
               <Route path="master" element={<MasterPage />} />
               <Route path="estimasi-tarif" element={<EstimasiTarifPage />} />
+              <Route path="profil" element={<ProfilePage />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Route>
           </Route>
@@ -46,6 +48,7 @@ export default function App() {
               <Route path="tutor/jadwal" element={<TutorSchedulePage />} />
               <Route path="tutor/absensi" element={<TutorAttendancePage />} />
               <Route path="tutor/pembayaran" element={<TutorPaymentPage />} />
+              <Route path="tutor/profil" element={<ProfilePage />} />
               <Route path="tutor/*" element={<Navigate to="/tutor/jadwal" replace />} />
             </Route>
           </Route>

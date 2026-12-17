@@ -19,10 +19,11 @@ ADMIN
 ├── Ringkasan
 │   ├── Dashboard (/)                    ← hanya bulan ini tanpa filter; layout horizontal di desktop, stacking di mobile
 │   │    1. Aksi Cepat (Catat Absensi · Pembayaran Baru · Estimasi Tarif)
-│   │    2. 4 KPI (Pemasukan · Sesi terlaksana · Kehadiran · Murid aktif)
-│   │    3. Pemasukan per Minggu (W1–W5 + puncak + Refresh) │ Perlu Dicek (Warning)
-│   │    4. Tutor Teratas │ Jenis Les (donut) │ Tempat Belajar (donut)
-│   │    5. Ringkasan Bisnis AI │ Kepadatan Les per Hari
+│   │    2. Ringkasan Bisnis AI (1-klik + riwayat)
+│   │    3. 4 KPI (Pemasukan · Sesi terlaksana · Kehadiran · Murid aktif)
+│   │    4. Pemasukan per Minggu (W1–W5 + puncak + Refresh) │ Perlu Dicek (Warning)
+│   │    5. Tutor Teratas │ Jenis Les (donut) │ Tempat Belajar (donut)
+│   │    6. Kepadatan Les per Hari
 │   └── Laporan (/laporan)               ← semua filter (Periode, Tutor, Jenis Les, Lokasi, Status)
 │        1. Filter Bar + Terapkan/Reset
 │        2. 3 KPI (Total pemasukan · Total sesi · Kehadiran)
@@ -33,16 +34,19 @@ ADMIN
 │   ├── Pembayaran (/pembayaran)         ← pilih siswa → pilih sesi (sheet) → total otomatis
 │   ├── Riwayat (/riwayat)               ← tab Sesi (status Lunas/Belum) & Pembayaran, Export CSV
 │   └── Estimasi Tarif (/estimasi-tarif) ← kalkulator cepat 4 parameter ML AE
-└── Data Master
-    ├── Tutor (/master/tutor)
-    ├── Siswa (/master/siswa)
-    ├── Tarif (/master/tarif)
-    └── Jadwal (/master/jadwal)
+├── Data Master
+│   ├── Tutor (/master/tutor)
+│   ├── Siswa (/master/siswa)
+│   ├── Tarif (/master/tarif)
+│   └── Jadwal (/master/jadwal)
+└── Akun
+    └── Pengaturan Profil (/profil)      ← ubah nama, email login, & password
 
-TUTOR (3 tab pil sederhana)
+TUTOR (3 tab + profil di header)
 ├── Jadwal (/tutor/jadwal)
 ├── Absensi (/tutor/absensi)             ← hadir + atur tarif sesi + Estimasi AI inline + Tambah Sesi
-└── Pembayaran (/tutor/pembayaran)       ← pilih siswa binaan → pilih sesi (sheet) → total otomatis
+├── Pembayaran (/tutor/pembayaran)       ← pilih siswa binaan → pilih sesi (sheet) → total otomatis
+└── Pengaturan Profil (/tutor/profil)    ← ubah nama, email login, & password
 ```
 
 ## 3. Palet Warna
@@ -65,20 +69,19 @@ TUTOR (3 tab pil sederhana)
 
 Gradient hero: `150deg  #1F7A4D → #14532D → #0F3D27`.
 
-## 4. Komponen & Bentuk
+## 4. Komponen & Bentuk (Skala Sudut Seragam)
 | Elemen | Aturan |
 |---|---|
-| Kartu | putih, `rounded-3xl`, padding 16 (mobile) / 20 (≥ md), tanpa bayangan berat |
-| Tombol | pil (`rounded-full`), tinggi ≥ 44 px; primary = hijau solid, secondary = outline hijau |
-| Input | `rounded-2xl`, putih, border jelas, font 16 px di HP (cegah zoom iOS) |
-| Header | pil putih melayang, tombol hamburger bulat di kiri, avatar di kanan |
+| Kartu / Panel / Sidebar / Sheet / Modal | putih, `rounded-2xl` (16 px), padding 16 (mobile) / 20 (≥ md), tanpa bayangan berat |
+| Tombol / Input / Select / Nav / Notice | `rounded-xl` (12 px), tinggi ≥ 44 px; primary = hijau solid, secondary = outline hijau; font input 16 px di HP |
+| Opsi dalam dropdown | `rounded-lg` (8 px), hover hijau muda, aktif hijau muda + centang |
+| Header | desktop (`≥ lg`) tanpa header bar atas (sidebar sudah persisten); mobile (`< lg`) header `rounded-2xl` dengan tombol hamburger |
 | Menu aktif | solid hijau (`brand-700`, teks putih); hover solid hijau muda (`brand-100`), tanpa garis kiri |
-| Switch pilihan | pil hijau (`Segmented`) untuk Periode/Metode (`Transfer`/`Cash`) & Tempat Belajar (`Di Tempat Les` / `Di Tempat Pelajar`) |
-| Dropdown | kustom (`Select`): daftar kartu putih berbayangan lembut, hover/klik berwarna, ikon panah tidak mepet kanan |
-| Pemilih sesi / modal | `Sheet`: bottom sheet (naik dari bawah) di HP, dialog overlay di tengah pada desktop (≥ md) |
-| KPI | kartu pertama hero hijau gradient; lainnya putih; tombol panah bulat ke halaman terkait |
-| Grafik | pil (bar membulat penuh), donut dengan sudut membulat, gauge setengah lingkaran, arsir untuk data kosong |
-| Loading | skeleton (`animate-pulse`) mengikuti bentuk kartu |
+| Switch pilihan | pil hijau (`Segmented`, `rounded-full`) untuk Metode (`Transfer`/`Cash`) & Tempat Belajar (`Di Tempat Les` / `Di Tempat Pelajar`) |
+| Badge & avatar | `rounded-full` khusus untuk badge kecil, avatar inisial, titik status, dan progress bar |
+| Pemilih sesi / modal | `Sheet`: bottom sheet (`rounded-t-2xl`) di HP, dialog overlay (`rounded-2xl`) di tengah pada desktop (≥ md) |
+| KPI | kartu pertama hero hijau gradient; lainnya putih; tombol panah `rounded-xl` ke halaman terkait |
+| Loading | skeleton (`animate-pulse`, `rounded-xl`) mengikuti bentuk kartu |
 | Tipografi | Plus Jakarta Sans 400–800; judul halaman 24/30 px extrabold |
 
 ## 5. Aturan Responsif

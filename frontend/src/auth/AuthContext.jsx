@@ -53,6 +53,15 @@ export function AuthProvider({ children }) {
       });
       return response.data.data.user;
     },
+    updateProfile: async (payload) => {
+      const response = await axiosClient.patch('/auth/profile', payload);
+      const updatedUser = response.data?.data?.user;
+      if (updatedUser) setUser(updatedUser);
+      return updatedUser;
+    },
+    updatePassword: async (payload) => {
+      await axiosClient.patch('/auth/password', payload);
+    },
     logout: async () => {
       await axiosClient.post('/auth/logout');
       setUser(null);

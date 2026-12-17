@@ -86,7 +86,7 @@ export default function AiSummaryCard({ month, tutorId = '', tutorName = '', sum
     <>
       <Panel
         className="mb-4 border-brand-200 bg-brand-50"
-        title={<span className="flex items-center gap-2"><span className="grid h-8 w-8 place-items-center rounded-lg bg-brand-800 text-white"><Bot size={17} /></span>Ringkasan Bisnis AI</span>}
+        title={<span className="flex items-center gap-2"><span className="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-brand-800 text-white"><Bot size={17} /></span>Ringkasan Bisnis AI</span>}
         subtitle={`${formatPeriod(period)} • ${currentTutor}`}
         action={<span className="rounded-full bg-brand-100 px-2.5 py-1 text-[11px] font-semibold text-brand-800">Ringkasan Bulanan</span>}
       >
@@ -121,13 +121,13 @@ export default function AiSummaryCard({ month, tutorId = '', tutorName = '', sum
 
       {historyOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/40 p-3" onClick={() => setHistoryOpen(false)}>
-          <div className="max-h-[85vh] w-full max-w-2xl overflow-hidden rounded-3xl bg-white shadow-xl" onClick={(event) => event.stopPropagation()}>
+          <div className="max-h-[85vh] w-full max-w-2xl overflow-hidden rounded-2xl bg-white shadow-xl" onClick={(event) => event.stopPropagation()}>
             <div className="flex items-center justify-between border-b border-slate-100 p-4">
               <div>
                 <h3 className="font-semibold">Riwayat Ringkasan AI</h3>
                 <p className="text-xs text-slate-600">{formatPeriod(period)} • {currentTutor}</p>
               </div>
-              <button onClick={() => setHistoryOpen(false)} className="rounded-lg p-2 hover:bg-slate-100" aria-label="Tutup"><X size={18} /></button>
+              <button onClick={() => setHistoryOpen(false)} className="grid h-10 w-10 place-items-center rounded-xl bg-canvas text-slate-700 hover:bg-brand-100" aria-label="Tutup"><X size={18} /></button>
             </div>
             <div className="max-h-[65vh] space-y-3 overflow-y-auto p-4">
               {historyLoading ? (

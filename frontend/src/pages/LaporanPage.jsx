@@ -217,14 +217,14 @@ export default function LaporanPage() {
       <div className="mb-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
         {showSkeleton ? [0, 1, 2].map((i) => <Skeleton key={i} className="h-28" />) : (
           <>
-            <div className="hero-card min-w-0 overflow-hidden rounded-3xl p-4 text-white md:p-5">
+            <div className="hero-card min-w-0 overflow-hidden rounded-2xl p-4 text-white md:p-5">
               <p className="text-xs font-semibold text-brand-100 md:text-sm">Total pemasukan</p>
               <p className="mt-2 whitespace-nowrap text-[clamp(1.25rem,5vw,1.75rem)] font-extrabold leading-tight tracking-tight tabular-nums">
                 {rupiah(kpi.total_pemasukan)}
               </p>
               <p className="mt-1.5 text-[11px] text-brand-200">Estimasi sesi {rupiah(kpi.estimasi_sesi)}</p>
             </div>
-            <div className="min-w-0 rounded-3xl border border-white bg-white p-4 md:p-5">
+            <div className="min-w-0 rounded-2xl border border-white bg-white p-4 md:p-5">
               <p className="text-xs font-semibold text-slate-700 md:text-sm">Total sesi</p>
               <p className="mt-2 text-2xl font-extrabold tracking-tight tabular-nums text-slate-900 md:text-3xl">
                 {(kpi.total_sesi || 0).toLocaleString('id-ID')}
@@ -233,7 +233,7 @@ export default function LaporanPage() {
                 {kpi.sesi_hadir || 0} hadir · {kpi.sesi_izin || 0} izin · {kpi.sesi_libur || 0} libur
               </p>
             </div>
-            <div className="min-w-0 rounded-3xl border border-white bg-white p-4 md:p-5">
+            <div className="min-w-0 rounded-2xl border border-white bg-white p-4 md:p-5">
               <p className="text-xs font-semibold text-slate-700 md:text-sm">Kehadiran</p>
               <p className="mt-2 text-2xl font-extrabold tracking-tight tabular-nums text-brand-800 md:text-3xl">
                 {kpi.kehadiran_persen ?? 0}%
@@ -325,7 +325,7 @@ export default function LaporanPage() {
             {/* Kartu Mobile (< md) */}
             <div className="space-y-2 p-3 md:hidden">
               {detailRows.map((row) => (
-                <article key={row.sesi_id} className="rounded-2xl border border-slate-200 p-3">
+                <article key={row.sesi_id} className="rounded-xl border border-slate-200 p-3">
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0">
                       <p className="truncate font-semibold text-slate-900">{row.nama_siswa}</p>
@@ -353,7 +353,7 @@ export default function LaporanPage() {
               disabled={meta.page <= 1 || loading}
               onClick={() => load(applied, meta.page - 1)}
               aria-label="Halaman sebelumnya"
-              className="grid h-10 w-10 place-items-center rounded-full border border-slate-200 bg-white text-slate-700 hover:bg-brand-50 disabled:cursor-not-allowed disabled:opacity-40"
+              className="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-brand-50 disabled:cursor-not-allowed disabled:opacity-40"
             >
               <ChevronLeft size={16} />
             </button>
@@ -364,7 +364,7 @@ export default function LaporanPage() {
                   type="button"
                   disabled={loading}
                   onClick={() => load(applied, num)}
-                  className={`grid h-10 min-w-10 place-items-center rounded-full px-2 text-xs font-semibold transition-colors ${
+                  className={`grid h-10 min-w-10 place-items-center rounded-xl px-2 text-xs font-semibold transition-colors ${
                     num === meta.page ? 'bg-brand-700 text-white' : 'text-slate-700 hover:bg-brand-100'
                   }`}
                 >
@@ -377,7 +377,7 @@ export default function LaporanPage() {
               disabled={meta.page >= meta.total_pages || loading}
               onClick={() => load(applied, meta.page + 1)}
               aria-label="Halaman berikutnya"
-              className="grid h-10 w-10 place-items-center rounded-full border border-slate-200 bg-white text-slate-700 hover:bg-brand-50 disabled:cursor-not-allowed disabled:opacity-40"
+              className="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-brand-50 disabled:cursor-not-allowed disabled:opacity-40"
             >
               <ChevronRight size={16} />
             </button>

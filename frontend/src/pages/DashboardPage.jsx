@@ -50,7 +50,7 @@ function WeeklyIncomeBars({ rows }) {
               </span>
               <div className="flex h-36 w-full items-end">
                 <div
-                  className={`w-full rounded-t-2xl transition-all ${
+                  className={`w-full rounded-t-xl transition-all ${
                     isPeak ? 'hero-card' : item.pemasukan > 0 ? 'bg-brand-500' : 'hatch border border-slate-300'
                   }`}
                   style={{ height: `${heightPct}%` }}
@@ -70,7 +70,7 @@ function WeeklyIncomeBars({ rows }) {
   );
 }
 
-// Donut persentase utama di tengah + legend 2 baris seperti wireframe
+// Donut persentase utama di tengah + legend
 function ShareDonut({ data, nameKey, labelFor = (x) => x, empty = 'Belum ada data bulan ini.' }) {
   const rows = (data || []).filter((item) => item.jumlah > 0).sort((a, b) => b.jumlah - a.jumlah);
   const total = rows.reduce((sum, item) => sum + item.jumlah, 0);
@@ -109,26 +109,26 @@ function ShareDonut({ data, nameKey, labelFor = (x) => x, empty = 'Belum ada dat
   );
 }
 
-// Pil vertikal per hari (Sen-Min)
+// Batang vertikal per hari (Sen-Min)
 function DayPills({ rows }) {
   const max = Math.max(1, ...rows.map((item) => item.jumlah));
   const busiest = rows.reduce((best, item) => (item.jumlah > best.jumlah ? item : best), rows[0]);
   return (
     <div>
-      <div className="flex h-40 items-end gap-2 sm:gap-2.5">
+      <div className="flex h-40 items-end gap-2 sm:gap-3">
         {rows.map((item) => {
           const level = item.jumlah / max;
           const tone = level >= 0.99 && item.jumlah > 0 ? 'bg-brand-900' : level > 0.66 ? 'bg-brand-600' : level > 0.33 ? 'bg-brand-300' : 'hatch border border-slate-300';
           return (
             <div key={item.hari} className="flex h-full flex-1 flex-col items-center justify-end gap-1" title={`${item.hari}: ${item.jumlah} sesi`}>
               <span className="text-[11px] font-bold text-slate-700">{item.jumlah}</span>
-              <div className={`w-full rounded-full ${tone}`} style={{ height: `${Math.max(14, level * 78)}%` }} />
+              <div className={`w-full max-w-[56px] rounded-t-xl ${tone}`} style={{ height: `${Math.max(14, level * 78)}%` }} />
             </div>
           );
         })}
       </div>
-      <div className="mt-2 flex gap-2 sm:gap-2.5">
-        {rows.map((item) => <p key={item.hari} className="flex-1 text-center text-[11px] font-medium text-slate-600">{String(item.hari).slice(0, 3)}</p>)}
+      <div className="mt-2 flex gap-2 sm:gap-3">
+        {rows.map((item) => <p key={item.hari} className="flex-1 text-center text-xs font-medium text-slate-600">{String(item.hari).slice(0, 3)}</p>)}
       </div>
       {busiest?.jumlah > 0 && <p className="mt-3 text-xs text-slate-600">Hari tersibuk: <b className="text-slate-900">{busiest.hari}</b> ({busiest.jumlah} sesi)</p>}
     </div>
@@ -138,10 +138,10 @@ function DayPills({ rows }) {
 function KpiCard({ label, value, sub, to, hero, loading }) {
   if (loading) return <Skeleton className="h-32" />;
   return (
-    <div className={`relative min-w-0 overflow-hidden rounded-3xl p-4 md:p-5 ${hero ? 'hero-card text-white' : 'border border-white bg-white text-slate-900'}`}>
+    <div className={`relative min-w-0 overflow-hidden rounded-2xl p-4 md:p-5 ${hero ? 'hero-card text-white' : 'border border-white bg-white text-slate-900'}`}>
       <div className="flex items-start justify-between gap-2">
         <span className={`text-xs font-semibold md:text-sm ${hero ? 'text-brand-100' : 'text-slate-700'}`}>{label}</span>
-        <Link to={to} aria-label={`Buka ${label}`} className={`grid h-8 w-8 shrink-0 place-items-center rounded-full border ${hero ? 'border-white bg-white text-brand-800' : 'border-slate-300 text-slate-700 hover:bg-brand-50'}`}>
+        <Link to={to} aria-label={`Buka ${label}`} className={`grid h-8 w-8 shrink-0 place-items-center rounded-xl border transition-colors ${hero ? 'border-white bg-white text-brand-800 hover:bg-brand-50' : 'border-slate-300 text-slate-700 hover:bg-brand-50'}`}>
           <ArrowUpRight size={16} />
         </Link>
       </div>
@@ -215,40 +215,43 @@ export default function DashboardPage() {
         description="Ringkasan operasional dan keuangan bulan berjalan."
         action={
           <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white bg-white px-4 text-sm font-semibold text-slate-800">
+            <span className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-white bg-white px-4 text-sm font-semibold text-slate-800">
               <CalendarDays size={16} className="text-brand-700" />
               {formatMonthLabel(month)}
             </span>
-            <Link to="/laporan" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-brand-700 bg-white px-4 text-sm font-semibold text-brand-800 transition-colors hover:bg-brand-50">
+            <Link to="/laporan" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-brand-700 bg-white px-4 text-sm font-semibold text-brand-800 transition-colors hover:bg-brand-50">
               <FileBarChart2 size={16} /> Laporan &amp; Filter
             </Link>
           </div>
         }
       />
 
-      {/* Aksi cepat di paling awal halaman */}
+      {/* 1. Aksi cepat di paling awal halaman */}
       <div className="-mx-3 mb-4 flex gap-2 overflow-x-auto px-3 pb-1 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0" aria-label="Aksi cepat">
-        <Link to="/absensi" className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-brand-700 px-5 text-sm font-semibold text-white transition-colors hover:bg-brand-800">
+        <Link to="/absensi" className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-xl bg-brand-700 px-5 text-sm font-semibold text-white transition-colors hover:bg-brand-800">
           <ClipboardCheck size={18} /> Catat Absensi
         </Link>
-        <Link to="/pembayaran" className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-full border border-brand-700 bg-white px-5 text-sm font-semibold text-brand-800 transition-colors hover:bg-brand-50">
+        <Link to="/pembayaran" className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-xl border border-brand-700 bg-white px-5 text-sm font-semibold text-brand-800 transition-colors hover:bg-brand-50">
           <PlusCircle size={18} /> Pembayaran Baru
         </Link>
-        <Link to="/estimasi-tarif" className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-full border border-brand-700 bg-white px-5 text-sm font-semibold text-brand-800 transition-colors hover:bg-brand-50">
+        <Link to="/estimasi-tarif" className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-xl border border-brand-700 bg-white px-5 text-sm font-semibold text-brand-800 transition-colors hover:bg-brand-50">
           <Calculator size={18} /> Estimasi Tarif
         </Link>
       </div>
 
       {error && <div className="mb-4"><Notice type="error">{error}</Notice></div>}
 
-      {/* Baris KPI: 2x2 di mobile, 4 kolom horizontal di desktop */}
+      {/* 2. Ringkasan Bisnis AI tepat di bawah Aksi Cepat (desktop & mobile) */}
+      <AiSummaryCard month={month} tutorId="" tutorName="" summaryVersion={summaryVersion} />
+
+      {/* 3. Baris KPI: 2x2 di mobile, 4 kolom horizontal di desktop */}
       <div className="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
         {cards.map(([label, value, sub, to], index) => (
           <KpiCard key={label} label={label} value={value} sub={sub} to={to} hero={index === 0} loading={showSkeleton} />
         ))}
       </div>
 
-      {/* Baris 2 (Desktop horizontal 2 kolom, mobile stacking): Pemasukan per minggu + Perlu Dicek (Warning) */}
+      {/* 4. Baris Grafik + Peringatan: horizontal 2 kolom di desktop, stacking di mobile */}
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1.45fr_1fr]">
         <Panel
           title="Pemasukan per Minggu"
@@ -278,7 +281,7 @@ export default function DashboardPage() {
           ) : data?.peringatan?.length ? (
             <div className="max-h-60 space-y-2 overflow-y-auto pr-1">
               {data.peringatan.map((alert, index) => (
-                <div key={index} className="flex items-start gap-2.5 rounded-2xl bg-amber-50 p-3">
+                <div key={index} className="flex items-start gap-2.5 rounded-xl bg-amber-50 p-3">
                   <AlertTriangle size={16} className="mt-0.5 shrink-0 text-amber-700" />
                   <div className="min-w-0">
                     <p className="text-xs font-semibold leading-5 text-slate-900 sm:text-sm">{alert.message}</p>
@@ -290,7 +293,7 @@ export default function DashboardPage() {
               ))}
             </div>
           ) : (
-            <p className="rounded-2xl bg-brand-50 p-4 text-sm font-medium text-brand-800">Tidak ada peringatan untuk bulan ini.</p>
+            <p className="rounded-xl bg-brand-50 p-4 text-sm font-medium text-brand-800">Tidak ada peringatan untuk bulan ini.</p>
           )}
           {data?.meta?.total_peringatan > (data?.peringatan?.length || 0) && (
             <p className="mt-2.5 text-xs text-slate-600">
@@ -300,7 +303,7 @@ export default function DashboardPage() {
         </Panel>
       </div>
 
-      {/* Baris 3 (Desktop horizontal 3 kolom persis referensi, mobile stacking): Tutor teratas + Jenis les + Tempat belajar */}
+      {/* 5. Baris Komposisi: 3 kolom horizontal di desktop, stacking di mobile */}
       <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr]">
         <Panel title="Tutor Teratas" subtitle="Estimasi pemasukan dari sesi Hadir bulan ini." className="md:col-span-2 lg:col-span-1">
           {showSkeleton ? (
@@ -337,13 +340,10 @@ export default function DashboardPage() {
         </Panel>
       </div>
 
-      {/* Baris 4 (Desktop horizontal 2 kolom, mobile stacking): Ringkasan AI + Kepadatan per hari */}
-      <div className="mt-4 grid grid-cols-1 items-start gap-4 lg:grid-cols-[1.35fr_1fr]">
-        <AiSummaryCard month={month} tutorId="" tutorName="" summaryVersion={summaryVersion} />
-        <Panel title="Kepadatan Les per Hari" subtitle="Jumlah sesi Hadir per hari pada bulan ini.">
-          {showSkeleton ? <Skeleton className="h-44 w-full" /> : data?.grafik?.les_per_hari?.length ? <DayPills rows={data.grafik.les_per_hari} /> : <Empty />}
-        </Panel>
-      </div>
+      {/* 6. Kepadatan Les per Hari */}
+      <Panel title="Kepadatan Les per Hari" subtitle="Jumlah sesi Hadir per hari pada bulan ini." className="mt-4">
+        {showSkeleton ? <Skeleton className="h-44 w-full" /> : data?.grafik?.les_per_hari?.length ? <DayPills rows={data.grafik.les_per_hari} /> : <Empty />}
+      </Panel>
     </div>
   );
 }

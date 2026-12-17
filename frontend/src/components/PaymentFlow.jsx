@@ -88,7 +88,7 @@ export default function PaymentFlow({ studentsUrl, studentsParams, unpaidUrl, su
           </Field>
 
           {student && (
-            <div className="rounded-2xl bg-brand-50 p-3 text-sm text-brand-900">
+            <div className="rounded-xl bg-brand-50 p-3 text-sm text-brand-900">
               <p className="font-semibold">{student.nama}</p>
               <p className="mt-0.5 text-xs text-brand-800">
                 {student.jenis_les} · {lokasiLabel(student.lokasi_les)} · Tarif standar {rupiah(student.tarif)}/sesi
@@ -106,7 +106,7 @@ export default function PaymentFlow({ studentsUrl, studentsParams, unpaidUrl, su
             {!siswaId && <p className="mt-1.5 text-xs text-slate-600">Pilih siswa terlebih dahulu.</p>}
 
             {picked.length > 0 && (
-              <div className="mt-3 space-y-2 rounded-2xl border border-brand-100 bg-brand-50/50 p-3">
+              <div className="mt-3 space-y-2 rounded-xl border border-brand-100 bg-brand-50/50 p-3">
                 <div className="flex items-center justify-between text-xs font-semibold text-brand-900">
                   <span>{picked.length} sesi terpilih</span>
                   <span className="tabular-nums">{rupiah(total)}</span>
@@ -125,7 +125,7 @@ export default function PaymentFlow({ studentsUrl, studentsParams, unpaidUrl, su
                         type="button"
                         onClick={() => removePicked(item.sesi_id)}
                         aria-label={`Hapus sesi ${fmtDate(item.tanggal)}`}
-                        className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-slate-500 hover:bg-rose-50 hover:text-rose-700"
+                        className="grid h-7 w-7 shrink-0 place-items-center rounded-lg text-slate-500 hover:bg-rose-50 hover:text-rose-700"
                       >
                         <X size={14} />
                       </button>
@@ -148,8 +148,8 @@ export default function PaymentFlow({ studentsUrl, studentsParams, unpaidUrl, su
         </div>
       </Panel>
 
-      <div className="min-w-0 space-y-4 xl:sticky xl:top-24">
-        <div className="hero-card min-w-0 overflow-hidden rounded-3xl p-5 text-white">
+      <div className="min-w-0 space-y-4 xl:sticky xl:top-6">
+        <div className="hero-card min-w-0 overflow-hidden rounded-2xl p-5 text-white">
           <p className="text-xs font-semibold text-brand-100">Total Pembayaran</p>
           <p className="mt-2 whitespace-nowrap text-[clamp(1.6rem,8vw,2.25rem)] font-extrabold leading-tight tracking-tight tabular-nums">
             {rupiah(total)}
@@ -297,7 +297,7 @@ function SessionSheet({ open, onClose, student, unpaidUrl, initialPicked, onConf
 
       <div className="flex items-center justify-between px-5 py-2">
         <p className="text-xs font-semibold text-slate-700">{rows.length} sesi belum dibayar</p>
-        <button type="button" onClick={toggleAll} disabled={!rows.length} className="rounded-full px-3 py-1.5 text-xs font-semibold text-brand-800 hover:bg-brand-50 disabled:opacity-40">
+        <button type="button" onClick={toggleAll} disabled={!rows.length} className="rounded-lg px-3 py-1.5 text-xs font-semibold text-brand-800 hover:bg-brand-50 disabled:opacity-40">
           {allSelected ? 'Kosongkan' : 'Pilih semua'}
         </button>
       </div>
@@ -307,7 +307,7 @@ function SessionSheet({ open, onClose, student, unpaidUrl, initialPicked, onConf
         {loading && !rows.length ? [0, 1, 2].map((i) => <Skeleton key={i} className="h-16" />)
           : !rows.length ? <Empty text="Tidak ada sesi belum dibayar pada filter ini." />
             : rows.map((s) => (
-              <label key={s.sesi_id} className={`flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl border p-3 transition-colors active:bg-brand-100 ${selected[s.sesi_id] ? 'border-brand-600 bg-brand-50' : 'border-slate-200 bg-white hover:bg-brand-50'}`}>
+              <label key={s.sesi_id} className={`flex min-h-14 cursor-pointer items-center gap-3 rounded-xl border p-3 transition-colors active:bg-brand-100 ${selected[s.sesi_id] ? 'border-brand-600 bg-brand-50' : 'border-slate-200 bg-white hover:bg-brand-50'}`}>
                 <input type="checkbox" checked={!!selected[s.sesi_id]} onChange={() => toggle(s.sesi_id)} className="h-5 w-5 shrink-0 accent-[#1f7a4d]" />
                 <span className="min-w-0 flex-1">
                   <span className="flex items-center gap-1.5 text-sm font-semibold text-slate-900">

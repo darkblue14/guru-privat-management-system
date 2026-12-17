@@ -10,7 +10,8 @@
     "auth:create-tutor-invite": "node scripts/create-tutor-invite.js",
     "prisma:generate": "prisma generate",
     "db:migrate": "prisma migrate dev",
-    "db:seed": "prisma db seed"
+    "db:seed": "prisma db seed",
+    "seed:demo": "node scripts/seed-demo-accounts.js"
   },
   "dependencies": {
     "@prisma/client": "^6.2.1",

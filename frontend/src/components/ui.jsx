@@ -1,6 +1,12 @@
 import { Children, isValidElement, useEffect, useRef, useState } from 'react';
 import { Loader2, AlertCircle, CheckCircle2, Info, Check, ChevronDown, X } from 'lucide-react';
 
+// Skala sudut seragam (Design System):
+// - Kartu / Panel / Sidebar / Sheet / Modal : rounded-2xl (16px)
+// - Tombol / Input / Select / Nav / Notice  : rounded-xl  (12px)
+// - Item opsi dalam dropdown                : rounded-lg  (8px)
+// - Badge kecil, avatar, switch Segmented   : rounded-full
+
 export function PageTitle({ title, description, action }) {
   return <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
     <div className="min-w-0">
@@ -12,7 +18,7 @@ export function PageTitle({ title, description, action }) {
 }
 
 export function Panel({ title, subtitle, action, children, className = '' }) {
-  return <section className={`glass-surface min-w-0 w-full rounded-3xl p-4 md:p-5 ${className}`}>
+  return <section className={`glass-surface min-w-0 w-full rounded-2xl p-4 md:p-5 ${className}`}>
     {(title || subtitle || action) && <div className="mb-4 flex items-start justify-between gap-3">
       <div className="min-w-0">
         {title && <h2 className="font-semibold text-slate-900">{title}</h2>}
@@ -34,7 +40,7 @@ const buttonStyles = {
 export function Button({ children, variant = 'primary', loading = false, disabled = false, className = '', ...props }) {
   return <button
     disabled={disabled || loading}
-    className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-5 py-2 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${buttonStyles[variant]} ${className}`}
+    className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${buttonStyles[variant]} ${className}`}
     {...props}
   >
     {loading && <Loader2 size={16} className="animate-spin" />}{children}
@@ -48,7 +54,7 @@ export function Notice({ type = 'info', children }) {
     success: [CheckCircle2, 'bg-emerald-50 text-emerald-900 border-emerald-200'],
   };
   const [I, c] = cfg[type];
-  return <div className={`flex min-w-0 items-start gap-2 rounded-2xl border p-3 text-sm ${c}`}><I size={17} className="mt-0.5 shrink-0" /><div className="min-w-0 flex-1 break-words">{children}</div></div>;
+  return <div className={`flex min-w-0 items-start gap-2 rounded-xl border p-3 text-sm ${c}`}><I size={17} className="mt-0.5 shrink-0" /><div className="min-w-0 flex-1 break-words">{children}</div></div>;
 }
 
 export const locationOptions = [
@@ -131,7 +137,7 @@ export function Select({ value, onChange, children, className = '', required = f
         aria-expanded={open}
         onClick={() => { setOpen((v) => !v); setCursor(options.findIndex((o) => o.value === current)); }}
         onKeyDown={onKeyDown}
-        className={`flex min-h-11 w-full min-w-0 items-center justify-between gap-2.5 rounded-2xl border bg-white ${padLeftClass} pr-4 text-left text-sm transition-colors disabled:cursor-not-allowed disabled:bg-slate-100 ${open ? 'border-brand-600 bg-brand-50 ring-2 ring-brand-200' : 'border-slate-400 hover:bg-brand-50 active:bg-brand-100'} ${selected && selected.value !== '' ? 'text-slate-900' : 'text-slate-600'}`}
+        className={`flex min-h-11 w-full min-w-0 items-center justify-between gap-2.5 rounded-xl border bg-white ${padLeftClass} pr-4 text-left text-sm transition-colors disabled:cursor-not-allowed disabled:bg-slate-100 ${open ? 'border-brand-600 bg-brand-50 ring-2 ring-brand-200' : 'border-slate-400 hover:bg-brand-50 active:bg-brand-100'} ${selected && selected.value !== '' ? 'text-slate-900' : 'text-slate-600'}`}
         {...rest}
       >
         <span className="min-w-0 flex-1 truncate">{selected ? selected.label : '\u00a0'}</span>
@@ -139,7 +145,7 @@ export function Select({ value, onChange, children, className = '', required = f
       </button>
       {required && <input tabIndex={-1} aria-hidden="true" required value={current} onChange={() => {}} className="pointer-events-none absolute inset-x-0 bottom-0 h-px opacity-0" style={{ border: 0 }} />}
       {open && (
-        <div role="listbox" className="absolute left-0 right-0 top-full z-30 mt-2 max-h-64 overflow-y-auto rounded-2xl border border-slate-100 bg-white p-1.5 shadow-[0_12px_32px_rgba(16,35,26,0.16)]">
+        <div role="listbox" className="absolute left-0 right-0 top-full z-30 mt-1.5 max-h-64 overflow-y-auto rounded-xl border border-slate-100 bg-white p-1.5 shadow-[0_12px_32px_rgba(16,35,26,0.16)]">
           {options.map((o, index) => {
             const active = o.value === current;
             return (
@@ -151,7 +157,7 @@ export function Select({ value, onChange, children, className = '', required = f
                 disabled={o.disabled}
                 onClick={() => pick(o)}
                 onMouseEnter={() => setCursor(index)}
-                className={`flex min-h-11 w-full items-center justify-between gap-2 rounded-xl px-3 py-2 text-left text-sm transition-colors active:bg-brand-200 disabled:opacity-40 ${active ? 'bg-brand-100 font-semibold text-brand-900' : cursor === index ? 'bg-brand-50 text-slate-900' : 'text-slate-700 hover:bg-brand-50'}`}
+                className={`flex min-h-11 w-full items-center justify-between gap-2 rounded-lg px-3 py-2 text-left text-sm transition-colors active:bg-brand-200 disabled:opacity-40 ${active ? 'bg-brand-100 font-semibold text-brand-900' : cursor === index ? 'bg-brand-50 text-slate-900' : 'text-slate-700 hover:bg-brand-50'}`}
               >
                 <span className="min-w-0 break-words">{o.label}</span>
                 {active && <Check size={16} className="shrink-0 text-brand-700" />}
@@ -175,10 +181,10 @@ export function Field({ label, children, required, group = false }) {
   </Tag>;
 }
 
-export const inputClass = 'min-h-11 w-full min-w-0 rounded-2xl border border-slate-400 bg-white px-3 text-sm text-slate-900 outline-none transition-colors placeholder:text-slate-600 focus:border-brand-600 focus:ring-2 focus:ring-brand-200';
+export const inputClass = 'min-h-11 w-full min-w-0 rounded-xl border border-slate-400 bg-white px-3 text-sm text-slate-900 outline-none transition-colors placeholder:text-slate-600 focus:border-brand-600 focus:ring-2 focus:ring-brand-200';
 
 export function Empty({ text = 'Belum ada data untuk ditampilkan.' }) {
-  return <div className="rounded-2xl border border-dashed border-slate-300 bg-slate-50 px-4 py-10 text-center text-sm text-slate-600">{text}</div>;
+  return <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50 px-4 py-10 text-center text-sm text-slate-600">{text}</div>;
 }
 
 export function Skeleton({ className = '' }) {
@@ -211,7 +217,7 @@ export function Sheet({ open, onClose, title, subtitle, children, footer }) {
         aria-modal="true"
         aria-label={title}
         onClick={(e) => e.stopPropagation()}
-        className="flex max-h-[92dvh] w-full flex-col rounded-t-4xl bg-white shadow-2xl md:max-h-[85vh] md:max-w-xl md:rounded-4xl"
+        className="flex max-h-[92dvh] w-full flex-col rounded-t-2xl bg-white shadow-2xl md:max-h-[85vh] md:max-w-xl md:rounded-2xl"
       >
         <div className="mx-auto mt-2.5 h-1.5 w-10 shrink-0 rounded-full bg-slate-300 md:hidden" />
         <div className="flex items-start justify-between gap-3 px-5 pb-3 pt-3 md:pt-5">
@@ -219,10 +225,10 @@ export function Sheet({ open, onClose, title, subtitle, children, footer }) {
             <h2 className="text-lg font-extrabold text-slate-900">{title}</h2>
             {subtitle && <p className="mt-0.5 text-xs text-slate-600">{subtitle}</p>}
           </div>
-          <button type="button" onClick={onClose} aria-label="Tutup" className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-canvas text-slate-700 hover:bg-brand-100"><X size={18} /></button>
+          <button type="button" onClick={onClose} aria-label="Tutup" className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-canvas text-slate-700 hover:bg-brand-100"><X size={18} /></button>
         </div>
         {children}
-        {footer && <div className="rounded-b-4xl border-t border-slate-100 bg-white p-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:px-5">{footer}</div>}
+        {footer && <div className="rounded-b-2xl border-t border-slate-100 bg-white p-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:px-5">{footer}</div>}
       </div>
     </div>
   );

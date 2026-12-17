@@ -23,7 +23,7 @@ input:disabled, select:disabled, textarea:disabled { background-color: #e6ebe8; 
 @layer components {
   /* Kartu putih membulat lembut, tanpa blur (ringan di HP) */
   .glass-surface { @apply border border-white bg-white shadow-[0_1px_2px_rgba(16,35,26,0.04)]; }
-  .skeleton { @apply animate-pulse rounded-2xl bg-slate-200/80; }
+  .skeleton { @apply animate-pulse rounded-xl bg-slate-200/80; }
   /* Pola arsir khas gaya Donezo untuk data kosong/rendah */
   .hatch { background-image: repeating-linear-gradient(135deg, #b6c4bb 0 1.5px, transparent 1.5px 6px); background-color: #eef1ef; }
   /* Kartu hero hijau tua */

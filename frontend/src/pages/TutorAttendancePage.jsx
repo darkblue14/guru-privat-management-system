@@ -212,7 +212,7 @@ export default function TutorAttendancePage() {
                         disabled={locked}
                         aria-pressed={row.status === status}
                         onClick={() => changeRow(row.jadwal_id, { status })}
-                        className={`min-h-11 rounded-full border px-2 text-xs font-semibold transition disabled:cursor-not-allowed disabled:opacity-60 ${statusStyles[status][row.status === status ? 'selected' : 'idle']}`}
+                        className={`min-h-11 rounded-xl border px-2 text-xs font-semibold transition disabled:cursor-not-allowed disabled:opacity-60 ${statusStyles[status][row.status === status ? 'selected' : 'idle']}`}
                       >
                         {status}
                       </button>
@@ -231,7 +231,7 @@ export default function TutorAttendancePage() {
                     </button>
 
                     {isOpen && (
-                      <div className="mt-3 grid gap-3 rounded-2xl bg-canvas/70 p-3 sm:grid-cols-2">
+                      <div className="mt-3 grid gap-3 rounded-xl bg-canvas/70 p-3 sm:grid-cols-2">
                         <Field label="Tipe Pembelajaran" group>
                           <Segmented ariaLabel="Tipe Pembelajaran" value={row.jenis_les} onChange={(v) => changeRow(row.jadwal_id, { jenis_les: v })} options={['Calistung', 'Mapel']} />
                         </Field>
@@ -279,7 +279,7 @@ export default function TutorAttendancePage() {
             );
           })}
 
-          <div className="sticky bottom-2 z-10 rounded-3xl border border-slate-200 bg-white p-3 shadow-md md:p-4">
+          <div className="sticky bottom-2 z-10 rounded-2xl border border-slate-200 bg-white p-3 shadow-md md:p-4">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <p className="text-xs text-slate-600">{editableSelected.length} dari {rows.length} sesi siap disimpan</p>
               <Button className="w-full sm:w-auto" onClick={saveAttendance} loading={saving} disabled={!editableSelected.length}>
