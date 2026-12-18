@@ -5,8 +5,6 @@
 
 ---
 
-## 1. Status Akhir dan Perubahan Proyek
-
 Tabel berikut membandingkan hasil akhir implementasi pada repositori Web App (`guru-privat-management-system`) dan Layanan AI (`guru-privat-ai-service`) terhadap spesifikasi awal proyek:
 
 | Fitur / Hasil Kerja | Target Awal / Indikator Selesai | Status dan Bukti | Perubahan / Kendala |
@@ -21,16 +19,3 @@ Tabel berikut membandingkan hasil akhir implementasi pada repositori Web App (`g
 | **Ringkasan Bisnis Gen AI (`POST /ai-summary`)** | Menghasilkan ringkasan keuangan bulanan bahasa Indonesia polos (2–3 kalimat) via API LLM proprietary, cache fingerprint, riwayat DB, & *fallback* saat LLM gagal. | **Selesai** — Terimplementasi pada `guru-privat-ai-service/src/guru_privat_ai_service/main.py` (`any-llm-sdk` / `gemini-2.5-flash`), dokumentasi Swagger `/docs`, serta `ai.service.js` & `AiSummaryCard.jsx` (`FR-A10`). Pengujian unit & API *mocked* LLM (`success` & `fallback`) lulus di `tests/test_api.py`. | Tidak memakai RAG/Vector DB karena ringkasan mengolah angka agregat terstruktur yang dihitung di Python terlebih dahulu agar bebas salah hitung. |
 
 ---
-
-## 2. Pengujian Aplikasi dan Komponen Pendukung
-
-Pengujian dilakukan melalui **Unit Test** (validator Joi, build frontend, logika & skema Pydantic AI Service), **Integration Test** (Prisma ↔ Supabase, service backend ↔ DB, FastAPI `TestClient` ↔ `model_tarif.pkl`), dan **Uji Alur / Kemudahan Pakai (UAT)**:
-
-| Alur / Aspek Diuji | Skenario dan Hasil Diharapkan | Hasil Aktual / Bukti | Kendala / Tindak Lanjut |
-|---|---|---|---|
-| **Build Produksi Frontend & Struktur Halaman** | Menjalankan build produksi Vite (`npm run build --prefix frontend`) tanpa error serta memecah halaman per *chunk* untuk performa mobile. | **Lulus** — Seluruh `2077 modules` ter-bundle bersih tanpa error dan terpecah per halaman (`DashboardPage`, `LaporanPage`, `AbsensiPage`, `PaymentFlow`, `MasterPage`, dll.) ([04a_UNIT_TEST.md](./04a_UNIT_TEST.md) `UT-01`). | Tidak ada. |
-| **Penanganan Input Salah / Kosong (Backend & AI Service)** | Mengirim `sesi_ids: []` pada pembayaran, password `< 12` karakter, atau kombinasi tarif invalid (`Calistung + 90 mnt`, `Tempat + jarak_km: 5.0`). Diharapkan ditolak (`400`/`422`) dengan pesan bahasa Indonesia yang jelas. | **Lulus** — Validator Joi menolak payload invalid (`UT-02`); `FeeRequest` Pydantic menolak seluruh kombinasi invalid dengan HTTP `422` pada `tests/test_unit_helpers.py` & `tests/test_api.py` (`23/23` test AI Service lulus). | Tidak ada. |
-| **Alur Utama: Jadwal → Absensi → Estimasi Tarif → Pembayaran → Laporan** | Mengecek sinkronisasi skema DB, mengambil jadwal & siswa binaan (`T009`), memilih sesi belum dibayar, menghitung tarif ML pada 4 zona jarak, dan menarik laporan + Export CSV. | **Lulus** — 5 migrasi Prisma sinkron ke Supabase (`IT-01`), `laporan.service.getReport()` & `exportCsv()` (4.701 sesi / Rp 91.850.000) sesuai filter (`IT-02`), `tutor.service` & `pembayaran.service` (`T009`) akurat (`IT-03`), serta `POST /predict-fee` dengan `model_tarif.pkl` mengembalikan tarif tepat di 4 skenario (`test_predict_fee_scenarios_with_real_model`). | Sempat ditemukan bug path `model_tarif.pkl` (`503 Service Unavailable`) saat uji awal AI Service; sudah diperbaiki di `main.py` (`PACKAGE_DIR / "model" / "model_tarif.pkl"`) dan lulus uji ulang (`23/23`). |
-| **Keamanan Akses API (`X-API-Key`)** | Memanggil `POST /predict-fee` tanpa header `X-API-Key` (`401`), dengan key salah (`403`), dan saat `AI_API_SECRET` belum diset (`500`). | **Lulus** — `test_missing_or_invalid_api_key` dan `test_missing_server_secret_returns_500` lulus di `tests/test_api.py`. | Tidak ada. |
-| **Penanganan Kegagalan Layanan AI (`/ai-summary` Fallback)** | Memanggil `POST /ai-summary` saat API LLM mengalami timeout/limit kuota, tidak ada API key, atau data `0` sesi. Diharapkan tetap merespons `200 OK` dengan ringkasan teks polos bahasa Indonesia (`source: "fallback"`). | **Lulus** — `test_llm_failure_falls_back_cleanly`, `test_no_llm_key_uses_deterministic_fallback`, dan `test_zero_sessions_returns_fallback` seluruhnya mengembalikan `200 OK` dengan teks polos bahasa Indonesia ([tests/test_api.py](file:///home/takofaru/Data/guru-privat-ai-service/tests/test_api.py)). | Tidak ada. |
-| **Kemudahan Penggunaan & Alur Navigasi Pengguna (UAT)** | Pengguna/anggota tim mencoba login, mencari menu di HP (`390px`) & desktop, memahami label (*Di Tempat Les*, *Di Tempat Pelajar*, lama perjalanan sekali jalan), menyelesaikan alur absensi–pembayaran–ringkasan AI, dan membaca pesan berhasil/gagal. | **Belum diisi hasil akhir** — Panduan tugas lapangan (`UAT-A1`–`UAT-A5`, `UAT-T1`–`UAT-T4`), kuesioner skala 1–5, dan skenario browser (`TC-01`–`TC-19`) sudah disiapkan di [05_PANDUAN_DAN_BERITA_ACARA_UAT.md](./05_PANDUAN_DAN_BERITA_ACARA_UAT.md) & [06_TEST_CASES_APLIKASI.md](./06_TEST_CASES_APLIKASI.md). *(Isi kolom ini setelah sesi uji langsung di browser/HP selesai dijalankan.)* | Menunggu eksekusi & dokumentasi bukti screenshot uji browser/UAT bersama Mbak Nella dan perwakilan Tutor. |
