@@ -44,6 +44,7 @@ model Tutor {
 model TutorInvite {
   tutor_id   String    @id @db.VarChar(20)
   token_hash String    @unique @db.VarChar(64)
+  invite_code String?  @unique @db.VarChar(12)
   expires_at DateTime
   used_at    DateTime?
   created_at DateTime  @default(now())

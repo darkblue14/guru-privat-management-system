@@ -18,6 +18,24 @@ const cookieOptions = () => ({
   maxAge: 8 * 60 * 60 * 1000,
 });
 
+router.post('/invite/validate', asyncHandler(async (req, res) => {
+  const inviteCode = typeof req.body?.invite_code === 'string' ? req.body.invite_code.trim().toUpperCase() : '';
+  if (!inviteCode || inviteCode.length > 128) {
+    throw new AppError('Kode undangan tidak valid.', 400, 'INVALID_INVITE');
+  }
+
+  const tokenHash = createHash('sha256').update(inviteCode).digest('hex');
+  const invite = await prisma.tutorInvite.findFirst({
+    where: { OR: [{ invite_code: inviteCode }, { token_hash: tokenHash }] },
+    include: { tutor: { select: { status: true } } },
+  });
+  if (!invite || invite.used_at || invite.expires_at <= new Date() || invite.tutor.status !== 'Aktif') {
+    throw new AppError('Kode undangan tidak valid, kedaluwarsa, atau sudah digunakan.', 400, 'INVALID_INVITE');
+  }
+
+  success(res, { valid: true }, 'Kode undangan valid');
+}));
+
 function issueSessionCookie(res, user) {
   const secret = requireAuth.getSecret();
   const token = jwt.sign(
@@ -60,13 +78,14 @@ router.post('/login', asyncHandler(async (req, res) => {
 
 router.post('/register/tutor', asyncHandler(async (req, res) => {
   const body = req.body || {};
-  const inviteCode = typeof body.invite_code === 'string' ? body.invite_code.trim() : '';
+  const inviteCode = typeof body.invite_code === 'string' ? body.invite_code.trim().toUpperCase() : '';
+  const name = typeof body.name === 'string' ? body.name.trim() : '';
   const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
   const password = typeof body.password === 'string' ? body.password : '';
 
-  if (!inviteCode || inviteCode.length > 128 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
+  if (!inviteCode || inviteCode.length > 128 || name.length < 1 || name.length > 120 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
     || email.length > 255 || password.length < 12 || Buffer.byteLength(password) > 72) {
-    throw new AppError('Kode undangan, email, atau password tidak valid.', 400, 'VALIDATION_ERROR');
+    throw new AppError('Kode undangan, nama, email, atau password tidak valid.', 400, 'VALIDATION_ERROR');
   }
 
   const tokenHash = createHash('sha256').update(inviteCode).digest('hex');
@@ -75,8 +94,8 @@ router.post('/register/tutor', asyncHandler(async (req, res) => {
   let user;
   try {
     user = await prisma.$transaction(async (tx) => {
-      const invite = await tx.tutorInvite.findUnique({
-        where: { token_hash: tokenHash },
+      const invite = await tx.tutorInvite.findFirst({
+        where: { OR: [{ invite_code: inviteCode }, { token_hash: tokenHash }] },
         include: { tutor: { select: { nama: true, status: true } } },
       });
       if (!invite || invite.used_at || invite.expires_at <= now || invite.tutor.status !== 'Aktif') {
@@ -99,7 +118,7 @@ router.post('/register/tutor', asyncHandler(async (req, res) => {
 
       return tx.appUser.create({
         data: {
-          name: invite.tutor.nama,
+          name,
           email,
           password_hash: passwordHash,
           role: 'TUTOR',

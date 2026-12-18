@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
-import { Plus, Search, Edit2, Power, Trash2, Users, GraduationCap, Tags, CalendarDays } from 'lucide-react';
+import { Plus, Search, Edit2, Power, Trash2, Users, GraduationCap, Tags, CalendarDays, KeyRound } from 'lucide-react';
 import axiosClient from '../api/axiosClient';
 import { rupiah, errorMessage } from '../utils/format';
 import { PageTitle, Panel, Button, Field, Segmented, locationOptions, lokasiLabel, inputClass, Notice, Empty, Select } from '../components/ui';
@@ -79,6 +79,8 @@ export default function MasterPage() {
   const [saving, setSaving] = useState(false);
   const [page, setPage] = useState(1);
   const [meta, setMeta] = useState({ total: 0, limit: 20 });
+  const [invites, setInvites] = useState([]);
+  const [generatingInvite, setGeneratingInvite] = useState('');
 
   const load = async () => {
     setLoading(true);
@@ -87,6 +89,10 @@ export default function MasterPage() {
       const response = await axiosClient.get(config.endpoint, { params: { page, limit: 20, search } });
       setRows(response.data?.data || []);
       setMeta(response.data?.meta || { total: 0, limit: 20 });
+      if (kind === 'tutor') {
+        const inviteResponse = await axiosClient.get('/tutor-invites');
+        setInvites(inviteResponse.data?.data || []);
+      }
       if (kind === 'siswa' || kind === 'jadwal') {
         const [tutorResponse, studentResponse] = await Promise.all([
           axiosClient.get('/tutors', { params: { limit: 100, status: 'Aktif' } }),
@@ -161,6 +167,19 @@ export default function MasterPage() {
       await load();
     } catch (requestError) {
       setError(errorMessage(requestError));
+    }
+  };
+
+  const generateInvite = async (row) => {
+    setGeneratingInvite(row.tutor_id);
+    setError('');
+    try {
+      await axiosClient.post(`/tutor-invites/${row.tutor_id}`);
+      await load();
+    } catch (requestError) {
+      setError(errorMessage(requestError));
+    } finally {
+      setGeneratingInvite('');
     }
   };
 
@@ -263,6 +282,8 @@ export default function MasterPage() {
   const renderTutorCard = (row) => {
     const tone = tutorTone(row.tutor_id);
     const active = row.status === 'Aktif';
+    const invite = invites.find((item) => item.tutor_id === row.tutor_id);
+    const inviteValid = invite?.code && !invite.used_at && new Date(invite.expires_at) > new Date();
     return (
       <article key={row.tutor_id} className={`min-w-0 rounded-2xl border p-4 shadow-sm transition hover:shadow-md ${tone.card}`}>
         <div className="mb-4 flex items-start justify-between gap-3">
@@ -281,6 +302,22 @@ export default function MasterPage() {
           <div className="min-w-0"><dt className="text-xs text-slate-600">Desa</dt><dd className="break-words font-medium text-slate-800">{row.desa || '-'}</dd></div>
           <div className="min-w-0"><dt className="text-xs text-slate-600">Nomor HP</dt><dd className="break-all font-medium text-slate-800">{row.no_hp || '-'}</dd></div>
         </dl>
+        <div className="mb-4 rounded-xl border border-slate-200 bg-white/80 p-3">
+          <div className="flex items-center justify-between gap-2">
+            <span className="flex items-center gap-1.5 text-xs font-semibold text-slate-700"><KeyRound size={14} /> Kode undangan</span>
+            <button type="button" disabled={!active || generatingInvite === row.tutor_id} onClick={() => generateInvite(row)} className="rounded-lg border border-brand-200 px-2.5 py-1.5 text-xs font-semibold text-brand-800 hover:bg-brand-50 disabled:cursor-not-allowed disabled:opacity-50">
+              {generatingInvite === row.tutor_id ? 'Membuat...' : invite ? 'Buat ulang' : 'Buat kode'}
+            </button>
+          </div>
+          {inviteValid ? (
+            <>
+              <p className="mt-2 font-mono text-lg font-bold tracking-[0.18em] text-slate-900">{invite.code}</p>
+              <p className="mt-1 text-[11px] text-slate-500">Kadaluarsa {new Date(invite.expires_at).toLocaleString('id-ID')}</p>
+            </>
+          ) : (
+            <p className="mt-2 text-xs text-slate-500">{invite?.used_at ? 'Kode sudah digunakan.' : invite ? 'Kode kedaluwarsa atau tidak berlaku.' : 'Belum ada kode undangan.'}</p>
+          )}
+        </div>
         {renderCardActions(row, active)}
       </article>
     );

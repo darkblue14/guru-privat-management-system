@@ -45,9 +45,10 @@ export function AuthProvider({ children }) {
       setUser(authenticatedUser);
       return authenticatedUser;
     },
-    registerTutor: async (inviteCode, email, password) => {
+    registerTutor: async (inviteCode, name, email, password) => {
       const response = await axiosClient.post('/auth/register/tutor', {
         invite_code: inviteCode,
+        name,
         email,
         password,
       });

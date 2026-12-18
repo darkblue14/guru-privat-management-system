@@ -18,14 +18,15 @@ async function main() {
   });
   if (existingUser) throw new Error('Tutor ini sudah memiliki akun.');
 
-  const inviteCode = randomBytes(32).toString('base64url');
+  const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const inviteCode = Array.from(randomBytes(8), (byte) => alphabet[byte % alphabet.length]).join('');
   const tokenHash = createHash('sha256').update(inviteCode).digest('hex');
   const expiresAt = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000);
 
   await prisma.tutorInvite.upsert({
     where: { tutor_id: tutorId },
-    create: { tutor_id: tutorId, token_hash: tokenHash, expires_at: expiresAt },
-    update: { token_hash: tokenHash, expires_at: expiresAt, used_at: null },
+    create: { tutor_id: tutorId, invite_code: inviteCode, token_hash: tokenHash, expires_at: expiresAt },
+    update: { invite_code: inviteCode, token_hash: tokenHash, expires_at: expiresAt, used_at: null, created_at: new Date() },
   });
 
   console.log(`Kode undangan untuk ${tutor.nama} (sekali pakai, berlaku 7 hari):`);
