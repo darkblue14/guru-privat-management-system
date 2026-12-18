@@ -3,6 +3,10 @@
     {
       "source": "/api/v1/:path*",
       "destination": "https://guru-privat-management-system.vercel.app/api/v1/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
   ]
 }
