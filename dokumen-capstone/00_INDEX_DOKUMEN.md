@@ -14,6 +14,7 @@ Folder ini berisi seluruh dokumen siap pakai & *blueprint* operasional untuk **F
 | 05 | [05_PANDUAN_DAN_BERITA_ACARA_UAT.md](./05_PANDUAN_DAN_BERITA_ACARA_UAT.md) | **Panduan & Berita Acara UAT**: lembar tugas uji coba untuk **Mbak Nella (Admin)** dan **Tutor**, daftar konfirmasi aturan bisnis, kuesioner kepuasan, dan form persetujuan (*sign-off*). | Siap dipakai saat sesi UAT |
 | 06 | [06_TEST_CASES_APLIKASI.md](./06_TEST_CASES_APLIKASI.md) | **Dokumen Test Case Pengujian Aplikasi (App Testing)**: 19 skenario uji end-to-end (`TC-01`–`TC-19`) lengkap dengan prakondisi, data uji, langkah pengujian, dan hasil yang diharapkan. | Siap pakai untuk eksekusi |
 | 07 | [07_LAPORAN_HASIL_AKHIR_PROYEK.md](./07_LAPORAN_HASIL_AKHIR_PROYEK.md) | **Laporan Hasil Akhir Proyek**: ringkasan Status Akhir & Perubahan Proyek dibandingkan rencana awal serta rekap hasil pengujian aplikasi & komponen pendukung. | Siap pakai (tinggal lengkapi bukti UAT/browser) |
+| 08 | [08_LAPORAN_HASIL_PENGUJIAN_LENGKAP.md](./08_LAPORAN_HASIL_PENGUJIAN_LENGKAP.md) | **Laporan Hasil Pengujian Lengkap (Web App & AI Service)**: rekap hasil aktual dari `Testing_Guru_Privat_A26-CS295_updated (1).xlsx` (38 Pass, 2 Fail) + hasil 23/23 automated tests AI Service. | Terisi sesuai hasil uji aktual |
 
 ---
 
