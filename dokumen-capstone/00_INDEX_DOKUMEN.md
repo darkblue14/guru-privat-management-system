@@ -13,6 +13,7 @@ Folder ini berisi seluruh dokumen siap pakai & *blueprint* operasional untuk **F
 | 04b | [04b_INTEGRATION_TEST.md](./04b_INTEGRATION_TEST.md) | **Laporan Integration Test**: pengujian integrasi Backend Express ↔ PostgreSQL/Prisma dan Backend Express ↔ AI Service FastAPI. | Terisi sebagian + daftar uji integrasi |
 | 05 | [05_PANDUAN_DAN_BERITA_ACARA_UAT.md](./05_PANDUAN_DAN_BERITA_ACARA_UAT.md) | **Panduan & Berita Acara UAT**: lembar tugas uji coba untuk **Mbak Nella (Admin)** dan **Tutor**, daftar konfirmasi aturan bisnis, kuesioner kepuasan, dan form persetujuan (*sign-off*). | Siap dipakai saat sesi UAT |
 | 06 | [06_TEST_CASES_APLIKASI.md](./06_TEST_CASES_APLIKASI.md) | **Dokumen Test Case Pengujian Aplikasi (App Testing)**: 19 skenario uji end-to-end (`TC-01`–`TC-19`) lengkap dengan prakondisi, data uji, langkah pengujian, dan hasil yang diharapkan. | Siap pakai untuk eksekusi |
+| 07 | [07_LAPORAN_HASIL_AKHIR_PROYEK.md](./07_LAPORAN_HASIL_AKHIR_PROYEK.md) | **Laporan Hasil Akhir Proyek**: ringkasan Status Akhir & Perubahan Proyek dibandingkan rencana awal serta rekap hasil pengujian aplikasi & komponen pendukung. | Siap pakai (tinggal lengkapi bukti UAT/browser) |
 
 ---
 
