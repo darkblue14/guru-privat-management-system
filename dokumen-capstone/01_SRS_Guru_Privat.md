@@ -40,7 +40,7 @@
 | FR-T06 | Mencatat pembayaran siswa binaannya dengan memilih sesi `Hadir` yang belum dibayar melalui *bottom sheet* (mobile) / dialog overlay (desktop) (`GET /tutor/payments/unpaid-sessions`, `POST /tutor/payments`) | ✅ Terimplementasi |
 | FR-T07 | Mengubah nama, email login, dan password akun sendiri (`/tutor/profil`) | ✅ Terimplementasi |
 | FR-T08 | Melihat riwayat absensi & rekap sesi bulanan pribadi khusus tutor | ⏳ Rencana pengembangan berikutnya |
-| FR-T09 | Pembuatan kode undangan akun tutor langsung dari UI Admin (saat ini lewat CLI `create-tutor-invite.js`) | ⏳ Rencana pengembangan berikutnya |
+| FR-T09 | Pembuatan kode undangan akun tutor langsung dari UI Admin (`GET /master/tutor-invites`, `POST /master/tutor-invites/:tutorId`) | ✅ Terimplementasi |
 
 ### 3.3 Modul Admin
 | ID | Kebutuhan | Status |
