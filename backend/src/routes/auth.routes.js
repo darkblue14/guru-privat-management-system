@@ -11,6 +11,11 @@ const validate = require('../middlewares/validateRequest');
 const authValidator = require('../validators/auth.validator');
 const env = require('../config/env');
 
+router.use((req, res, next) => {
+  res.set('Cache-Control', 'no-store');
+  next();
+});
+
 const cookieOptions = () => ({
   httpOnly: true,
   secure: env.cookieSecure,
