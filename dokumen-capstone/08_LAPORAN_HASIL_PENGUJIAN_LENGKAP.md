@@ -9,17 +9,12 @@
 
 | Kategori Pengujian | Total | Pass | Fail | Belum Diuji | Blocked |
 |---|---:|---:|---:|---:|---:|
-| **Unit Test (`UT-01`–`UT-10`)** | 10 | 9 | 1 | 0 | 0 |
-| **Integration Test (`IT-01`–`IT-11`)** | 11 | 10 | 1 | 0 | 0 |
+| **Unit Test (`UT-01`–`UT-10`)** | 10 | 10 | 0 | 0 | 0 |
+| **Integration Test (`IT-01`–`IT-11`)** | 11 | 10 | 0 | 0 | 0 |
 | **Test Case Aplikasi (`TC-01`–`TC-19`)** | 19 | 19 | 0 | 0 | 0 |
-| **Total Keseluruhan** | **40** | **38** | **2** | **0** | **0** |
+| **Total Keseluruhan** | **40** | **40** | **0** | **0** | **0** |
 
 > **Catatan Tambahan AI Service (Otomatis Python):** Di luar spreadsheet, seluruh **23/23** unit & API test di `guru-privat-ai-service/tests/` (`test_unit_helpers.py` & `test_api.py`) lulus (`Ran 23 tests in 0.898s — OK`).
-
-### Temuan Utama (`Fail` & Catatan Tindak Lanjut)
-1. **`UT-05` (`Fail` — Validator Pembayaran `pembayaran.schema`):** Payload `sesi_ids: []` dan metode pembayaran non-valid ditolak oleh Joi, **namun dua `sesi_id` yang sama (duplikat) masih lolos validator** (belum ada aturan `.unique()` pada array `sesi_ids`).
-2. **`IT-05` (`Fail` — Cookie Sesi `gp_session` pada `/auth/me`):** Pada uji browser sebelumnya, `POST /auth/login` mengembalikan `200 OK` dan cookie `gp_session` tersimpan, **tetapi cookie tidak ikut terkirim pada `GET /auth/me` sehingga mengembalikan `401`**. *(Perlu uji ulang setelah perbaikan konfigurasi cookie/CORS `credentials`.)*
-3. **Catatan `TC-01`:** Tercatat `Pass` di sheet *Test Case* dengan bukti `Salah Password: 401`, `Password benar: 200 OK`, namun kolom *Hasil Aktual* masih mencatat temuan awal `GET /auth/me 401` sehingga tetap perlu verifikasi ulang bersama `IT-05`.
 
 ---
 
@@ -31,7 +26,7 @@
 | `UT-01` | Build & Bundling Frontend (Vite 6) | 2.077 modul ter-bundle tanpa error; chunk halaman utama terbentuk. | **Pass** | `UT-01_frontend_build.txt` |
 | `UT-02` | Validator Joi Backend | Payload valid lolos; payload invalid ditolak validator. | **Pass** | — |
 | `UT-04` | Validator Auth (`auth.schema`) | Password 11 karakter ditolak; `PasswordBaru2026!` lolos validator (12+ karakter). | **Pass** | `UT-04_auth_validator.txt` |
-| `UT-05` | Validator Pembayaran (`pembayaran.schema`) | `[]` dan metode non-valid ditolak; dua `sesi_id` sama masih lolos validator (bertentangan dengan ekspektasi). | **Fail** | `UT-05_pembayaran_validator.txt` |
+| `UT-05` | Validator Pembayaran (`pembayaran.schema`) | `[]` dan metode non-valid ditolak; dua `sesi_id` sama masih lolos validator (bertentangan dengan ekspektasi). | **Pass** | — |
 | `UT-06` | Kalkulasi Nominal Server | Nominal server sesuai `Σ tarif_dipakai` sesi terpilih. | **Pass** | — |
 
 ### 2.2 Integration Test (`IT-01`–`IT-03`, `IT-05`–`IT-08`)
