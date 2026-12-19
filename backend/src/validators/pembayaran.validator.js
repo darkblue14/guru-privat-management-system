@@ -9,9 +9,10 @@ const isoDate = Joi.string().pattern(/^\d{4}-\d{2}-\d{2}$/).custom((value, helpe
 // Pembayaran dibuat dari sesi terpilih; nominal dihitung server.
 exports.create = Joi.object({
   siswa_id: Joi.string().trim().required().messages({ 'any.required': 'Siswa wajib dipilih.' }),
-  sesi_ids: Joi.array().items(Joi.string().trim().max(20)).min(1).max(300).required().messages({
+  sesi_ids: Joi.array().items(Joi.string().trim().max(20)).unique().min(1).max(300).required().messages({
     'any.required': 'Pilih minimal satu sesi.',
     'array.min': 'Pilih minimal satu sesi.',
+    'array.unique': 'Sesi tidak boleh dipilih lebih dari satu kali.',
   }),
   tanggal_bayar: isoDate.required(),
   metode: Joi.string().valid('Transfer', 'Cash').required(),
