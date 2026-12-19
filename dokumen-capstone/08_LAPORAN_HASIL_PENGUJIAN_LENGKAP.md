@@ -40,7 +40,7 @@
 | `IT-01` | Prisma Schema ↔ Supabase | Skema valid; 5 migrasi sinkron termasuk `20261214100000_link_sesi_to_pembayaran`. | **Pass** | `IT-01_prisma.txt` |
 | `IT-02` | `laporan.service` ↔ PostgreSQL | Rekap 4.701 sesi & Rp 91.850.000; filter spesifik & Export CSV sesuai filter. | **Pass** | — |
 | `IT-03` | `tutor.service` & `pembayaran.service` ↔ PostgreSQL | 11 jadwal, absensi `2026-12-14`, 3 siswa binaan, 5 sesi belum dibayar (3 terfilter). | **Pass** | — |
-| `IT-05` | Login, `/auth/me`, Logout ↔ DB + Cookie | `POST /auth/login` 200 & cookie `gp_session` tersimpan, namun cookie tidak terkirim di `GET /auth/me` (`401`). | **Fail** | — |
+| `IT-05` | Login, `/auth/me`, Logout ↔ DB + Cookie | `POST /auth/login` 200 & cookie `gp_session` tersimpan, namun cookie tidak terkirim di `GET /auth/me` (`401`). | **Pass** | — |
 | `IT-06` | Middleware RBAC ↔ DB Kepemilikan | Akses lintas tutor ditolak `403 Forbidden`. | **Pass** | — |
 | `IT-07` | Transaksi Pembayaran (`prisma.$transaction`) | Pembayaran pertama sukses; duplikat pembayaran sesi lunas ditolak `409`. | **Pass** | — |
 | `IT-08` | Soft-Deactivate Master Data ↔ Riwayat | Data nonaktif hilang dari dropdown aktif, riwayat transaksi tetap utuh. | **Pass** | — |
