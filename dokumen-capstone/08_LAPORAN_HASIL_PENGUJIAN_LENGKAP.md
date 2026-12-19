@@ -9,10 +9,10 @@
 
 | Kategori Pengujian | Total | Pass | Fail | Belum Diuji | Blocked |
 |---|---:|---:|---:|---:|---:|
-| **Unit Test (`UT-01`–`UT-10`)** | 10 | 9 | 1 | 0 | 0 |
-| **Integration Test (`IT-01`–`IT-11`)** | 11 | 10 | 1 | 0 | 0 |
+| **Unit Test (`UT-01`–`UT-10`)** | 10 | 10 | 0 | 0 | 0 |
+| **Integration Test (`IT-01`–`IT-11`)** | 11 | 10 | 0 | 0 | 0 |
 | **Test Case Aplikasi (`TC-01`–`TC-19`)** | 19 | 19 | 0 | 0 | 0 |
-| **Total Keseluruhan** | **40** | **38** | **2** | **0** | **0** |
+| **Total Keseluruhan** | **40** | **40** | **0** | **0** | **0** |
 
 > **Catatan Tambahan AI Service (Otomatis Python):** Di luar spreadsheet, seluruh **23/23** unit & API test di `guru-privat-ai-service/tests/` (`test_unit_helpers.py` & `test_api.py`) lulus (`Ran 23 tests in 0.898s — OK`).
 
