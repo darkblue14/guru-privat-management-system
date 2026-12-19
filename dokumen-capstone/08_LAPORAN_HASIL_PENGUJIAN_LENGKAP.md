@@ -10,7 +10,7 @@
 | Kategori Pengujian | Total | Pass | Fail | Belum Diuji | Blocked |
 |---|---:|---:|---:|---:|---:|
 | **Unit Test (`UT-01`–`UT-10`)** | 10 | 10 | 0 | 0 | 0 |
-| **Integration Test (`IT-01`–`IT-11`)** | 11 | 10 | 0 | 0 | 0 |
+| **Integration Test (`IT-01`–`IT-11`)** | 11 | 11 | 0 | 0 | 0 |
 | **Test Case Aplikasi (`TC-01`–`TC-19`)** | 19 | 19 | 0 | 0 | 0 |
 | **Total Keseluruhan** | **40** | **40** | **0** | **0** | **0** |
 
