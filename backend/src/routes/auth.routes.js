@@ -9,12 +9,13 @@ const { success } = require('../utils/apiResponse');
 const requireAuth = require('../middlewares/requireAuth');
 const validate = require('../middlewares/validateRequest');
 const authValidator = require('../validators/auth.validator');
+const env = require('../config/env');
 
 const cookieOptions = () => ({
   httpOnly: true,
-  secure: process.env.NODE_ENV === 'production',
-  sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'lax',
-  path: '/api/v1',
+  secure: env.cookieSecure,
+  sameSite: env.cookieSameSite,
+  path: '/',
   maxAge: 8 * 60 * 60 * 1000,
 });
 

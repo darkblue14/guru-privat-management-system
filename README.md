@@ -209,6 +209,8 @@ http://localhost:5173
 | `DATABASE_URL` | Connection string PostgreSQL |
 | `DIRECT_URL` | Connection URL for Prisma migrations; use a direct or session-pooler URL, not transaction pooler |
 | `FRONTEND_ORIGIN` | Origin frontend yang diizinkan untuk CORS |
+| `COOKIE_SECURE` | Opsional; paksa cookie `Secure` (`true`/`false`). Default mengikuti `NODE_ENV=production` |
+| `COOKIE_SAME_SITE` | Opsional; aturan SameSite cookie. Default `none` untuk production dan `lax` untuk development |
 | `AUTH_TOKEN_SECRET` | Secret acak minimal 32 byte untuk menandatangani sesi login; simpan hanya di backend |
 | `AE_API_BASE_URL` | URL dasar layanan AI FastAPI milik Tim AI Engineer |
 | `AI_API_SECRET` | Kunci server-to-server untuk header `X-API-Key` ke layanan AI; simpan hanya di backend |
@@ -233,7 +235,7 @@ Aplikasi tidak menyediakan pendaftaran admin publik. Admin dibuat oleh pemilik a
 5. Untuk tutor, pastikan admin sudah membuat data master tutor dengan status **Aktif**. Dari folder `backend`, buat kode undangan dengan `npm run auth:create-tutor-invite -- ID_TUTOR`, ganti `ID_TUTOR` dengan ID tutor pada data master.
 6. Sampaikan kode undangan tersebut secara langsung kepada tutor melalui kanal pribadi. Kode hanya berlaku sekali dan kedaluwarsa setelah 7 hari. Membuat kode baru untuk tutor yang sama membatalkan kode sebelumnya.
 7. Tutor membuka `/register/tutor`, mengisi kode undangan, email, dan password minimal 12 karakter. Setelah pendaftaran berhasil, tutor masuk dari halaman `/login`.
-8. Pada hosting, terapkan migrasi database sebelum deploy backend. Atur `AUTH_TOKEN_SECRET`, `DATABASE_URL`, `DIRECT_URL`, dan `FRONTEND_ORIGIN` pada environment backend; deploy backend lalu frontend. Pastikan `VITE_API_BASE_URL` mengarah ke backend API.
+8. Pada hosting, terapkan migrasi database sebelum deploy backend. Atur `AUTH_TOKEN_SECRET`, `DATABASE_URL`, `DIRECT_URL`, dan `FRONTEND_ORIGIN` pada environment backend; deploy backend lalu frontend. Untuk frontend/backend lintas-site HTTPS, pertahankan `COOKIE_SECURE=true` dan `COOKIE_SAME_SITE=none`. Pastikan `VITE_API_BASE_URL` mengarah ke backend API.
 
 Login admin dan tutor menggunakan halaman yang sama. Role membatasi akses: admin dapat membuka seluruh panel operasional; tutor hanya mendapat halaman jadwal dan pencatatan absensi miliknya. API memeriksa role dan kepemilikan jadwal di backend. Sesi memakai cookie `HttpOnly` dan berakhir setelah 8 jam.
 
